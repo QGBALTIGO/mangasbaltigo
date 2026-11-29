@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T10:11:34.765Z",
+  "generatedAt": "2026-11-29T18:45:18.192Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "fresh",
+  "feedStatus": "degraded",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -17,11 +17,13 @@
     {
       "key": "JBOX",
       "name": "JBox",
-      "ok": true,
+      "ok": false,
       "enabled": true,
-      "count": 35,
-      "mode": "wp-rest",
-      "errors": []
+      "count": 0,
+      "mode": "failed",
+      "errors": [
+        "This operation was aborted"
+      ]
     },
     {
       "key": "ANMTV",
@@ -54,18 +56,18 @@
     }
   ],
   "stats": {
-    "collected": 45,
-    "grouped": 26,
-    "published": 26,
-    "newStories": 26,
-    "fullArticles": 26,
+    "collected": 10,
+    "grouped": 9,
+    "published": 27,
+    "newStories": 9,
+    "fullArticles": 27,
     "previewArticles": 0,
-    "avgWords": 318,
-    "withHeroImage": 26,
-    "withOrderedMedia": 26,
+    "avgWords": 315,
+    "withHeroImage": 27,
+    "withOrderedMedia": 27,
     "skippedTranslation": 0,
-    "skippedQuality": 17,
-    "durationMs": 3900
+    "skippedQuality": 1,
+    "durationMs": 18032
   },
   "items": [
     {
@@ -8982,6 +8984,276 @@
         "contentMode": "full",
         "mediaCount": 1,
         "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-635d2e97",
+      "slug": "classroom-of-the-elite-revela-titulo-e-visual-da-5-temporada-animenew-635d2e97",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Classroom of the Elite revela título e visual da 5ª temporada",
+      "originalTitle": "Classroom of the Elite revela título e visual da 5ª temporada",
+      "summary": "A quinta temporada do anime Classroom of the Elite ganhou título oficial, novo visual promocional e previsão de estreia para 2027. A continuação adaptará a primeira metade do segundo semestre do segundo ano escolar.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Classroom of the Elite",
+        "Lerche"
+      ],
+      "url": "https://animenew.com.br/classroom-of-the-elite-5-temporada-2027",
+      "sourceUrl": "https://animenew.com.br/classroom-of-the-elite-5-temporada-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/11/Classroom-of-the-Elite-revela-titulo-e-visual-da-5a-temporada.webp",
+      "mediaQuery": "Classroom of the Elite revela título e visual da 5ª temporada",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/11/Classroom-of-the-Elite-5.webp",
+          "alt": "Classroom of the Elite revela título e visual da 5ª temporada",
+          "caption": "©Syougo Kinugasa,PUBLISHED BY KADOKAWA CORPORATION/YOUZITSU5 PARTNERS"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/HGjA4D5IKPI"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A quinta temporada do anime Classroom of the Elite ganhou título oficial, novo visual promocional e previsão de estreia para 2027. A continuação adaptará a primeira metade do segundo semestre do segundo ano escolar.",
+          "runs": [
+            {
+              "text": "A quinta temporada do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Classroom of the Elite",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ganhou título oficial, novo visual promocional e previsão de estreia para 2027. A continuação adaptará a primeira metade do segundo semestre do segundo ano escolar."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Jimoto no Ijimekko-tachi ganha anime na temporada de 2027",
+              "runs": [
+                {
+                  "text": "Jimoto no Ijimekko-tachi ganha anime na temporada de 2027",
+                  "href": "https://animenew.com.br/jimoto-no-ijimekko-tachi-anime-2027"
+                }
+              ]
+            },
+            {
+              "text": "I Lost My Adventurer’s License estreia dia 7 de janeiro",
+              "runs": [
+                {
+                  "text": "I Lost My Adventurer’s License estreia dia 7 de janeiro",
+                  "href": "https://animenew.com.br/i-lost-my-adventurers-license-estreia-janeiro-2027"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=HGjA4D5IKPI",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/HGjA4D5IKPI"
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade foi anunciada pela Kadokawa neste domingo (22), junto da divulgação de um vídeo promocional e uma ilustração inédita. O novo arco recebeu o título Classroom of the Elite 5th Season: Second Year, Second Semester (First Half).",
+          "runs": [
+            {
+              "text": "A novidade foi anunciada pela "
+            },
+            {
+              "text": "Kadokawa",
+              "href": "https://animenew.com.br/tag/kadokawa/"
+            },
+            {
+              "text": " neste domingo (22), junto da divulgação de um vídeo promocional e uma ilustração inédita. O novo arco recebeu o título "
+            },
+            {
+              "text": "Classroom of the Elite 5th Season: Second Year, Second Semester (First Half)",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/11/Classroom-of-the-Elite-5.webp",
+          "alt": "Classroom of the Elite revela título e visual da 5ª temporada",
+          "caption": "©Syougo Kinugasa,PUBLISHED BY KADOKAWA CORPORATION/YOUZITSU5 PARTNERS"
+        },
+        {
+          "type": "heading",
+          "text": "Equipe de produção retorna",
+          "runs": [
+            {
+              "text": "Equipe de produção retorna",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção ficará novamente nas mãos de Noriyuki Nomata, com animação do estúdio Lerche. Kou Shigenobu retorna para supervisionar os roteiros, enquanto Satoki Iida continua responsável pela direção de som.",
+          "runs": [
+            {
+              "text": "A direção ficará novamente nas mãos de "
+            },
+            {
+              "text": "Noriyuki Nomata",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com animação do estúdio "
+            },
+            {
+              "text": "Lerche",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Kou Shigenobu retorna para supervisionar os roteiros, enquanto "
+            },
+            {
+              "text": "Satoki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " Iida continua responsável pela direção de som."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Maki Kōno também retorna como designer de personagens, acompanhado por Saori Yonemoto e Hina Nagata, que trabalharam como diretoras-chefes de animação na temporada anterior.",
+          "runs": [
+            {
+              "text": "Maki Kōno também retorna como designer de personagens, acompanhado por Saori Yonemoto e Hina Nagata, que trabalharam como diretoras-chefes de animação na temporada anterior."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A quarta temporada estreou em 1º de abril de 2026 com um especial de 90 minutos e encerrou sua exibição em junho, totalizando 16 episódios. Por fim, até o momento, a quinta temporada de Classroom of the Elite tem estreia prevista para 2027, mas ainda não recebeu uma data específica.",
+          "runs": [
+            {
+              "text": "A quarta temporada estreou em 1º de abril de 2026 com um especial de 90 minutos e encerrou sua exibição em junho, totalizando 16 episódios. Por fim, até o momento, a quinta temporada de "
+            },
+            {
+              "text": "Classroom of the Elite",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " tem estreia prevista para 2027, mas ainda não recebeu uma data específica."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://you-zitsu.com/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Classroom of the Elite revela título e visual da 5ª temporada.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Classroom of the Elite revela título e visual da 5ª temporada",
+              "href": "https://animenew.com.br/classroom-of-the-elite-5-temporada-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-11-22T22:38:49.000Z",
+      "updatedAt": "2026-11-22T22:38:49.000Z",
+      "expiresAt": "2026-11-29T22:38:49.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/classroom-of-the-elite-5-temporada-2027",
+          "publishedAt": "2026-11-22T22:38:49.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 231,
+      "qualityScore": 0.909,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
         "sourcePagesRead": 0
       }
     },
