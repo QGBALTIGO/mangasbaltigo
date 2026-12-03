@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:30:39.803Z",
+  "generatedAt": "2026-12-03T11:59:31.246Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 37,
+      "count": 38,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,1405 @@
     }
   ],
   "stats": {
-    "collected": 47,
-    "grouped": 19,
-    "published": 19,
-    "newStories": 19,
-    "fullArticles": 19,
+    "collected": 48,
+    "grouped": 21,
+    "published": 21,
+    "newStories": 21,
+    "fullArticles": 21,
     "previewArticles": 0,
     "avgWords": 379,
-    "withHeroImage": 19,
-    "withOrderedMedia": 19,
+    "withHeroImage": 21,
+    "withOrderedMedia": 21,
     "skippedTranslation": 0,
     "skippedQuality": 27,
-    "durationMs": 6476
+    "durationMs": 4639
   },
   "items": [
+    {
+      "id": "jbox-698c7d48",
+      "slug": "the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer-jbox-698c7d48",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "The One Piece: Reboot ganha data de estreia em novo trailer",
+      "originalTitle": "The One Piece: Reboot ganha data de estreia em novo trailer",
+      "summary": "Foi divulgado pela Netflix que The One Piece, nova adaptação do mangá de Eiichiro Oda, estreia na plataforma no dia 4 de fevereiro de 2027. A informação foi divulgada junto a um novo trailer.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Streaming",
+        "reboot de One Piece",
+        "remake de one piece",
+        "THE ONE PIECE",
+        "voz do cabaji"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/02/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/02/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-destacada.jpg",
+      "mediaQuery": "The One Piece: Reboot ganha data de estreia em novo trailer",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-poster-nacional.jpg",
+          "alt": "imagem: pôster de 'The One Piece' recriando a capa do volume 1 do mangá.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/EvwqBJKzcOY"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/Rk6U-WLdUck"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi divulgado pela Netflix que The One Piece, nova adaptação do mangá de Eiichiro Oda, estreia na plataforma no dia 4 de fevereiro de 2027. A informação foi divulgada junto a um novo trailer.",
+          "runs": [
+            {
+              "text": "Foi divulgado pela "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " que "
+            },
+            {
+              "text": "The One Piece",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", nova adaptação do mangá de "
+            },
+            {
+              "text": "Eiichiro Oda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", estreia na plataforma no dia"
+            },
+            {
+              "text": " 4 de fevereiro de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A informação foi divulgada junto a um novo trailer."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira abaixo as versões dublada e a com áudio original do vídeo:",
+          "runs": [
+            {
+              "text": "Confira abaixo as versões dublada e a com áudio original do vídeo:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=EvwqBJKzcOY",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/EvwqBJKzcOY"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=Rk6U-WLdUck",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/Rk6U-WLdUck"
+        },
+        {
+          "type": "paragraph",
+          "text": "The One Piece vai trazer (mais uma vez) a história da série para seus primórdios, com uma adaptação em ritmo mais acelerado, refeita do zero. O WIT Studio é responsável pela produção. O remake tem Masashi Koizuka (Attack on Titan) como diretor, Taku Kishimoto (Haikyu!!) na composição de roteiro, Hideaki Abe (episódio 7 de 2020 – Japão Submerso) na assistência de direção e a dupla Kyoji Asano (Spy x Family) e Takatoshi Honda (In/Spectre) no design de personagens. A Toei Animation, responsável pela animação atual da franquia, também faz parte do comitê de produção.",
+          "runs": [
+            {
+              "text": "The One Piece",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " vai trazer (mais uma vez) a história da série para seus primórdios, com uma adaptação em ritmo mais acelerado, refeita do zero. O "
+            },
+            {
+              "text": "WIT Studio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " é responsável pela produção. O remake tem "
+            },
+            {
+              "text": "Masashi Koizuka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Attack on Titan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") como diretor, "
+            },
+            {
+              "text": "Taku Kishimoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Haikyu!!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") na composição de roteiro,"
+            },
+            {
+              "text": " Hideaki Abe",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (episódio 7 de "
+            },
+            {
+              "text": "2020 – Japão Submerso",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") na assistência de direção e a dupla "
+            },
+            {
+              "text": "Kyoji Asano",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Spy x Family",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") e "
+            },
+            {
+              "text": "Takatoshi Honda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "In/Spectre",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") no design de personagens. A "
+            },
+            {
+              "text": "Toei Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", responsável pela animação atual da franquia, também faz parte do comitê de produção."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Além de Mayumi Tanaka, que já estava confirmada anteriormente para voltar ao papel de Luffy, também foi divulgado que outros nomes do elenco original retornam para reprisar seus personagens, sendo eles:",
+          "runs": [
+            {
+              "text": "Além de "
+            },
+            {
+              "text": "Mayumi Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que já estava confirmada anteriormente para voltar ao papel de Luffy, também foi divulgado que outros nomes do elenco original retornam para reprisar seus personagens, sendo eles:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Kazuya Nakai como Roronoa Zoro",
+              "runs": [
+                {
+                  "text": "Kazuya Nakai",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " como "
+                },
+                {
+                  "text": "Roronoa Zoro",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Akemi Okamura como Nami",
+              "runs": [
+                {
+                  "text": "Akemi Okamura",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " como "
+                },
+                {
+                  "text": "Nami",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kappei Yamaguchi como Usopp",
+              "runs": [
+                {
+                  "text": "Kappei Yamaguchi",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " como "
+                },
+                {
+                  "text": "Usopp",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Hiroaki Hirata como Sanji",
+              "runs": [
+                {
+                  "text": "Hiroaki Hirata",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " como "
+                },
+                {
+                  "text": "Sanji",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Shuichi Ikeda como Shanks",
+              "runs": [
+                {
+                  "text": "Shuichi Ikeda",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " como "
+                },
+                {
+                  "text": "Shanks",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Mika Doi como Koby",
+              "runs": [
+                {
+                  "text": "Mika Doi",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " como "
+                },
+                {
+                  "text": "Koby",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Shigeru Chiba como Buggy",
+              "runs": [
+                {
+                  "text": "Shigeru Chiba",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " como "
+                },
+                {
+                  "text": "Buggy",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A única mudança no elenco divulgado fica por conta de Tasuku Hatanaka (Denki em My Hero Academia) como Cabaji. O personagem é interpretado originalmente por Moriya Endou.",
+          "runs": [
+            {
+              "text": "A única mudança no elenco divulgado fica por conta de "
+            },
+            {
+              "text": "Tasuku Hatanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (Denki em "
+            },
+            {
+              "text": "My Hero Academia",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") como "
+            },
+            {
+              "text": "Cabaji",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". O personagem é interpretado originalmente por "
+            },
+            {
+              "text": "Moriya Endou",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira também o novo pôster divulgado para o animê, que é uma recriação da capa do 1º volume do mangá:",
+          "runs": [
+            {
+              "text": "Confira também o novo pôster divulgado para o animê, que é uma recriação da capa do 1º volume do mangá:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-poster-nacional.jpg",
+          "alt": "imagem: pôster de 'The One Piece' recriando a capa do volume 1 do mangá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Divulgação/Toei Animation",
+          "runs": [
+            {
+              "text": "Imagem: Divulgação/Toei Animation"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Segundo informações anteriores, os 7 primeiros episódios serão lançados de uma vez na plataforma, adaptando os 50 primeiros capítulos da história, até o momento em que a tripulação do Chapéu de Palha conhece Sanji (no volume 6). Também foi confirmado que os 7 episódios vão totalizar cerca de 300 minutos, o que equivale a aproximadamente 42 minutos por episódio.",
+          "runs": [
+            {
+              "text": "Segundo informações anteriores, os 7 primeiros episódios serão lançados de uma vez na plataforma, adaptando os 50 primeiros capítulos da história, até o momento em que a tripulação do Chapéu de Palha conhece Sanji (no volume 6). Também foi confirmado que os 7 episódios vão totalizar cerca de 300 minutos, o que equivale a "
+            },
+            {
+              "text": "aproximadamente 42 minutos por episódio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Apesar da nova versão, a adaptação original de One Piece vai continuar sendo transmitida normalmente, ou seja, seguindo o padrão atual, com maiores pausas na exibição, contando apenas com cerca de 26 episódios por ano.",
+          "runs": [
+            {
+              "text": "Apesar da nova versão, a adaptação original de "
+            },
+            {
+              "text": "One Piece",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " vai continuar sendo transmitida normalmente, ou seja, seguindo o padrão atual, com maiores pausas na exibição, contando "
+            },
+            {
+              "text": "apenas com cerca de 26 episódios por ano",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2025/10/28/one-piece-serie-animada-assume-novo-esquema-de-producao-a-partir-de-2026-e-live-action-ganha-data/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Netflix, Site oficial de The One Piece",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.netflix.com/tudum/pt-br/artigos/the-one-piece-anime-imagens-data-de-lancamento"
+            },
+            {
+              "text": ", ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Site oficial de The One Piece",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://the-one-piece.net/news/index.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-02T18:55:54.000Z",
+      "updatedAt": "2026-12-02T18:57:54.000Z",
+      "expiresAt": "2026-12-09T18:55:54.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/02/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer",
+          "publishedAt": "2026-12-02T18:55:54.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 369,
+      "qualityScore": 0.991,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 16,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 2,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-123eb9ad",
+      "slug": "gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime-jbox-123eb9ad",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
+      "originalTitle": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
+      "summary": "A Toei Animation anunciou na segunda-feira (30) um novo curta-metragem de GeGeGe no Kitaro, que dará continuidade à história da quinta série de animê da franquia. Intitulado Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari (O Retorno de GeGeGe no Kitaro: A 101ª História, em livre tradução), o projeto será lançado na Temporada de Outono de 2027, como parte das comemorações pelos 20 anos do animê.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Anime",
+        "gegege no kitaro",
+        "gegege no kitaro 2027",
+        "Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari",
+        "novo anime gegege n kitaro"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/gegege-no-kitaro-destacada-1.jpg",
+      "mediaQuery": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/N1x7CwwzdR0"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A Toei Animation anunciou na segunda-feira (30) um novo curta-metragem de GeGeGe no Kitaro, que dará continuidade à história da quinta série de animê da franquia. Intitulado Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari (O Retorno de GeGeGe no Kitaro: A 101ª História, em livre tradução), o projeto será lançado na Temporada de Outono de 2027, como parte das comemorações pelos 20 anos do animê.",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "Toei Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " anunciou na segunda-feira (30) um novo curta-metragem de "
+            },
+            {
+              "text": "GeGeGe no Kitaro",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", que dará continuidade à história da quinta série de animê da franquia. Intitulado "
+            },
+            {
+              "text": "Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "O Retorno de GeGeGe no Kitaro: A 101ª História",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", em livre tradução), o projeto será lançado na "
+            },
+            {
+              "text": "Temporada de Outono",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " de 2027, como parte das comemorações pelos 20 anos do animê."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira o teaser:",
+          "runs": [
+            {
+              "text": "Confira o "
+            },
+            {
+              "text": "teaser",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ":"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=N1x7CwwzdR0",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/N1x7CwwzdR0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como o título indica, o curta se passa após os acontecimentos do episódio 100, que encerrou a quinta série. Minami Takayama retorna para dar voz ao protagonista Kitaro.",
+          "runs": [
+            {
+              "text": "Como o título indica, o curta se passa após os acontecimentos do"
+            },
+            {
+              "text": " episódio 100",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que encerrou a quinta série. "
+            },
+            {
+              "text": "Minami Takayama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " retorna para dar voz ao protagonista Kitaro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção também contará com o retorno de integrantes importantes da equipe original, incluindo Yukio Kaizawa na direção, Riku Sanjo (Dragon Quest: The Adventure of Dai) nos roteiros, Ken Ueno no design de personagens e Yosuke Yabumoto no design de personagens secundários. A equipe terá ainda Shohei Hachiya na direção de arte, Narumi Konno na supervisão de cores, Kaori Kobayashi e Ryoko Mita nos efeitos especiais, Mei Ling Xuan na direção de fotografia e composição, e Kasumi Shibata na edição. Embora a Toei Animation apresente o projeto, a produção da animação ficará a cargo do estúdio Musuhi.",
+          "runs": [
+            {
+              "text": "A produção também contará com o retorno de integrantes importantes da equipe original, incluindo "
+            },
+            {
+              "text": "Yukio Kaizawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na direção, "
+            },
+            {
+              "text": "Riku Sanjo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Dragon Quest: The Adventure of Dai",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") nos roteiros, "
+            },
+            {
+              "text": "Ken Ueno",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " no design de personagens e "
+            },
+            {
+              "text": "Yosuke Yabumoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " no design de personagens secundários. A equipe terá ainda "
+            },
+            {
+              "text": "Shohei Hachiya",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na direção de arte,"
+            },
+            {
+              "text": " Narumi Konno",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na supervisão de cores,"
+            },
+            {
+              "text": " Kaori Kobayashi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Ryoko Mita",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " nos efeitos especiais, "
+            },
+            {
+              "text": "Mei Ling Xuan",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na direção de fotografia e composição, e "
+            },
+            {
+              "text": "Kasumi Shibata",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na edição. Embora a Toei Animation apresente o projeto, a produção da animação ficará a cargo do estúdio "
+            },
+            {
+              "text": "Musuhi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Criado por Shigeru Mizuki, o mangá original começou a ser publicado em 1959, inicialmente sob o título Hakaba Kitaro. Ao todo, foram lançados seis animês seriados adaptando as histórias, cada um em uma década, sempre atualizando uma nova geração de espectadores: em 1968, 1971, 1985, 1996, o de 2007 (que comemorará 20 anos) e o mais recente de 2018, disponível por aqui pela Crunchyroll. Em 2008, foi lançado também um spin-off com o mesmo nome original do mangá, Hakaba Kitaro, exibido no bloco noturno Noitamina, da Fuji TV, com uma pegada mais sombria.",
+          "runs": [
+            {
+              "text": "Criado por "
+            },
+            {
+              "text": "Shigeru Mizuki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", o mangá original começou a ser publicado em "
+            },
+            {
+              "text": "1959",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", inicialmente sob o título "
+            },
+            {
+              "text": "Hakaba Kitaro",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ". Ao todo, foram lançados seis animês seriados adaptando as histórias, cada um em uma década, sempre atualizando uma nova geração de espectadores: em 1968, 1971, 1985, 1996, o de 2007 (que comemorará 20 anos) e o mais recente de 2018, disponível por aqui pela "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Em 2008, foi lançado também um"
+            },
+            {
+              "text": " spin-off",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " com o mesmo nome original do mangá, "
+            },
+            {
+              "text": "Hakaba Kitaro",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", exibido no bloco noturno"
+            },
+            {
+              "text": " Noitamina",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da Fuji TV, com uma pegada mais sombria."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acompanha Kitaro, último representante da Tribo Fantasma, que tem a missão nada tranquila de manter a convivência pacífica entre humanos e yokais. Para isso, ele conta com a ajuda de uma turma pra lá de peculiar: seu pai, Medama-Oyaji, um fantasma que acabou reencarnando em um globo ocular, o inconveniente Nezumi-Otoko, e a poderosa Neko-Musume. Juntos, eles encaram todo tipo de confusão e ameaça sobrenatural.",
+          "runs": [
+            {
+              "text": "A trama acompanha Kitaro, último representante da Tribo Fantasma, que tem a missão nada tranquila de manter a convivência pacífica entre humanos e yokais. Para isso, ele conta com a ajuda de uma turma pra lá de peculiar: seu pai, Medama-Oyaji, um fantasma que acabou reencarnando em um globo ocular, o inconveniente Nezumi-Otoko, e a poderosa Neko-Musume. Juntos, eles encaram todo tipo de confusão e ameaça sobrenatural."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Canal oficial da Toei Animation no YouTube",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Canal oficial da Toei Animation no YouTube",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.youtube.com/watch?v=N1x7CwwzdR0"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-02T15:57:11.000Z",
+      "updatedAt": "2026-12-02T15:57:58.000Z",
+      "expiresAt": "2026-12-09T15:57:11.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
+          "publishedAt": "2026-12-02T15:57:11.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 379,
+      "qualityScore": 0.985,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 10,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-12ac2cbc",
+      "slug": "rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro-jbox-12ac2cbc",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
+      "originalTitle": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
+      "summary": "Foi anunciado pela Netflix que a tetralogia Rebuild of Evangelion estreia na plataforma no próximo dia 18 de dezembro. A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Cinema",
+        "Streaming",
+        "Evangelion",
+        "filmes de Evangelion",
+        "netflix",
+        "rebuild of evangelion"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-destacada.jpg",
+      "mediaQuery": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-poster.jpg",
+          "alt": "imagem: pôster da tetralogia 'Rebuild of Evangelion' apresentand cenas de cada um dos filmes.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi anunciado pela Netflix que a tetralogia Rebuild of Evangelion estreia na plataforma no próximo dia 18 de dezembro. A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo.",
+          "runs": [
+            {
+              "text": "Foi anunciado pela "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " que a tetralogia "
+            },
+            {
+              "text": "Rebuild of Evangelion",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " estreia na plataforma no próximo dia "
+            },
+            {
+              "text": "18 de dezembro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-poster.jpg",
+          "alt": "imagem: pôster da tetralogia 'Rebuild of Evangelion' apresentand cenas de cada um dos filmes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Divulgação/Netflix.",
+          "runs": [
+            {
+              "text": "Imagem: Divulgação/Netflix."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rebuild of Evangelion estava anteriormente disponível no Prime Video, da Amazon, mas foi removido no último mês de agosto da plataforma. Os filmes estrearam por lá em 2021, ação que marcou o lançamento mundial de Evangelion:3.0+1.01: A Esperança, que encerrou a tetralogia.",
+          "runs": [
+            {
+              "text": "Rebuild of Evangelion",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " estava "
+            },
+            {
+              "text": "anteriormente disponível no Prime Video",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2021/08/13/rebuild-of-evangelion-estreia-na-amazon-prime-video/"
+            },
+            {
+              "text": ", da Amazon, mas foi removido no último mês de agosto da plataforma. Os filmes estrearam por lá em 2021, ação que marcou o lançamento mundial de "
+            },
+            {
+              "text": "Evangelion:3.0+1.01: A Esperança",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", que encerrou a tetralogia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto Rebuild of Evangelion foi iniciado em 2007 com o lançamento do primeiro filme. Os seguintes vieram em 2009, 2012 e 2021. Os filmes fazem uma releitura da história original do animê, com o começo bem similar à série original, mas com mudanças substanciais acontecendo a partir do segundo longa-metragem",
+          "runs": [
+            {
+              "text": "O projeto "
+            },
+            {
+              "text": "Rebuild of Evangelion",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " foi iniciado em 2007 com o lançamento do primeiro filme. Os seguintes vieram em 2009, 2012 e 2021. Os filmes fazem uma releitura da história original do animê, com o começo bem similar à série original, mas com mudanças substanciais acontecendo a partir do segundo longa-metragem"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Além do lançamento no Prime Video, os longas chegaram a ter lançamento em homevídeo no Brasil pela Paris Filmes, com apenas as duas primeiras produções de Rebuild tendo sido lançadas.",
+          "runs": [
+            {
+              "text": "Além do lançamento no Prime Video, os longas chegaram a ter lançamento em homevídeo no Brasil pela "
+            },
+            {
+              "text": "Paris Filmes",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com apenas as duas primeiras produções de "
+            },
+            {
+              "text": "Rebuild",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " tendo sido lançadas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No início deste ano, Evangelion teve um novo animê anunciado para a franquia, conhecido por enquanto apenas pelo título do projeto, Next Genesis.",
+          "runs": [
+            {
+              "text": "No início deste ano, "
+            },
+            {
+              "text": "Evangelion",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2026/02/23/evangelion-ganha-anime-escrito-por-yoko-taro-criador-de-nier/"
+            },
+            {
+              "text": " teve um novo animê anunciado para a franquia",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/02/23/evangelion-ganha-anime-escrito-por-yoko-taro-criador-de-nier/"
+            },
+            {
+              "text": ", conhecido por enquanto apenas pelo título do projeto, "
+            },
+            {
+              "text": "Next Genesis",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Netflix (X/Twitter)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Netflix (X/Twitter)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://x.com/NetflixBrasil/status/2127356968155152494"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-02T13:50:48.000Z",
+      "updatedAt": "2026-12-02T13:51:49.000Z",
+      "expiresAt": "2026-12-09T13:50:48.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
+          "publishedAt": "2026-12-02T13:50:48.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 1,
+      "wordCount": 210,
+      "qualityScore": 0.966,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 10,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-232b1926",
       "slug": "the-sorcery-emperor-s-aide-ganhara-manga-animenew-232b1926",
@@ -7716,297 +9101,6 @@
       "readingMinutes": 2,
       "wordCount": 241,
       "qualityScore": 0.908,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 9,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-602419da",
-      "slug": "frieren-ganha-minisserie-especial-em-dezembro-jbox-602419da",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "‘Frieren’ ganha minissérie especial em dezembro",
-      "originalTitle": "‘Frieren’ ganha minissérie especial em dezembro",
-      "summary": "Foi anunciado nas redes oficiais de Frieren e a Jornada para o Além (Sousou no Frieren) que o mangá vai ganhar uma minissérie especial, com início marcado para o dia 2 de dezembro.",
-      "author": "Teke",
-      "tags": [
-        "Mangá",
-        "Frieren e a Jornada para o Além",
-        "Frieren: Beyond Journey’s End",
-        "sousou no frieren",
-        "Sousou no Frieren Betsutan"
-      ],
-      "url": "https://www.jbox.com.br/2026/11/25/frieren-ganha-minisserie-especial-em-dezembro",
-      "sourceUrl": "https://www.jbox.com.br/2026/11/25/frieren-ganha-minisserie-especial-em-dezembro",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/11/frieren-e-a-jornada-para-o-alem-heiter-destacada.jpg",
-      "mediaQuery": "‘Frieren’ ganha minissérie especial em dezembro",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/11/shonen-sunday-frieren-betsutan.jpg",
-          "alt": "imagem: página da revista 'Shonen Sunday' com o anúncio da minissérie 'Sousou no Frieren Betsutan'.",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Foi anunciado nas redes oficiais de Frieren e a Jornada para o Além (Sousou no Frieren) que o mangá vai ganhar uma minissérie especial, com início marcado para o dia 2 de dezembro.",
-          "runs": [
-            {
-              "text": "Foi anunciado nas redes oficiais de "
-            },
-            {
-              "text": "Frieren e a Jornada para o Além",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Sousou no Frieren",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") que o mangá vai ganhar uma minissérie especial, com início marcado para o dia "
-            },
-            {
-              "text": "2 de dezembro",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O spin-off, chamado Sousou no Frieren Betsutan, se passa entre o primeiro e o segundo capítulo do mangá original, mostrando um pouco das jornadas de Frieren e de Heiter no período dos 20 anos que se passam nesse intervalo.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "spin-off",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", chamado "
-            },
-            {
-              "text": "Sousou no Frieren Betsutan",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", se passa entre o primeiro e o segundo capítulo do mangá original, mostrando um pouco das jornadas de Frieren e de Heiter no período dos 20 anos que se passam nesse intervalo."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/11/shonen-sunday-frieren-betsutan.jpg",
-          "alt": "imagem: página da revista 'Shonen Sunday' com o anúncio da minissérie 'Sousou no Frieren Betsutan'."
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Divulgação/Shogakukan",
-          "runs": [
-            {
-              "text": "Imagem: Divulgação/Shogakukan"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A minissérie é escrita por Mei Hachimoku, responsável também pela novel Frieren e a Viagem para o Além – Prelúdio — livro que foi publicado no Brasil pela Panini. As ilustrações são por conta de Tsukasa Abe, que também desenha o mangá original. O autor Kanehito Yamada supervisiona a história.",
-          "runs": [
-            {
-              "text": "A minissérie é escrita por "
-            },
-            {
-              "text": "Mei Hachimoku",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", responsável também pela novel "
-            },
-            {
-              "text": "Frieren e a Viagem para o Além – Prelúdio",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " — livro que foi publicado no Brasil pela Panini. As ilustrações são por conta de "
-            },
-            {
-              "text": "Tsukasa Abe",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", que também desenha o mangá original. O autor "
-            },
-            {
-              "text": "Kanehito Yamada",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " supervisiona a história."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Lembrando que o mangá principal de Frieren está atualmente em hiato, paralisado desde outubro do ano passado por questões de saúde dos autores e para ajustes na publicação. A obra foi iniciada na Shonen Sunday em 2020, contando atualmente com 15 volumes encadernados pela Shogakukan.",
-          "runs": [
-            {
-              "text": "Lembrando que o mangá principal de "
-            },
-            {
-              "text": "Frieren",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " está atualmente em hiato, paralisado desde outubro do ano passado por questões de saúde dos autores e para ajustes na publicação. A obra foi iniciada na "
-            },
-            {
-              "text": "Shonen Sunday",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " em 2020, contando atualmente com 15 volumes encadernados pela Shogakukan."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Anime News Network",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "Anime News Network",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://www.animenewsnetwork.com/news/2026-11-24/frieren-beyond-journey-end-manga-gets-spinoff-manga-mini-series/.244165"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-11-25T21:01:22.000Z",
-      "updatedAt": "2026-11-25T21:03:08.000Z",
-      "expiresAt": "2026-12-02T21:01:22.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/11/25/frieren-ganha-minisserie-especial-em-dezembro",
-          "publishedAt": "2026-11-25T21:01:22.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 1,
-      "wordCount": 190,
-      "qualityScore": 0.902,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
