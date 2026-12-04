@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T07:47:45.309Z",
+  "generatedAt": "2026-12-04T16:27:32.262Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "fresh",
+  "feedStatus": "degraded",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -17,11 +17,13 @@
     {
       "key": "JBOX",
       "name": "JBox",
-      "ok": true,
+      "ok": false,
       "enabled": true,
-      "count": 38,
-      "mode": "wp-rest",
-      "errors": []
+      "count": 0,
+      "mode": "failed",
+      "errors": [
+        "This operation was aborted"
+      ]
     },
     {
       "key": "ANMTV",
@@ -54,18 +56,18 @@
     }
   ],
   "stats": {
-    "collected": 48,
-    "grouped": 19,
+    "collected": 10,
+    "grouped": 1,
     "published": 19,
-    "newStories": 19,
+    "newStories": 1,
     "fullArticles": 19,
     "previewArticles": 0,
     "avgWords": 391,
     "withHeroImage": 19,
     "withOrderedMedia": 19,
     "skippedTranslation": 0,
-    "skippedQuality": 29,
-    "durationMs": 6981
+    "skippedQuality": 9,
+    "durationMs": 18022
   },
   "items": [
     {
