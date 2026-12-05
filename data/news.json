@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:41:41.013Z",
+  "generatedAt": "2026-12-05T13:51:47.599Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,1633 @@
   ],
   "stats": {
     "collected": 46,
-    "grouped": 16,
-    "published": 16,
-    "newStories": 16,
-    "fullArticles": 16,
+    "grouped": 22,
+    "published": 22,
+    "newStories": 22,
+    "fullArticles": 22,
     "previewArticles": 0,
-    "avgWords": 399,
-    "withHeroImage": 16,
-    "withOrderedMedia": 16,
+    "avgWords": 355,
+    "withHeroImage": 22,
+    "withOrderedMedia": 22,
     "skippedTranslation": 0,
-    "skippedQuality": 30,
-    "durationMs": 11435
+    "skippedQuality": 24,
+    "durationMs": 9422
   },
   "items": [
+    {
+      "id": "animenew-12b87b90",
+      "slug": "doom-breaker-ganhara-anime-previsto-para-2027-animenew-12b87b90",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Doom Breaker ganhará anime previsto para 2027",
+      "originalTitle": "Doom Breaker ganhará anime previsto para 2027",
+      "summary": "O webtoon sul-coreano Doom Breaker, de Blue-Deep, receberá uma adaptação em anime com estreia prevista para 2027. O anúncio foi feito pela Bandai Namco Filmworks.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Bandai Namco Filmworks",
+        "Doom Breaker",
+        "WEBTOON"
+      ],
+      "url": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027",
+      "sourceUrl": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Doom-Breaker-ganhara-anime-previsto-para-2027.webp",
+      "mediaQuery": "Doom Breaker ganhará anime previsto para 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/anime-Doom-Breaker-scaled.webp",
+          "alt": "anime Doom Breaker",
+          "caption": "©Blue-Deep/LDF, 闘神転生記プロジェクト"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/Lt8uMd7Pxto"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O webtoon sul-coreano Doom Breaker, de Blue-Deep, receberá uma adaptação em anime com estreia prevista para 2027. O anúncio foi feito pela Bandai Namco Filmworks.",
+          "runs": [
+            {
+              "text": "O webtoon sul-coreano "
+            },
+            {
+              "text": "Doom Breaker",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", de Blue-Deep, receberá uma adaptação em "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " com estreia prevista para 2027. O anúncio foi feito pela "
+            },
+            {
+              "text": "Bandai Namco Filmworks",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+              "runs": [
+                {
+                  "text": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+                  "href": "https://animenew.com.br/sotsugyo-album-no-kanojo-tachi-anime"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção terá direção de Gō Kurosaki (Shikizakura) no estúdio Sublimation. Toshiya Ono (The Promised Neverland) ficará responsável pela composição da série, enquanto Yuki Kajiura (Sword Art Online) assinará a trilha sonora.",
+          "runs": [
+            {
+              "text": "A produção terá direção de Gō Kurosaki (Shikizakura) no estúdio "
+            },
+            {
+              "text": "Sublimation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Toshiya Ono (The Promised Neverland) ficará responsável pela composição da série, enquanto Yuki Kajiura (Sword Art Online) assinará a trilha sonora."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=Lt8uMd7Pxto",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/Lt8uMd7Pxto"
+        },
+        {
+          "type": "heading",
+          "text": "História de Doom Breaker",
+          "runs": [
+            {
+              "text": "História de Doom Breaker",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acompanha Zephyr, o último humano que luta contra as forças do mal em um mundo abandonado pelos deuses. Sendo assim após ser derrotado por Tartarus, o deus da destruição, ele recebe uma segunda chance e retorna dez anos ao passado, quando ainda era escravo. Com a oportunidade de mudar seu destino, Zephyr busca vingança contra seu inimigo e tenta salvar a mulher que ama.",
+          "runs": [
+            {
+              "text": "A trama acompanha Zephyr, o último humano que luta contra as forças do mal em um mundo abandonado pelos deuses. Sendo assim após ser derrotado por Tartarus, o deus da destruição, ele recebe uma segunda chance e retorna dez anos ao passado, quando ainda era escravo. Com a oportunidade de mudar seu destino, Zephyr busca vingança contra seu inimigo e tenta salvar a mulher que ama.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/anime-Doom-Breaker-scaled.webp",
+          "alt": "anime Doom Breaker",
+          "caption": "©Blue-Deep/LDF, 闘神転生記プロジェクト"
+        },
+        {
+          "type": "heading",
+          "text": "Jogo também anunciado",
+          "runs": [
+            {
+              "text": "Jogo também anunciado",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Contudo além do anime, a franquia ganhará um jogo de ação no estilo roguelike para PC e consoles. O desenvolvimento está nas mãos da Offbeat.",
+          "runs": [
+            {
+              "text": "Contudo além do anime, a franquia ganhará um jogo de ação no estilo roguelike para PC e consoles. O desenvolvimento está nas mãos da Offbeat."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O webtoon ultrapassou 96 milhões de visualizações na versão em inglês do WEBTOON. Por fim a terceira temporada da obra original também tem retorno marcado para 12 de dezembro de 2026, com publicação quinzenal.",
+          "runs": [
+            {
+              "text": "O webtoon ultrapassou 96 milhões de visualizações na versão em inglês do WEBTOON. Por fim a terceira temporada da obra original também tem retorno marcado para 12 de dezembro de 2026, com publicação quinzenal."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://www.bnfw.co.jp/eye/special/doombreaker/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Doom Breaker ganhará anime previsto para 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Doom Breaker ganhará anime previsto para 2027",
+              "href": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-05T12:49:11.000Z",
+      "updatedAt": "2026-12-05T12:49:11.000Z",
+      "expiresAt": "2026-12-12T12:49:11.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027",
+          "publishedAt": "2026-12-05T12:49:11.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 219,
+      "qualityScore": 0.969,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-0e9d37bb",
+      "slug": "tsugumi-project-revela-elenco-e-estreia-para-janeiro-de-2027-animenew-0e9d37bb",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Tsugumi Project revela elenco e estreia para janeiro de 2027",
+      "originalTitle": "Tsugumi Project revela elenco e estreia para janeiro de 2027",
+      "summary": "O anime Tsugumi Project divulgou um novo trailer com três integrantes do elenco, detalhes da equipe de produção e confirmou sua estreia para 7 de janeiro de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Tsugumi Project"
+      ],
+      "url": "https://animenew.com.br/tsugumi-project-anime-estreia-janeiro-2027",
+      "sourceUrl": "https://animenew.com.br/tsugumi-project-anime-estreia-janeiro-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Tsugumi-Project-revela-elenco-e-estreia-para-janeiro-de-2027.webp",
+      "mediaQuery": "Tsugumi Project revela elenco e estreia para janeiro de 2027",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/4q9Li59FBcY"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime Tsugumi Project divulgou um novo trailer com três integrantes do elenco, detalhes da equipe de produção e confirmou sua estreia para 7 de janeiro de 2027.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Tsugumi Project",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou um novo trailer com três integrantes do elenco, detalhes da equipe de produção e confirmou sua estreia para 7 de janeiro de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+              "runs": [
+                {
+                  "text": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+                  "href": "https://animenew.com.br/sotsugyo-album-no-kanojo-tachi-anime"
+                }
+              ]
+            },
+            {
+              "text": "Dengeki Daisy revela novas vozes e músicas em trailer",
+              "runs": [
+                {
+                  "text": "Dengeki Daisy revela novas vozes e músicas em trailer",
+                  "href": "https://animenew.com.br/dengeki-daisy-anime-trailer-elenco-estreia"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre as novas vozes anunciadas estão Aoi Koga como Tama, Akeno Watanabe como Satake e Yoshimitsu Shimoyama como Tora. O vídeo também apresenta uma prévia da música de abertura, intitulada “SHIMA”, interpretada pelo grupo Mili.",
+          "runs": [
+            {
+              "text": "Entre as novas vozes anunciadas estão Aoi Koga como Tama, "
+            },
+            {
+              "text": "Akeno Watanabe",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Satake e Yoshimitsu Shimoyama como Tora. O vídeo também apresenta uma prévia da música de abertura, intitulada "
+            },
+            {
+              "text": "“SHIMA”",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", interpretada pelo grupo Mili."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=4q9Li59FBcY",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/4q9Li59FBcY"
+        },
+        {
+          "type": "paragraph",
+          "text": "A estreia acontecerá na Tokyo MX, às 23h30, no dia 7 de janeiro. A transmissão também passará pelos canais BS Asahi, AT-X e ABC TV. No Japão, o streaming começará em 8 de janeiro, por serviços como d Anime Store e U-NEXT.",
+          "runs": [
+            {
+              "text": "A estreia acontecerá na Tokyo MX, às 23h30, no dia 7 de janeiro. A transmissão também passará pelos canais BS Asahi, AT-X e ABC TV. No Japão, o streaming começará em 8 de janeiro, por serviços como d Anime Store e U-NEXT."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Equipe de produção",
+          "runs": [
+            {
+              "text": "Equipe de produção"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Yasuhiro Irie (Fullmetal Alchemist: Brotherhood) dirige a animação no estúdio Akatsuki. Keigo Koyanagi cuida da composição da série, enquanto Takahiro Kishida assina o design de personagens. A trilha sonora ficará sob responsabilidade de Ryūichi Takada, Kuniyuki Takahashi e Keiichi Hirokawa, integrantes da MONACA.",
+          "runs": [
+            {
+              "text": "Yasuhiro Irie (Fullmetal Alchemist: Brotherhood) dirige a animação no estúdio "
+            },
+            {
+              "text": "Akatsuki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Keigo Koyanagi cuida da composição da série, enquanto Takahiro Kishida assina o design de personagens. A trilha sonora ficará sob responsabilidade de Ryūichi Takada, Kuniyuki Takahashi e Keiichi Hirokawa, integrantes da MONACA."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Tsugumi Project",
+          "runs": [
+            {
+              "text": "História de Tsugumi Project"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A história acompanha Léon, um soldado enviado a uma missão suicida no Japão de 200 anos após uma catástrofe. Sendo assim sua tarefa é recuperar uma arma perigosa em um território dominado por monstros mutantes.",
+          "runs": [
+            {
+              "text": "A história acompanha Léon, um soldado enviado a uma missão suicida no Japão de 200 anos após uma catástrofe. Sendo assim sua tarefa é recuperar uma arma perigosa em um território dominado por monstros mutantes.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Por fim o elenco principal também conta com Masaaki Mizunaka, Haruki Ishiya e Misaki Watada.",
+          "runs": [
+            {
+              "text": "Por fim o elenco principal também conta com Masaaki Mizunaka, Haruki Ishiya e Misaki Watada."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://toratsugumi.jp/news/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Tsugumi Project revela elenco e estreia para janeiro de 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Tsugumi Project revela elenco e estreia para janeiro de 2027",
+              "href": "https://animenew.com.br/tsugumi-project-anime-estreia-janeiro-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-05T12:43:29.000Z",
+      "updatedAt": "2026-12-05T12:43:29.000Z",
+      "expiresAt": "2026-12-12T12:43:29.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/tsugumi-project-anime-estreia-janeiro-2027",
+          "publishedAt": "2026-12-05T12:43:29.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 245,
+      "qualityScore": 0.972,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-a9a7466d",
+      "slug": "monster-strike-revela-elenco-de-novo-anime-mera-death-animenew-a9a7466d",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Monster Strike revela elenco de novo anime Mera×Death",
+      "originalTitle": "Monster Strike revela elenco de novo anime Mera×Death",
+      "summary": "O anime Mera×Death: Shinigami to Boku no Ijō na Koi (Mera×Death: The Unusual Love Between Me and the Grim Reaper), novo projeto da franquia Monster Strike, divulgou um trailer inédito com quatro integrantes do elenco principal e detalhes da música de abertura.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Mera×Death",
+        "Mera×Death: The Unusual Love Between Me and the Grim Reaper",
+        "Monster Strike"
+      ],
+      "url": "https://animenew.com.br/mera-death-anime-revela-elenco-e-trailer",
+      "sourceUrl": "https://animenew.com.br/mera-death-anime-revela-elenco-e-trailer",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Monster-Strike-revela-elenco-de-novo-anime-Mera%C3%97Death.webp",
+      "mediaQuery": "Monster Strike revela elenco de novo anime Mera×Death",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/2RWXwvhXWNs"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime Mera×Death: Shinigami to Boku no Ijō na Koi (Mera×Death: The Unusual Love Between Me and the Grim Reaper), novo projeto da franquia Monster Strike, divulgou um trailer inédito com quatro integrantes do elenco principal e detalhes da música de abertura.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Mera×Death: Shinigami to Boku no Ijō na Koi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Mera×Death: The Unusual Love Between Me and the Grim Reaper",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), novo projeto da franquia Monster Strike, divulgou um trailer inédito com quatro integrantes do elenco principal e detalhes da música de abertura."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+              "runs": [
+                {
+                  "text": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+                  "href": "https://animenew.com.br/sotsugyo-album-no-kanojo-tachi-anime"
+                }
+              ]
+            },
+            {
+              "text": "Dengeki Daisy revela novas vozes e músicas em trailer",
+              "runs": [
+                {
+                  "text": "Dengeki Daisy revela novas vozes e músicas em trailer",
+                  "href": "https://animenew.com.br/dengeki-daisy-anime-trailer-elenco-estreia"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O vídeo promocional apresenta trechos de “Zer0 Grav1ty”, tema interpretado pelo Midnight Grand Orchestra, projeto musical formado pela VTuber Suisei Hoshimachi e pelo produtor TAKU INOUE. Um artista convidado também participará da faixa, mas seu nome será anunciado posteriormente.",
+          "runs": [
+            {
+              "text": "O vídeo promocional apresenta trechos de “Zer0 Grav1ty”, tema interpretado pelo Midnight Grand Orchestra, projeto musical formado pela VTuber Suisei Hoshimachi e pelo produtor TAKU INOUE. Um artista convidado também participará da faixa, mas seu nome será anunciado posteriormente."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=2RWXwvhXWNs",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/2RWXwvhXWNs"
+        },
+        {
+          "type": "heading",
+          "text": "Elenco e equipe de produção",
+          "runs": [
+            {
+              "text": "Elenco e equipe de produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "O elenco principal conta com Kaito Ishikawa como Mera Kagari, Shion Wakayama como Thirteen, Hana Hishikawa como Mizuki Kagari e Misaki Kuno como Renge.",
+          "runs": [
+            {
+              "text": "O elenco principal conta com "
+            },
+            {
+              "text": "Kaito Ishikawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Mera Kagari",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Shion Wakayama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Thirteen, "
+            },
+            {
+              "text": "Hana Hishikawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Mizuki Kagari",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Misaki Kuno",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Renge."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção está nas mãos de Kenta Kushitani, com produção dos estúdios Qzil.la e keel. Daisuke Ōhigashi supervisiona os roteiros, enquanto Tadashi Sakazaki assina o design de personagens. A trilha sonora reúne Masaru Yokoyama, Kana Hashiguchi e Natsuki Hamada.",
+          "runs": [
+            {
+              "text": "A direção está nas mãos de Kenta Kushitani, com produção dos estúdios Qzil.la e keel. Daisuke Ōhigashi supervisiona os roteiros, enquanto Tadashi Sakazaki assina o design de personagens. A trilha sonora reúne Masaru Yokoyama, Kana Hashiguchi e Natsuki Hamada."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Data de estreia de Monster Strike",
+          "runs": [
+            {
+              "text": "Data de estreia",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " de Monster Strike"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Contudo a estreia está marcada para 5 de janeiro de 2027, no Japão, pela TOKYO MX e outras dez emissoras. Por fim o anime também será disponibilizado em serviços de streaming.",
+          "runs": [
+            {
+              "text": "Contudo a estreia está marcada para "
+            },
+            {
+              "text": "5 de janeiro de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", no Japão, pela TOKYO MX e outras dez emissoras. Por fim o anime também será disponibilizado em serviços de streaming."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "ANN",
+              "href": "https://www.animenewsnetwork.com/news/2026-12-03/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-main-cast-in-/.244430"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Monster Strike revela elenco de novo anime Mera×Death.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Monster Strike revela elenco de novo anime Mera×Death",
+              "href": "https://animenew.com.br/mera-death-anime-revela-elenco-e-trailer/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-05T12:38:14.000Z",
+      "updatedAt": "2026-12-05T12:38:14.000Z",
+      "expiresAt": "2026-12-12T12:38:14.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/mera-death-anime-revela-elenco-e-trailer",
+          "publishedAt": "2026-12-05T12:38:14.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 223,
+      "qualityScore": 0.969,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-e899a7f5",
+      "slug": "sotsugyo-album-no-kanojo-tachi-ganhara-anime-animenew-e899a7f5",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+      "originalTitle": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+      "summary": "O mangá romântico Sotsugyō Album no Kanojo-tachi (The Girls of the Graduation Album), escrito por Ghost Mikawa e ilustrado por Takami Nobi, terá uma adaptação para anime, conforme anunciado pela editora Kodansha.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Sotsugyō Album no Kanojo-tachi",
+        "The Girls of the Graduation Album"
+      ],
+      "url": "https://animenew.com.br/sotsugyo-album-no-kanojo-tachi-anime",
+      "sourceUrl": "https://animenew.com.br/sotsugyo-album-no-kanojo-tachi-anime",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Sotsugyo-Album-no-Kanojo-tachi-ganhara-anime.webp",
+      "mediaQuery": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Sotsugyo-Album-no-Kanojo-tachi.webp",
+          "alt": "Sotsugyō Album no Kanojo-tachi",
+          "caption": "©三河ごーすと・伸びた髪／講談社"
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HYq63mlasAAPRJ2.webp",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá romântico Sotsugyō Album no Kanojo-tachi (The Girls of the Graduation Album), escrito por Ghost Mikawa e ilustrado por Takami Nobi, terá uma adaptação para anime, conforme anunciado pela editora Kodansha.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " romântico "
+            },
+            {
+              "text": "Sotsugyō Album no Kanojo-tachi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "The Girls of the Graduation Album",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), escrito por "
+            },
+            {
+              "text": "Ghost Mikawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e ilustrado por "
+            },
+            {
+              "text": "Takami Nobi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", terá uma adaptação para "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": ", conforme anunciado pela editora "
+            },
+            {
+              "text": "Kodansha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Free Fire: Daybreak confirma estreia em abril de 2027",
+              "runs": [
+                {
+                  "text": "Free Fire: Daybreak confirma estreia em abril de 2027",
+                  "href": "https://animenew.com.br/free-fire-daybreak-estreia-abril-2027"
+                }
+              ]
+            },
+            {
+              "text": "Dengeki Daisy revela novas vozes e músicas em trailer",
+              "runs": [
+                {
+                  "text": "Dengeki Daisy revela novas vozes e músicas em trailer",
+                  "href": "https://animenew.com.br/dengeki-daisy-anime-trailer-elenco-estreia"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Sotsugyo-Album-no-Kanojo-tachi.webp",
+          "alt": "Sotsugyō Album no Kanojo-tachi",
+          "caption": "©三河ごーすと・伸びた髪／講談社"
+        },
+        {
+          "type": "heading",
+          "text": "História sobre Meguru Kanae",
+          "runs": [
+            {
+              "text": "História sobre "
+            },
+            {
+              "text": "Meguru Kanae",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A obra acompanha Meguru Kanae, um estudante universitário apaixonado por cinema. Durante a infância e adolescência, ele conheceu garotas por quem desenvolveu sentimentos, mas nenhum desses relacionamentos avançou.",
+          "runs": [
+            {
+              "text": "A obra acompanha "
+            },
+            {
+              "text": "Meguru Kanae",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", um estudante universitário apaixonado por cinema. Durante a infância e adolescência, ele conheceu garotas por quem desenvolveu sentimentos, mas nenhum desses relacionamentos avançou."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao ingressar na universidade, Meguru decide deixar o amor de lado e concentrar seus esforços nas atividades do clube de cinema. Entretanto, sua decisão muda quando conhece Sora Otsuka, uma integrante do mesmo clube por quem acaba se apaixonando.",
+          "runs": [
+            {
+              "text": "Ao ingressar na universidade, Meguru decide deixar o amor de lado e concentrar seus esforços nas atividades do clube de cinema. Entretanto, sua decisão muda quando conhece Sora Otsuka, uma integrante do mesmo clube por quem acaba se apaixonando."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Mangá começou em 2025",
+          "runs": [
+            {
+              "text": "Mangá começou em 2025",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A história ainda reserva reencontros inesperados com três garotas por quem o protagonista já teve sentimentos durante sua infância. Ghost Mikawa e Takami Nobi iniciaram a publicação em fevereiro de 2025, no serviço Magazine Pocket. A série também está disponível na plataforma Comic Days.",
+          "runs": [
+            {
+              "text": "A história ainda reserva reencontros inesperados com três garotas por quem o protagonista já teve sentimentos durante sua infância. Ghost Mikawa e Takami Nobi iniciaram a publicação em fevereiro de 2025, no serviço "
+            },
+            {
+              "text": "Magazine Pocket",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A série também está disponível na plataforma Comic Days."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Comentário dos autores sobre o anúncio do anime",
+          "runs": [
+            {
+              "text": "Comentário dos autores sobre o anúncio do anime"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A autora Gōsuto Mikawa e a ilustradora Nobita Kami comentaram sobre o anúncio da adaptação para anime:",
+          "runs": [
+            {
+              "text": "A autora "
+            },
+            {
+              "text": "Gōsuto Mikawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e a ilustradora Nobita Kami comentaram sobre o anúncio da adaptação para anime:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HYq63mlasAAPRJ2.webp"
+        },
+        {
+          "type": "paragraph",
+          "text": "Contudo a Kodansha lançou o quinto volume compilado em 17 de agosto, enquanto o sexto volume tem publicação prevista para 7 de dezembro de 2026.",
+          "runs": [
+            {
+              "text": "Contudo a Kodansha lançou o quinto volume compilado em 17 de agosto, enquanto o sexto volume tem publicação prevista para 7 de dezembro de 2026."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ademais Ghost Mikawa também é conhecido por Days With My Stepsister e My Friend’s Little Sister Has It In for Me!, obras que já receberam adaptações em anime.",
+          "runs": [
+            {
+              "text": "Ademais Ghost Mikawa também é conhecido por Days With My Stepsister e My Friend’s Little Sister Has It In for Me!, obras que já receberam adaptações em anime."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: X @sotsual_kanojo",
+          "runs": [
+            {
+              "text": "Fonte: X "
+            },
+            {
+              "text": "@sotsual_kanojo",
+              "href": "https://x.com/sotsual_kanojo"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Sotsugyō Album no Kanojo-tachi ganhará anime.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Sotsugyō Album no Kanojo-tachi ganhará anime",
+              "href": "https://animenew.com.br/sotsugyo-album-no-kanojo-tachi-anime/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-05T12:22:38.000Z",
+      "updatedAt": "2026-12-05T12:22:38.000Z",
+      "expiresAt": "2026-12-12T12:22:38.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/sotsugyo-album-no-kanojo-tachi-anime",
+          "publishedAt": "2026-12-05T12:22:38.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 269,
+      "qualityScore": 0.979,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 15,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-beee9ec1",
+      "slug": "dengeki-daisy-revela-novas-vozes-e-musicas-em-trailer-animenew-beee9ec1",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Dengeki Daisy revela novas vozes e músicas em trailer",
+      "originalTitle": "Dengeki Daisy revela novas vozes e músicas em trailer",
+      "summary": "O anime Dengeki Daisy divulgou seu segundo trailer, confirmando quatro novos integrantes do elenco, as músicas-tema e a estreia para 9 de janeiro de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Dengeki Daisy",
+        "Studio Deen"
+      ],
+      "url": "https://animenew.com.br/dengeki-daisy-anime-trailer-elenco-estreia",
+      "sourceUrl": "https://animenew.com.br/dengeki-daisy-anime-trailer-elenco-estreia",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Dengeki-Daisy-revela-novas-vozes-e-musicas-em-trailer.webp",
+      "mediaQuery": "Dengeki Daisy revela novas vozes e músicas em trailer",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/F-Koz2-ciZI"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime Dengeki Daisy divulgou seu segundo trailer, confirmando quatro novos integrantes do elenco, as músicas-tema e a estreia para 9 de janeiro de 2027.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Dengeki Daisy",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou seu segundo trailer, confirmando quatro novos integrantes do elenco, as músicas-tema e a estreia para 9 de janeiro de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Free Fire: Daybreak confirma estreia em abril de 2027",
+              "runs": [
+                {
+                  "text": "Free Fire: Daybreak confirma estreia em abril de 2027",
+                  "href": "https://animenew.com.br/free-fire-daybreak-estreia-abril-2027"
+                }
+              ]
+            },
+            {
+              "text": "Killer Shark in Another World ganhará anime",
+              "runs": [
+                {
+                  "text": "Killer Shark in Another World ganhará anime",
+                  "href": "https://animenew.com.br/killer-shark-in-another-world-anime"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade foi apresentada durante um evento no Kitakyushu Pop Culture Festival. O vídeo também apresenta trechos da abertura, intitulada “Blue Daisy”, interpretada por Tani Yuuki, e do encerramento “Aikotoba”, de Leina.",
+          "runs": [
+            {
+              "text": "A novidade foi apresentada durante um evento no Kitakyushu Pop Culture Festival. O vídeo também apresenta trechos da abertura, intitulada “Blue Daisy”, interpretada por Tani Yuuki, e do encerramento “Aikotoba”, de Leina."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=F-Koz2-ciZI",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/F-Koz2-ciZI"
+        },
+        {
+          "type": "heading",
+          "text": "Novo elenco e estreia",
+          "runs": [
+            {
+              "text": "Novo elenco e estreia",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Os novos dubladores anunciados são Rikiya Koyama como Kazumasa Ando, Sally Amaki como Rena Ichinose, Hiiro Ishibashi como Kiyoshi Hasegawa e Anna Nagase como Haruka Sawaguchi.",
+          "runs": [
+            {
+              "text": "Os novos dubladores anunciados são Rikiya Koyama como Kazumasa Ando, Sally Amaki como Rena Ichinose, Hiiro Ishibashi como Kiyoshi Hasegawa e Anna Nagase como Haruka Sawaguchi."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A estreia acontecerá nos canais Tokyo MX, Tochigi TV, Gunma TV e BS11, às 23h30 (horário do Japão). A transmissão também passará pela MBS. A série terá dois cours consecutivos, totalizando aproximadamente seis meses de exibição.",
+          "runs": [
+            {
+              "text": "A estreia acontecerá nos canais Tokyo MX, Tochigi TV, Gunma TV e BS11, às 23h30 (horário do Japão). A transmissão também passará pela MBS. A série terá dois cours consecutivos, totalizando aproximadamente seis meses de exibição."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Crunchyroll ficará responsável pela distribuição internacional e exibirá o primeiro episódio durante a Anime Frontier, em 6 de dezembro de 2026.",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "Crunchyroll",
+              "href": "https://animenew.com.br/tag/crunchyroll/"
+            },
+            {
+              "text": " ficará responsável pela distribuição internacional e exibirá o primeiro episódio durante a Anime Frontier, em 6 de dezembro de 2026."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História e produção",
+          "runs": [
+            {
+              "text": "História e produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A obra adapta o mangá shoujo de Kyousuke Motomi, publicado entre 2007 e 2013. A trama acompanha Teru Kurebayashi, uma jovem órfã que mantém contato com uma figura misteriosa chamada DAISY por meio do celular deixado pelo irmão.",
+          "runs": [
+            {
+              "text": "A obra adapta o "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " shoujo de "
+            },
+            {
+              "text": "Kyousuke Motomi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", publicado entre 2007 e 2013. A trama acompanha Teru Kurebayashi, uma jovem órfã que mantém contato com uma figura misteriosa chamada DAISY por meio do celular deixado pelo irmão."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A animação está sob responsabilidade do Studio DEEN, com direção de Sota Ueno e composição de série por Sawako Hirabayashi.",
+          "runs": [
+            {
+              "text": "A animação está sob responsabilidade do "
+            },
+            {
+              "text": "Studio DEEN",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com direção de Sota Ueno e composição de série por Sawako Hirabayashi."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "ANN",
+              "href": "https://www.animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Dengeki Daisy revela novas vozes e músicas em trailer.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Dengeki Daisy revela novas vozes e músicas em trailer",
+              "href": "https://animenew.com.br/dengeki-daisy-anime-trailer-elenco-estreia/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-05T12:11:56.000Z",
+      "updatedAt": "2026-12-05T12:11:56.000Z",
+      "expiresAt": "2026-12-12T12:11:56.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/dengeki-daisy-anime-trailer-elenco-estreia",
+          "publishedAt": "2026-12-05T12:11:56.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 245,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-3d2b2121",
+      "slug": "free-fire-daybreak-confirma-estreia-em-abril-de-2027-animenew-3d2b2121",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Free Fire: Daybreak confirma estreia em abril de 2027",
+      "originalTitle": "Free Fire: Daybreak confirma estreia em abril de 2027",
+      "summary": "O anime Free Fire: Daybreak, baseado no popular jogo battle royale da Garena, confirmou sua estreia para abril de 2027. A novidade foi anunciada no segundo trailer divulgado em 28 de novembro.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Free Fire",
+        "Free Fire Daybreak",
+        "Garena Free Fire"
+      ],
+      "url": "https://animenew.com.br/free-fire-daybreak-estreia-abril-2027",
+      "sourceUrl": "https://animenew.com.br/free-fire-daybreak-estreia-abril-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Free-Fire-Daybreak-confirma-estreia-em-abril-de-2027.webp",
+      "mediaQuery": "Free Fire: Daybreak confirma estreia em abril de 2027",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/y1rbze4vCI0"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime Free Fire: Daybreak, baseado no popular jogo battle royale da Garena, confirmou sua estreia para abril de 2027. A novidade foi anunciada no segundo trailer divulgado em 28 de novembro.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Free Fire: Daybreak",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", baseado no popular jogo "
+            },
+            {
+              "text": "battle royale",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " da "
+            },
+            {
+              "text": "Garena",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", confirmou sua estreia para abril de 2027. A novidade foi anunciada no segundo trailer divulgado em 28 de novembro."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Killer Shark in Another World ganhará anime",
+              "runs": [
+                {
+                  "text": "Killer Shark in Another World ganhará anime",
+                  "href": "https://animenew.com.br/killer-shark-in-another-world-anime"
+                }
+              ]
+            },
+            {
+              "text": "As a Reincarnated Aristocrat revela novos dubladores na 3ª temporada",
+              "runs": [
+                {
+                  "text": "As a Reincarnated Aristocrat revela novos dubladores na 3ª temporada",
+                  "href": "https://animenew.com.br/as-a-reincarnated-aristocrat-temporada-3-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O vídeo apresenta novas cenas da produção e confirma o período de lançamento da série. Além disso, o primeiro episódio terá uma exibição mundial antecipada durante a CCXP26, em São Paulo, no dia 5 de dezembro de 2026.",
+          "runs": [
+            {
+              "text": "O vídeo apresenta novas cenas da produção e confirma o período de lançamento da série. Além disso, o primeiro episódio terá uma exibição mundial antecipada durante a CCXP26, em São Paulo, no dia 5 de dezembro de 2026."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=y1rbze4vCI0",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/y1rbze4vCI0"
+        },
+        {
+          "type": "heading",
+          "text": "História de Free Fire: Daybreak",
+          "runs": [
+            {
+              "text": "História de Free Fire: Daybreak",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acontece na cidade futurista de New Dawn, controlada pela poderosa Horizon Corporation. A protagonista Kelly, de 16 anos, acaba envolvida no experimental Project Bloom e desperta uma habilidade especial chamada Limit Break, capaz de desbloquear qualquer coisa que tenha sido selada.",
+          "runs": [
+            {
+              "text": "A trama acontece na cidade futurista de New Dawn, controlada pela poderosa Horizon Corporation. A protagonista Kelly, de 16 anos, acaba envolvida no experimental Project Bloom e desperta uma habilidade especial chamada Limit Break, capaz de desbloquear qualquer coisa que tenha sido selada."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao lado de novos aliados, ela começa a investigar os segredos da corporação enquanto fragmentos de seu passado vêm à tona.",
+          "runs": [
+            {
+              "text": "Ao lado de novos aliados, ela começa a investigar os segredos da corporação enquanto fragmentos de seu passado vêm à tona."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Equipe de produção",
+          "runs": [
+            {
+              "text": "Equipe de produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Ken Takahashi (Ragna Crimson) dirige o anime no estúdio Candy Box. Hotaru Asafuji cuida dos roteiros e da composição da série, enquanto a Sus4 Inc. produz a trilha sonora.",
+          "runs": [
+            {
+              "text": "Ken Takahashi (Ragna Crimson) dirige o anime no estúdio Candy Box. Hotaru Asafuji cuida dos roteiros e da composição da série, enquanto a Sus4 Inc. produz a trilha sonora."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Por fim a produção é uma parceria entre Kadokawa e Garena, com previsão de transmissão e distribuição mundial.",
+          "runs": [
+            {
+              "text": "Por fim a produção é uma parceria entre Kadokawa e Garena, com previsão de transmissão e distribuição mundial."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Free Fire: Daybreak confirma estreia em abril de 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Free Fire: Daybreak confirma estreia em abril de 2027",
+              "href": "https://animenew.com.br/free-fire-daybreak-estreia-abril-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-05T12:06:28.000Z",
+      "updatedAt": "2026-12-05T12:06:28.000Z",
+      "expiresAt": "2026-12-12T12:06:28.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/free-fire-daybreak-estreia-abril-2027",
+          "publishedAt": "2026-12-05T12:06:28.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 227,
+      "qualityScore": 0.969,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-836f13e2",
       "slug": "jojo-s-bizarre-adventure-proxima-temporada-de-steel-ball-run-estreia-em-junho-de-2027-jbox-836f13e2",
@@ -4186,7 +5800,7 @@
       "sourceCount": 1,
       "readingMinutes": 1,
       "wordCount": 210,
-      "qualityScore": 0.966,
+      "qualityScore": 0.906,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
