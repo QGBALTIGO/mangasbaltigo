@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:56:34.208Z",
+  "generatedAt": "2026-12-09T05:33:58.324Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -65,7 +65,7 @@
     "withOrderedMedia": 22,
     "skippedTranslation": 0,
     "skippedQuality": 22,
-    "durationMs": 9130
+    "durationMs": 9825
   },
   "items": [
     {
@@ -588,7 +588,7 @@
       ],
       "contentMode": "full",
       "publishedAt": "2026-12-08T17:55:29.000Z",
-      "updatedAt": "2026-12-08T17:56:03.000Z",
+      "updatedAt": "2026-12-08T23:00:02.000Z",
       "expiresAt": "2026-12-15T17:55:29.000Z",
       "category": "Notícias",
       "eventType": "OTHER",
