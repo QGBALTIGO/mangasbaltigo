@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-09T05:33:58.324Z",
+  "generatedAt": "2026-12-09T19:22:41.319Z",
   "source": "AniNexus Noticias",
   "freshnessWindowDays": 21,
   "total": 8,
   "items": [
+    {
+      "id": "5-2WvLWOuTI",
+      "videoId": "5-2WvLWOuTI",
+      "title": "Gachiakuta: Novo trailer confirma 2ª temporada para 2027",
+      "articleTitle": "Gachiakuta: Novo trailer confirma 2ª temporada para 2027",
+      "kind": "TRAILER",
+      "publishedAt": "2026-12-09T13:09:59.000Z",
+      "source": "JBox",
+      "articlePath": "/noticias/gachiakuta-novo-trailer-confirma-2-temporada-para-2027-jbox-9b5add47",
+      "thumbnail": "https://i.ytimg.com/vi/5-2WvLWOuTI/maxresdefault.jpg",
+      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/gachiakuta-2a-temporada-destacada.jpg"
+    },
+    {
+      "id": "HJNQa9poWIc",
+      "videoId": "HJNQa9poWIc",
+      "title": "‘Pokémon: Wild Card’ ganha previsão de estreia em novo teaser",
+      "articleTitle": "‘Pokémon: Wild Card’ ganha previsão de estreia em novo teaser",
+      "kind": "TEASER",
+      "publishedAt": "2026-12-09T12:34:58.000Z",
+      "source": "JBox",
+      "articlePath": "/noticias/pokemon-wild-card-ganha-previsao-de-estreia-em-novo-teaser-jbox-55aefa8e",
+      "thumbnail": "https://i.ytimg.com/vi/HJNQa9poWIc/maxresdefault.jpg",
+      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/pokemon-wild-card-destacada.jpg"
+    },
     {
       "id": "r9DnqHnNDh4",
       "videoId": "r9DnqHnNDh4",
@@ -41,18 +65,6 @@
       "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Magical-Buffs-revela-novas-vozes-e-musica-de-encerramento.webp"
     },
     {
-      "id": "5-2WvLWOuTI",
-      "videoId": "5-2WvLWOuTI",
-      "title": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-      "articleTitle": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-      "kind": "PV",
-      "publishedAt": "2026-12-08T13:29:07.000Z",
-      "source": "AnimeNew",
-      "articlePath": "/noticias/gachiakuta-confirma-estreia-da-2-temporada-em-2027-animenew-3b56c51f",
-      "thumbnail": "https://i.ytimg.com/vi/5-2WvLWOuTI/maxresdefault.jpg",
-      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Gachiakuta-confirma-estreia-da-2a-temporada-em-2027.webp"
-    },
-    {
       "id": "P1819uxciP8",
       "videoId": "P1819uxciP8",
       "title": "Bless revela música de abertura em novo trailer",
@@ -87,18 +99,6 @@
       "articlePath": "/noticias/monster-strike-revela-elenco-de-novo-anime-mera-death-animenew-a9a7466d",
       "thumbnail": "https://i.ytimg.com/vi/2RWXwvhXWNs/maxresdefault.jpg",
       "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Monster-Strike-revela-elenco-de-novo-anime-Mera%C3%97Death.webp"
-    },
-    {
-      "id": "EvwqBJKzcOY",
-      "videoId": "EvwqBJKzcOY",
-      "title": "The One Piece: Reboot ganha data de estreia em novo trailer",
-      "articleTitle": "The One Piece: Reboot ganha data de estreia em novo trailer",
-      "kind": "TRAILER",
-      "publishedAt": "2026-12-02T18:55:54.000Z",
-      "source": "JBox",
-      "articlePath": "/noticias/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer-jbox-698c7d48",
-      "thumbnail": "https://i.ytimg.com/vi/EvwqBJKzcOY/maxresdefault.jpg",
-      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-destacada.jpg"
     }
   ]
 }

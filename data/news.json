@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:33:58.324Z",
+  "generatedAt": "2026-12-09T19:22:41.319Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 34,
+      "count": 35,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,1733 @@
     }
   ],
   "stats": {
-    "collected": 44,
+    "collected": 45,
     "grouped": 22,
     "published": 22,
     "newStories": 22,
     "fullArticles": 22,
     "previewArticles": 0,
-    "avgWords": 289,
+    "avgWords": 326,
     "withHeroImage": 22,
     "withOrderedMedia": 22,
     "skippedTranslation": 0,
     "skippedQuality": 22,
-    "durationMs": 9825
+    "durationMs": 18774
   },
   "items": [
+    {
+      "id": "jbox-d4dd44c9",
+      "slug": "como-frank-miller-ajudou-a-abrir-portas-para-o-manga-nas-americas-jbox-d4dd44c9",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Como Frank Miller ajudou a abrir portas para o mangá nas Américas",
+      "originalTitle": "Como Frank Miller ajudou a abrir portas para o mangá nas Américas",
+      "summary": "Em 1983, nas páginas da revista Comics Interview #2, Frank Miller posava encarando a câmera logo abaixo de um pôster americano de Shogun Assassin, a versão dublada e remontada para o público dos EUA dos filmes de Lobo Solitário, obra seminal de Kazuo Koike e Goseki Kojima publicada no Japão a partir de 1970. Pouco tempo depois, em 1987, Frank Miller resumiu bem o seu primeiro impacto com a obra:",
+      "author": "Matheus Mossmann",
+      "tags": [
+        "Artigos",
+        "Mangá",
+        "frank miller",
+        "Lobo Solitário",
+        "ronin",
+        "ronin frank miller"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/09/como-frank-miller-ajudou-a-abrir-portas-para-o-manga-nas-americas",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/09/como-frank-miller-ajudou-a-abrir-portas-para-o-manga-nas-americas",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/frankmiller_destaque.jpg",
+      "mediaQuery": "Como Frank Miller ajudou a abrir portas para o mangá nas Américas",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/frankmiller002.jpeg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/quadro-ronin-01.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/intro-Lone-Wolf.jpeg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/lonewolf-first.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/sincity-contraste.jpeg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Em 1983, nas páginas da revista Comics Interview #2, Frank Miller posava encarando a câmera logo abaixo de um pôster americano de Shogun Assassin, a versão dublada e remontada para o público dos EUA dos filmes de Lobo Solitário, obra seminal de Kazuo Koike e Goseki Kojima publicada no Japão a partir de 1970. Pouco tempo depois, em 1987, Frank Miller resumiu bem o seu primeiro impacto com a obra:",
+          "runs": [
+            {
+              "text": "Em 1983, nas páginas da revista "
+            },
+            {
+              "text": "Comics Interview",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " #2, "
+            },
+            {
+              "text": "Frank Miller",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " posava encarando a câmera logo abaixo de um pôster americano de "
+            },
+            {
+              "text": "Shogun Assassin",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", a versão dublada e remontada para o público dos EUA dos filmes de "
+            },
+            {
+              "text": "Lobo Solitário",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", obra seminal de Kazuo Koike e Goseki Kojima publicada no Japão a partir de 1970. Pouco tempo depois, em 1987, Frank Miller resumiu bem o seu primeiro impacto com a obra:"
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "Uma amiga, Laurie Sutton, me entregou uma “lista telefônica” com a pintura em aquarela de um samurai na contracapa. Bem, tinha a grossura de uma lista telefônica, de qualquer forma. Laurie me disse que os japoneses gostam de seus quadrinhos grossos e me poupou horas de confusão ao informar que o que eu achava ser a contracapa era, na verdade, a capa. Os japoneses leem da direita para a esquerda, ela explicou, não da esquerda para a direita, como nós. Assim orientado, sentei-me com um capítulo de Lobo Solitário (Lone Wolf and Cub) e dei uma olhada. 250 páginas depois, eu estava balbuciando feito um idiota. Sinceramente, eu não sabia o que elogiar primeiro.",
+          "runs": [
+            {
+              "text": "Uma amiga, Laurie Sutton, me entregou uma “lista telefônica” com a pintura em aquarela de um samurai na contracapa. Bem, tinha a grossura de uma lista telefônica, de qualquer forma. Laurie me disse que os japoneses gostam de seus quadrinhos grossos e me poupou horas de confusão ao informar que o que eu achava ser a contracapa era, na verdade, a capa. Os japoneses leem da direita para a esquerda, ela explicou, não da esquerda para a direita, como nós. Assim orientado, sentei-me com um capítulo de "
+            },
+            {
+              "text": "Lobo Solitário",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " (Lone Wolf and Cub) e dei uma olhada. 250 páginas depois, eu estava balbuciando feito um idiota. Sinceramente, eu não sabia o que elogiar primeiro."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/frankmiller002.jpeg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Frank Miller e Itto Ogami em 1983 | Imagem: Comics Interview #2",
+          "runs": [
+            {
+              "text": "Frank Miller e Itto Ogami em 1983 | Imagem: Comics Interview #2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Naquela época, os quadrinhos americanos viviam entupidos de balões herdados da Era de Prata, com verdadeiros discursos ao longo das páginas, que muitas vezes deixava tudo bem enfadonho. Ao decifrar a obra de baluartes como Koike e Kojima, Miller encontrou uma proposta frente ao padrão Marvel e DC, usando espaço negativo, um contraste bastante agressivo de luz e sombra do gekiga (a vertente adulta e realista dos mangás dos anos 1960 e 1970) e uma certa “descompressão” narrativa em que páginas inteiras são dedicadas ao silêncio e à tensão antes de um golpe fatal. Um misto de velocidade e serenidade.",
+          "runs": [
+            {
+              "text": "Naquela época, os quadrinhos americanos viviam entupidos de balões herdados da Era de Prata, com verdadeiros discursos ao longo das páginas, que muitas vezes deixava tudo bem enfadonho. Ao decifrar a obra de baluartes como Koike e Kojima, Miller encontrou uma proposta frente ao padrão Marvel e DC, usando espaço negativo, um contraste bastante agressivo de luz e sombra do "
+            },
+            {
+              "text": "gekiga",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " (a vertente adulta e realista dos mangás dos anos 1960 e 1970) e uma certa “descompressão” narrativa em que páginas inteiras são dedicadas ao silêncio e à tensão antes de um golpe fatal. Um misto de velocidade e serenidade."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Foi bebendo dessa estética que Miller transformou os super-heróis americanos. Quando assumiu Demolidor e, logo depois, desenhou a minissérie clássica Eu, Wolverine (1982) ao lado de Chris Claremont, Frank deu uma apaziguada nas tagarelices da Marvel com coreografias secas inspiradas no cinema de samurais, introduziu ninjas (temática em alta nos anos 1980 no Ocidente), códigos de honra e duelos decididos em um único corte. Já em Elektra, personagem criada pelo autor, conhecemos uma kunoichi trágica, movida pelo fatalismo das heroínas de mangás como Lady Snowblood (Shurayuki-hime, também de Kazuo Koike). Ali podemos conferir uma narrativa que abandona o realismo ocidental tradicional em favor de fluxos rápidos, enquadramentos complexos e uma altamente estilizada violência, quando a ação comunica muito mais do que qualquer texto.",
+          "runs": [
+            {
+              "text": "Foi bebendo dessa estética que Miller transformou os super-heróis americanos. Quando assumiu "
+            },
+            {
+              "text": "Demolidor",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e, logo depois, desenhou a minissérie clássica "
+            },
+            {
+              "text": "Eu, Wolverine ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "(1982) ao lado de Chris Claremont, Frank deu uma apaziguada nas tagarelices da Marvel com coreografias secas inspiradas no cinema de samurais, introduziu ninjas (temática em alta nos anos 1980 no Ocidente), códigos de honra e duelos decididos em um único corte. Já em "
+            },
+            {
+              "text": "Elektra",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", personagem criada pelo autor, conhecemos uma "
+            },
+            {
+              "text": "kunoichi",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " trágica, movida pelo fatalismo das heroínas de mangás como "
+            },
+            {
+              "text": "Lady Snowblood",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Shurayuki-hime",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", também de Kazuo Koike). Ali podemos conferir uma narrativa que abandona o realismo ocidental tradicional em favor de fluxos rápidos, enquadramentos complexos e uma altamente estilizada violência, quando a ação comunica muito mais do que qualquer texto."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ronin: o primeiro quadrinho “otaku” do Ocidente",
+          "runs": [
+            {
+              "text": "Ronin: o primeiro quadrinho “otaku” do Ocidente",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "O laboratório definitivo para essa fusão na obra de Miller foi Ronin (1983–1984). Após o sucesso estrondoso no Demolidor, a DC Comics deu a Miller carta branca, incluindo escolha de papel, ausência de anúncios e liberdade sobre os prazos.",
+          "runs": [
+            {
+              "text": "O laboratório definitivo para essa fusão na obra de Miller foi "
+            },
+            {
+              "text": "Ronin",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " (1983–1984). Após o sucesso estrondoso no "
+            },
+            {
+              "text": "Demolidor",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", a DC Comics deu a Miller carta branca, incluindo escolha de papel, ausência de anúncios e liberdade sobre os prazos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Como analisa o crítico Tom Shapira em um ensaio para o The Comics Journal, Ronin funciona quase como a primeira HQ “otaku” do Ocidente, sendo uma obra impulsionada pelo entusiasmo de um jovem autor obcecado pela cultura japonesa. Foi a forma que Frank encontrou de usar sua própria obra na indústria para deixar de ser um mero “empregado” das editoras e virar ele mesmo uma espécie de ronin (um samurai sem mestre) dentro do mercado americano.",
+          "runs": [
+            {
+              "text": "Como analisa o crítico Tom Shapira em um ensaio para o "
+            },
+            {
+              "text": "The Comics Journal",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.tcj.com/portrait-of-the-artist-as-a-young-otaku-frank-miller-and-ronin/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Ronin",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " funciona quase como a primeira HQ “otaku” do Ocidente, sendo uma obra impulsionada pelo entusiasmo de um jovem autor obcecado pela cultura japonesa. Foi a forma que Frank encontrou de usar sua própria obra na indústria para deixar de ser um mero “empregado” das editoras e virar ele mesmo uma espécie de "
+            },
+            {
+              "text": "ronin",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " (um samurai sem mestre) dentro do mercado americano."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/quadro-ronin-01.jpg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quadros de Ronin (1983)",
+          "runs": [
+            {
+              "text": "Quadros de Ronin (1983)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Em Ronin, Miller transporta um guerreiro feudal para uma Nova York pós-apocalíptica dominada pela corporação Aquarius e pela inteligência artificial Virgo, referenciando diretamente o traço de Goseki Kojima e adotando onomatopeias gigantescas integradas ao cenário e explosões visuais (coloridas por Lynn Varley) que dialogavam de igual para igual com a destruição de Neo-Tóquio em Akira — que Katsuhiro Otomo havia acabado de estrear no Japão. Ainda segundo a leitura de Shapira no The Comics Journal, o próprio protagonista jovem e isolado de Ronin (Billy Challas, que projeta sua identidade a partir de uma fantasia televisiva japonesa) antecipa a figura do nerd moderno que tenta moldar a realidade através da cultura pop que consome.",
+          "runs": [
+            {
+              "text": "Em Ronin, Miller transporta um guerreiro feudal para uma Nova York pós-apocalíptica dominada pela corporação Aquarius e pela inteligência artificial Virgo, referenciando diretamente o traço de Goseki Kojima e adotando onomatopeias gigantescas integradas ao cenário e explosões visuais (coloridas por Lynn Varley) que dialogavam de igual para igual com a destruição de Neo-Tóquio em "
+            },
+            {
+              "text": "Akira",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " — que Katsuhiro Otomo havia acabado de estrear no Japão. Ainda segundo a leitura de Shapira no "
+            },
+            {
+              "text": "The Comics Journal",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", o próprio protagonista jovem e isolado de "
+            },
+            {
+              "text": "Ronin",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " (Billy Challas, que projeta sua identidade a partir de uma fantasia televisiva japonesa) antecipa a figura do nerd moderno que tenta moldar a realidade através da cultura pop que consome."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "O “Selo Frank Miller” nas lojas",
+          "runs": [
+            {
+              "text": "O “Selo Frank Miller” nas lojas",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "Miller, no entanto, não ficou apenas na absorção estética dos mangás, já que ele atuou como o principal padrinho do Japão nos Estados Unidos. Até meados dos anos 1980, as comic shops americanas ainda resistiam aos quadrinhos japoneses em preto e branco, tratando tentativas anteriores, como Gen Pés Descalços (traduzido para inglês pela organização pacifista Project Gen) ou Golgo 13, pela Leed Comics, como meras curiosidades de nicho, impossíveis de vender para o público tradicional em larga escala.",
+          "runs": [
+            {
+              "text": "Miller, no entanto, não ficou apenas na absorção estética dos mangás, já que ele atuou como"
+            },
+            {
+              "text": " o principal padrinho do Japão nos Estados Unidos",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Até meados dos anos 1980, as "
+            },
+            {
+              "text": "comic shops",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " americanas ainda resistiam aos quadrinhos japoneses em preto e branco, tratando tentativas anteriores, como "
+            },
+            {
+              "text": "Gen Pés Descalços ",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": "(traduzido para inglês pela organização pacifista Project Gen) ou "
+            },
+            {
+              "text": "Golgo 13",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "pela Leed Comics, como meras curiosidades de nicho, impossíveis de vender para o público tradicional em larga escala."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/intro-Lone-Wolf.jpeg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Introdução de Frank Miller para o Vol. 1 de Lone Wolf & the Cub para a Press. | Imagem: Reprodução/Edição 1 (1987)",
+          "runs": [
+            {
+              "text": "Introdução de Frank Miller para o Vol. 1 de Lone Wolf & the Cub para a Press. | Imagem: Reprodução/Edição 1 (1987)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tudo isso mudou em 1987. Recém-saído do fenômeno Batman: O Cavaleiro das Trevas e de Batman: Ano Um, Miller era o nome mais poderoso da indústria dos quadrinhos. Quando a editora independente First Comics decidiu publicar Lobo Solitário (Lone Wolf and Cub), de Koike e Kojima, contratou Miller para ilustrar todas as capas das primeiras edições e escrever o texto de abertura da estreia, quando ele revelou seu primeiro contato com a obra — e você já conferiu lá no começo desta matéria.",
+          "runs": [
+            {
+              "text": "Tudo isso mudou em 1987. Recém-saído do fenômeno "
+            },
+            {
+              "text": "Batman: O Cavaleiro das Trevas",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " e de "
+            },
+            {
+              "text": "Batman: Ano Um",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", Miller era o nome mais poderoso da indústria dos quadrinhos. Quando a editora independente "
+            },
+            {
+              "text": "First Comics",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " decidiu publicar "
+            },
+            {
+              "text": "Lobo Solitário",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Lone Wolf and Cub",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), de Koike e Kojima, contratou Miller para"
+            },
+            {
+              "text": " ilustrar todas as capas",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " das primeiras edições e escrever o texto de abertura da estreia, quando ele revelou seu primeiro contato com a obra — e você já conferiu lá no começo desta matéria."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Foi essa versão que chegou ao Brasil no ano seguinte, pela Cedibra, e depois republicada pela Nova Sampa, incluindo capas desenhadas por artistas brasileiros, como Mozart Couto. Na gringa, parceiros de Miller, como o brilhante Bill Sienkiewicz (conhecido carinhosamente como 5h20), também participaram das artes de capa. Foi o primeiro quadrinho japonês lançado de forma oficial em nosso país.",
+          "runs": [
+            {
+              "text": "Foi essa versão que chegou ao Brasil no ano seguinte, pela "
+            },
+            {
+              "text": "Cedibra",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", e depois republicada pela Nova Sampa, incluindo capas desenhadas por artistas brasileiros, como Mozart Couto. Na gringa, parceiros de Miller, como o brilhante Bill Sienkiewicz (conhecido carinhosamente como 5h20), também participaram das artes de capa. Foi o primeiro quadrinho japonês lançado de forma oficial em nosso país."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/lonewolf-first.jpg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Os três primeiros volumes de Lone Wolf pela FIRST nos EUA",
+          "runs": [
+            {
+              "text": "Os três primeiros volumes de Lone Wolf pela FIRST nos EUA"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Como o próprio Toren Smith (responsável por trazer A Espada de Kamui, Appleseed, Ghost in the Shell ao Ocidente) reconheceu anos depois, o sucesso financeiro de Lobo Solitário com a chancela de um artista do patamar de Miller foi o que convenceu editoras como a Dark Horse a investirem pesado no licenciamento de mangás.",
+          "runs": [
+            {
+              "text": "Como o próprio Toren Smith (responsável por trazer "
+            },
+            {
+              "text": "A Espada de Kamui",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Appleseed",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Ghost in the Shell ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "ao Ocidente) "
+            },
+            {
+              "text": "reconheceu anos depois",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.darkhorse.com/interviews/toren-smith-1996-01-01/"
+            },
+            {
+              "text": ", ",
+              "href": "https://www.darkhorse.com/interviews/toren-smith-1996-01-01/"
+            },
+            {
+              "text": "o sucesso financeiro de "
+            },
+            {
+              "text": "Lobo Solitário",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " com a chancela de um artista do patamar de Miller foi o que convenceu editoras como a Dark Horse a investirem pesado no licenciamento de mangás."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nos anos 1990, Miller radicalizou seu traço de hiper contraste em Sin City, eliminando totalmente os meios-tons para trabalhar apenas com preto e branco puros, numa homenagem direta a Goseki Kojima. Depois, mergulhou na ética do sacrifício e do código bushido em 300.",
+          "runs": [
+            {
+              "text": "Nos anos 1990, Miller radicalizou seu traço de hiper contraste em "
+            },
+            {
+              "text": "Sin City",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", eliminando totalmente os meios-tons para trabalhar apenas com preto e branco puros, numa homenagem direta a Goseki Kojima. Depois, mergulhou na ética do sacrifício e do código "
+            },
+            {
+              "text": "bushido",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " em "
+            },
+            {
+              "text": "300",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/sincity-contraste.jpeg"
+        },
+        {
+          "type": "paragraph",
+          "text": "O belo contraste em preto e branco de Sin City",
+          "runs": [
+            {
+              "text": "O belo contraste em preto e branco de Sin City"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Antes da TV aberta e das grandes distribuidoras popularizarem os animês e mangás na América do Norte, a invasão japonesa nas prateleiras ocidentais começou pelas mãos de um americano obcecado por samurais que criou sua própria saga nos quadrinhos para mostrar aos leitores onde estava o futuro da mídia.",
+          "runs": [
+            {
+              "text": "Antes da TV aberta e das grandes distribuidoras popularizarem os animês e mangás na América do Norte, a invasão japonesa nas prateleiras ocidentais começou pelas mãos de um americano obcecado por samurais que criou sua própria saga nos quadrinhos para mostrar aos leitores onde estava o futuro da mídia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Frank Miller nos deixou neste domingo (6), aos 69 anos. Graças a essa inusitada ligação Nova York/Tóquio nos anos 1980, que segue de pé até hoje, sempre que um mangá ocupa o topo das listas de mais vendidos no Ocidente, há um pouco daquela fagulha criativa que, décadas atrás, apostou seu próprio prestígio para provar que as histórias japonesas poderiam ter lugar cativo nas nossas estantes.",
+          "runs": [
+            {
+              "text": "Frank Miller nos deixou neste domingo (6), aos 69 anos. Graças a essa inusitada ligação Nova York/Tóquio nos anos 1980, que segue de pé até hoje, sempre que um mangá ocupa o topo das listas de mais vendidos no Ocidente, há um pouco daquela fagulha criativa que, décadas atrás, apostou seu próprio prestígio para provar que as histórias japonesas poderiam ter lugar cativo nas nossas estantes."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "O texto presente é de responsabilidade de seu autor e não reflete necessariamente a opinião do site JBox.",
+          "runs": [
+            {
+              "text": "O texto presente é de responsabilidade de seu autor e não reflete necessariamente a opinião do site JBox.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-09T18:37:56.000Z",
+      "updatedAt": "2026-12-09T18:54:35.000Z",
+      "expiresAt": "2026-12-16T18:37:56.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/como-frank-miller-ajudou-a-abrir-portas-para-o-manga-nas-americas",
+          "publishedAt": "2026-12-09T18:37:56.000Z",
+          "author": "Matheus Mossmann"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 6,
+      "wordCount": 1174,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 29,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 5,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-7410cec2",
+      "slug": "cyberpulp-comix-entra-no-mercado-de-mangas-com-coletanea-de-yukinobu-hoshino-para-2027-jbox-7410cec2",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Cyberpulp Comix entra no mercado de mangás com coletânea de Yukinobu Hoshino para 2027",
+      "originalTitle": "Cyberpulp Comix entra no mercado de mangás com coletânea de Yukinobu Hoshino para 2027",
+      "summary": "Durante a última CCXP, mais uma nova editora abriu caminho para a publicação de mangás em nosso país. Trata-se da Cyberpulp Comix, uma novata independente nascida em 2025, tendo como foco a distribuição de títulos “inéditos, raros ou esquecidos” dos quadrinhos internacionais, como diz a descrição em seu site oficial.",
+      "author": "Rafael Jiback",
+      "tags": [
+        "Mangá",
+        "CCXP26",
+        "cyberpulp comix",
+        "hoshizora",
+        "mangá de ficcao cientifica",
+        "starlight",
+        "Yukinobu Hoshino"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/09/cyberpulp-comix-entra-no-mercado-de-mangas-com-coletanea-de-yukinobu-hoshino-para-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/09/cyberpulp-comix-entra-no-mercado-de-mangas-com-coletanea-de-yukinobu-hoshino-para-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/starlight-destacada.jpg",
+      "mediaQuery": "Cyberpulp Comix entra no mercado de mangás com coletânea de Yukinobu Hoshino para 2027",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/cyberpulpcomix-anuncioccxp-fotodolarc.jpeg",
+          "alt": "IMAGEM: Foto do painel de anúncios da Cyberpulp Comix",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/starlight-capajaponesa.jpg",
+          "alt": "imagem: capa japonesa de Starlight",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Durante a última CCXP, mais uma nova editora abriu caminho para a publicação de mangás em nosso país. Trata-se da Cyberpulp Comix, uma novata independente nascida em 2025, tendo como foco a distribuição de títulos “inéditos, raros ou esquecidos” dos quadrinhos internacionais, como diz a descrição em seu site oficial.",
+          "runs": [
+            {
+              "text": "Durante a última CCXP, mais uma nova editora abriu caminho para a publicação de mangás em nosso país. Trata-se da "
+            },
+            {
+              "text": "Cyberpulp Comix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", uma novata independente nascida em 2025, tendo como foco a distribuição de títulos “inéditos, raros ou esquecidos” dos quadrinhos internacionais, como diz a descrição em seu "
+            },
+            {
+              "text": "site oficial",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.cyberpulp.com.br/pagina/quem-somos"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Foi no painel da quinta-feira (3), que a Cyberpulp divulgou uma série de novos títulos de quadrinhos para 2027. Entre eles, o japonês STARLIGHT (ou Hoshisora). Nosso Larc, que chegou ao painel no finzinho, capturou a tela reunindo as capas das novas obras:",
+          "runs": [
+            {
+              "text": "Foi no painel da quinta-feira (3), que a Cyberpulp divulgou uma série de novos títulos de quadrinhos para 2027. Entre eles, o japonês "
+            },
+            {
+              "text": "STARLIGHT",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "(ou "
+            },
+            {
+              "text": "Hoshisora",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "). Nosso Larc, que chegou ao painel no finzinho, capturou a tela reunindo as capas das novas obras:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/cyberpulpcomix-anuncioccxp-fotodolarc.jpeg",
+          "alt": "IMAGEM: Foto do painel de anúncios da Cyberpulp Comix"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anúncios da Cyberpulp Comix na CCXP. | Foto: Leandro Gonçalo/JBox",
+          "runs": [
+            {
+              "text": "Anúncios da Cyberpulp Comix na CCXP. | Foto: Leandro Gonçalo/JBox"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "STARLIGHT é uma obra de ficção científica criada por Yukinobu Hoshino, que não é um autor inédito no Brasil. Ele também fez El Alamein e Outras Batalhas, que saiu lá em 2009 pela NewPOP.",
+          "runs": [
+            {
+              "text": "STARLIGHT",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é uma obra de ficção científica criada por"
+            },
+            {
+              "text": " Yukinobu Hoshino",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que não é um autor inédito no Brasil. Ele também fez "
+            },
+            {
+              "text": "El Alamein e Outras Batalhas",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", que saiu lá em 2009 pela NewPOP."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na verdade, o mangá é uma coletânea, lançada no Japão no ano passado pela Kawade Shobo Shinsha. Reúne alguns dos primeiros contos do autor como parte de uma seleção em comemoração aos seus 50 anos de carreira. Ao todo são 8 contos, além de alguns materiais inéditos e um posfácio do autor.",
+          "runs": [
+            {
+              "text": "Na verdade, o mangá é uma coletânea, lançada no Japão no ano passado pela Kawade Shobo Shinsha. Reúne alguns dos primeiros contos do autor como parte de uma seleção em comemoração aos seus"
+            },
+            {
+              "text": " 50 anos de carreira",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Ao todo são 8 contos, além de alguns materiais inéditos e um posfácio do autor."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/starlight-capajaponesa.jpg",
+          "alt": "imagem: capa japonesa de Starlight"
+        },
+        {
+          "type": "paragraph",
+          "text": "Capa japonesa. | Imagem: Divulgação/Kawade Shobo Shinsha",
+          "runs": [
+            {
+              "text": "Capa japonesa. | Imagem: Divulgação/Kawade Shobo Shinsha"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ainda não há detalhes de como será a edição nacional, tampouco previsão definida de publicação.",
+          "runs": [
+            {
+              "text": "Ainda não há detalhes de como será a edição nacional, tampouco previsão definida de publicação."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Painel da Cyberpulp Comix na CCXP",
+          "runs": [
+            {
+              "text": "Fonte:",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " Painel da Cyberpulp Comix na CCXP",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-09T17:05:11.000Z",
+      "updatedAt": "2026-12-09T17:05:44.000Z",
+      "expiresAt": "2026-12-16T17:05:11.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/cyberpulp-comix-entra-no-mercado-de-mangas-com-coletanea-de-yukinobu-hoshino-para-2027",
+          "publishedAt": "2026-12-09T17:05:11.000Z",
+          "author": "Rafael Jiback"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 235,
+      "qualityScore": 0.971,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-9b5add47",
+      "slug": "gachiakuta-novo-trailer-confirma-2-temporada-para-2027-jbox-9b5add47",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Gachiakuta: Novo trailer confirma 2ª temporada para 2027",
+      "originalTitle": "Gachiakuta: Novo trailer confirma 2ª temporada para 2027",
+      "summary": "Foi divulgado nas redes oficiais de Gachiakuta um novo trailer para o animê confirmando a estreia da segunda temporada para 2027. Não foram divulgados mais detalhes junto ao novo vídeo.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "2ª temporada de Gachiakuta",
+        "gachiakuta",
+        "novo trailer de gachiakuta"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/09/gachiakuta-novo-trailer-confirma-2a-temporada-para-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/09/gachiakuta-novo-trailer-confirma-2a-temporada-para-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/gachiakuta-2a-temporada-destacada.jpg",
+      "mediaQuery": "Gachiakuta: Novo trailer confirma 2ª temporada para 2027",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/5-2WvLWOuTI"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi divulgado nas redes oficiais de Gachiakuta um novo trailer para o animê confirmando a estreia da segunda temporada para 2027. Não foram divulgados mais detalhes junto ao novo vídeo.",
+          "runs": [
+            {
+              "text": "Foi divulgado nas redes oficiais de "
+            },
+            {
+              "text": "Gachiakuta",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "um novo trailer para o animê confirmando a "
+            },
+            {
+              "text": "estreia da segunda temporada para 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Não foram divulgados mais detalhes junto ao novo vídeo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira:",
+          "runs": [
+            {
+              "text": "Confira:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=5-2WvLWOuTI",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/5-2WvLWOuTI"
+        },
+        {
+          "type": "paragraph",
+          "text": "A primeira temporada de Gachiakuta foi exibida entre julho e dezembro do ano passado. A série é uma produção do Bones Film, estúdio subsidiário do Bones. Fumihiko Suganuma foi responsável pela direção e a coordenação do roteiro ficou nas mãos de Hiroshi Seko. A Crunchyroll exibe o animê, contando com dublagem em português.",
+          "runs": [
+            {
+              "text": "A primeira temporada de "
+            },
+            {
+              "text": "Gachiakuta",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " foi exibida entre julho e dezembro do ano passado. A série é uma produção do "
+            },
+            {
+              "text": "Bones Film",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", estúdio subsidiário do Bones. "
+            },
+            {
+              "text": "Fumihiko Suganuma",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " foi responsável pela direção e a coordenação do roteiro ficou nas mãos de "
+            },
+            {
+              "text": "Hiroshi Seko",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " exibe o animê, contando com "
+            },
+            {
+              "text": "dublagem em português",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Gachiakuta é protagonizado por Rudo, um rapaz que mora em uma cidade flutuante que é usada pelos ricos para descartar não só lixo, como também pessoas indesejadas. Após ser acusado por um assassinato que não cometeu, Rudo é jogado no Abismo, um lugar tomado por criaturas mutantes formadas pelo acúmulo de lixo. Depois de se unir aos Zeladores, Rudo busca o poder não só para enfrentar os monstros, mas também os ricos corruptos.",
+          "runs": [
+            {
+              "text": "Gachiakuta",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é protagonizado por Rudo, um rapaz que mora em uma cidade flutuante que é usada pelos ricos para descartar não só lixo, como também pessoas indesejadas. Após ser acusado por um assassinato que não cometeu, Rudo é jogado no Abismo, um lugar tomado por criaturas mutantes formadas pelo acúmulo de lixo. Depois de se unir aos Zeladores, Rudo busca o poder não só para enfrentar os monstros, mas também os ricos corruptos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá original é uma obra criada por Kei Urana que começou a ser publicada na Shonen Magazine em 2022. São 19 volumes lançados até então pela Kodansha — a Panini publica o mangá no Brasil desde 2024.",
+          "runs": [
+            {
+              "text": "O mangá original é uma obra criada por "
+            },
+            {
+              "text": "Kei Urana",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " que começou a ser publicada na "
+            },
+            {
+              "text": "Shonen Magazine",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " em 2022. São 19 volumes lançados até então pela Kodansha — a "
+            },
+            {
+              "text": "Panini",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " publica o mangá no Brasil desde 2024."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Gachiakuta (YouTube)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Gachiakuta (YouTube)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://youtu.be/5-2WvLWOuTI"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-09T13:09:59.000Z",
+      "updatedAt": "2026-12-09T13:10:28.000Z",
+      "expiresAt": "2026-12-16T13:09:59.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/gachiakuta-novo-trailer-confirma-2a-temporada-para-2027",
+          "publishedAt": "2026-12-09T13:09:59.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 215,
+      "qualityScore": 0.965,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 9,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-55aefa8e",
+      "slug": "pokemon-wild-card-ganha-previsao-de-estreia-em-novo-teaser-jbox-55aefa8e",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Pokémon: Wild Card’ ganha previsão de estreia em novo teaser",
+      "originalTitle": "‘Pokémon: Wild Card’ ganha previsão de estreia em novo teaser",
+      "summary": "Foi divulgado durante a cerimônia de encerramento do Campeonato Mundial Pokémon 2026 um novo teaser para o filme Pokémon: Wild Card, confirmando o lançamento da produção para o 3º trimestre de 2027 no Japão.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Cinema",
+        "TCG",
+        "Pokémon Estampas Ilustradas",
+        "pokemon tcg",
+        "Pokémon: Wild Card"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/09/pokemon-wild-card-ganha-previsao-de-estreia-em-novo-teaser",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/09/pokemon-wild-card-ganha-previsao-de-estreia-em-novo-teaser",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/pokemon-wild-card-destacada.jpg",
+      "mediaQuery": "‘Pokémon: Wild Card’ ganha previsão de estreia em novo teaser",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/HJNQa9poWIc"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi divulgado durante a cerimônia de encerramento do Campeonato Mundial Pokémon 2026 um novo teaser para o filme Pokémon: Wild Card, confirmando o lançamento da produção para o 3º trimestre de 2027 no Japão.",
+          "runs": [
+            {
+              "text": "Foi divulgado durante a cerimônia de encerramento do Campeonato Mundial Pokémon 2026 um novo teaser para o filme "
+            },
+            {
+              "text": "Pokémon: Wild Card",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", confirmando o lançamento da produção para o 3º trimestre de 2027 no Japão."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O novo vídeo foi divulgado oficialmente no canal em português da franquia:",
+          "runs": [
+            {
+              "text": "O novo vídeo foi divulgado oficialmente no canal em português da franquia:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=HJNQa9poWIc",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/HJNQa9poWIc"
+        },
+        {
+          "type": "paragraph",
+          "text": "Foi informado também que a história de Wild Card se passa no nosso mundo ao invés de um mundo fantasioso como é de praxe na franquia — algo que condiz com a premissa do longa, já que ele tem foco nas Estampas Ilustradas, as cartas colecionáveis de Pokémon que contam com seu próprio formato de jogo.",
+          "runs": [
+            {
+              "text": "Foi informado também que a história de "
+            },
+            {
+              "text": "Wild Card",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " se passa no nosso mundo ao invés de um mundo fantasioso como é de praxe na franquia — algo que condiz com a premissa do longa, já que ele tem foco nas "
+            },
+            {
+              "text": "Estampas Ilustradas",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", as cartas colecionáveis de "
+            },
+            {
+              "text": "Pokémon",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " que contam com seu próprio formato de jogo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A The Pokémon Company divulgou a sinopse do filme. Confira:",
+          "runs": [
+            {
+              "text": "A The Pokémon Company divulgou a sinopse do filme. Confira:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Em uma ponte iluminada por luzes neon em Hakata, Fukuoka, com o capuz cobrindo o rosto, Mikiya passou mais um dia disputando batalhas de Pokémon Estampas Ilustradas pelas ruas. Ele batalha com um estilo perspicaz e imprevisível usando uma arma secreta, sua “wild card”: Mimikyu. Em busca de oponentes cada vez mais fortes, Mikiya deixa Fukuoka sozinho, seguindo para Kyoto e depois para Tóquio. Ao longo do caminho, ele encontra muitos jogadores e trava intensas batalhas contra eles, cada um com sua própria “wild card” de Pokémon. Em busca da vitória com o Pokémon que ama, Mikiya inicia sua jornada pelo Japão com sua carta de Mimikyu.",
+          "runs": [
+            {
+              "text": "Em uma ponte iluminada por luzes neon em Hakata, Fukuoka, com o capuz cobrindo o rosto, Mikiya passou mais um dia disputando batalhas de Pokémon Estampas Ilustradas pelas ruas. Ele batalha com um estilo perspicaz e imprevisível usando uma arma secreta, sua “wild card”: Mimikyu. Em busca de oponentes cada vez mais fortes, Mikiya deixa Fukuoka sozinho, seguindo para Kyoto e depois para Tóquio. Ao longo do caminho, ele encontra muitos jogadores e trava intensas batalhas contra eles, cada um com sua própria “wild card” de Pokémon. Em busca da vitória com o Pokémon que ama, Mikiya inicia sua jornada pelo Japão com sua carta de Mimikyu.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Katsuhiko Kitada (diretor de animação em The Rolling Girls) assina a direção, enquanto o design de personagens é de Akemi Hayashi (Banana Fish). A produção da animação é pelo estúdio CloverWorks (Spy x Family, Bocchi the Rock!).",
+          "runs": [
+            {
+              "text": "Katsuhiko Kitada",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (diretor de animação em "
+            },
+            {
+              "text": "The Rolling Girls",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") assina a direção, enquanto o design de personagens é de "
+            },
+            {
+              "text": "Akemi Hayashi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Banana Fish",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "). A produção da animação é pelo estúdio "
+            },
+            {
+              "text": "CloverWorks ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "("
+            },
+            {
+              "text": "Spy x Family",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2023/01/02/spy-x-family-review-anime/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Bocchi the Rock!",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2023/01/11/bocchi-anime-resenha/"
+            },
+            {
+              "text": ")."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A última vez que a franquia de monstrinhos ganhou um filme foi em 2020, quando foi lançado Pokémon: Segredos da Selva no Japão, história que ainda era protagonizada pelo saudoso Ash Ketchum. Antes desse longo hiato, Pokémon tradicionalmente ganhava filmes animados todos os anos desde 1998, sendo que eles eram extensões das aventuras de Ash. Até então, os personagens de Horizontes não tiveram a chance de brilhar nas telonas.",
+          "runs": [
+            {
+              "text": "A última vez que a franquia de monstrinhos ganhou um filme foi em 2020, quando foi lançado "
+            },
+            {
+              "text": "Pokémon: Segredos da Selva",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " no Japão, história que ainda era protagonizada pelo saudoso Ash Ketchum. Antes desse longo hiato, "
+            },
+            {
+              "text": "Pokémon",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " tradicionalmente ganhava filmes animados todos os anos desde 1998, sendo que eles eram extensões das aventuras de Ash. Até então, os personagens de "
+            },
+            {
+              "text": "Horizontes",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " não tiveram a chance de brilhar nas telonas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Wild Card não vai ser a primeira produção animada baseada no universo das Estampas Ilustradas. Em 2023, a franquia ganhou uma animação chamada Pokémon: Trilha para o Cume, série de quatro episódios que trouxe foco para as cartas.",
+          "runs": [
+            {
+              "text": "Wild Card",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " não vai ser a primeira produção animada baseada no universo das "
+            },
+            {
+              "text": "Estampas Ilustradas",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". Em 2023, a franquia ganhou uma animação chamada "
+            },
+            {
+              "text": "Pokémon: Trilha para o Cume",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2023/08/11/pokemon-trilha-para-o-cume-estreia-dublado-no-canal-oficial/"
+            },
+            {
+              "text": ", série de quatro episódios que trouxe foco para as cartas."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Comunicado de imprensa",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Comunicado de imprensa",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-09T12:34:58.000Z",
+      "updatedAt": "2026-12-09T12:35:43.000Z",
+      "expiresAt": "2026-12-16T12:34:58.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/pokemon-wild-card-ganha-previsao-de-estreia-em-novo-teaser",
+          "publishedAt": "2026-12-09T12:34:58.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 384,
+      "qualityScore": 0.988,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-9e707e39",
       "slug": "morre-jun-maeda-escritor-e-compositor-da-key-jbox-9e707e39",
@@ -1388,246 +3101,6 @@
         "facts": 0,
         "sections": 0,
         "blocks": 12,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-3b56c51f",
-      "slug": "gachiakuta-confirma-estreia-da-2-temporada-em-2027-animenew-3b56c51f",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-      "originalTitle": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-      "summary": "O anime Gachiakuta confirmou que sua 2ª temporada estreará em 2027. O anúncio estreou acompanhado por um novo vídeo promocional divulgado nesta terça-feira, 8 de dezembro.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Gachiakuta"
-      ],
-      "url": "https://animenew.com.br/gachiakuta-2-temporada-estreia-2027",
-      "sourceUrl": "https://animenew.com.br/gachiakuta-2-temporada-estreia-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Gachiakuta-confirma-estreia-da-2a-temporada-em-2027.webp",
-      "mediaQuery": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/5-2WvLWOuTI"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O anime Gachiakuta confirmou que sua 2ª temporada estreará em 2027. O anúncio estreou acompanhado por um novo vídeo promocional divulgado nesta terça-feira, 8 de dezembro.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Gachiakuta",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " confirmou que sua 2ª temporada estreará em 2027. O anúncio estreou acompanhado por um novo vídeo promocional divulgado nesta terça-feira, 8 de dezembro."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Bless revela música de abertura em novo trailer",
-              "runs": [
-                {
-                  "text": "Bless revela música de abertura em novo trailer",
-                  "href": "https://animenew.com.br/bless-anime-trailer-musica-abertura-tuki"
-                }
-              ]
-            },
-            {
-              "text": "The Cynical Knight and Gentle Princess ganhará anime",
-              "runs": [
-                {
-                  "text": "The Cynical Knight and Gentle Princess ganhará anime",
-                  "href": "https://animenew.com.br/the-cynical-knight-and-gentle-princess-anime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A prévia da 2ª temporada de Gachiakuta aconteceu no site oficial da adaptação e confirma o retorno da série tanto na televisão quanto no streaming. Assim a primeira temporada estreou em julho de 2025 e teve transmissão internacional pela Crunchyroll.",
-          "runs": [
-            {
-              "text": "A prévia da 2ª temporada de "
-            },
-            {
-              "text": "Gachiakuta",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " aconteceu no site oficial da adaptação e confirma o retorno da série tanto na televisão quanto no streaming. Assim a primeira temporada estreou em julho de 2025 e teve transmissão internacional pela "
-            },
-            {
-              "text": "Crunchyroll",
-              "href": "https://animenew.com.br/tag/crunchyroll/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=5-2WvLWOuTI",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/5-2WvLWOuTI"
-        },
-        {
-          "type": "heading",
-          "text": "História de Gachiakuta",
-          "runs": [
-            {
-              "text": "História de Gachiakuta",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A trama acompanha Rudo, um jovem que vive nos bairros pobres de uma cidade flutuante. Após ser acusado injustamente de assassinato, ele é condenado ao exílio em um lugar conhecido como Abismo. Contudo nesse território, onde o lixo descartado pela humanidade dá origem a monstros perigosos, Rudo precisa descobrir uma nova habilidade e se juntar aos Cleaners, grupo responsável por enfrentar essas criaturas.",
-          "runs": [
-            {
-              "text": "A trama acompanha Rudo, um jovem que vive nos bairros pobres de uma cidade flutuante. Após ser acusado injustamente de assassinato, ele é condenado ao exílio em um lugar conhecido como Abismo. Contudo nesse território, onde o lixo descartado pela humanidade dá origem a monstros perigosos, Rudo precisa descobrir uma nova habilidade e se juntar aos Cleaners, grupo responsável por enfrentar essas criaturas.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Produção do anime",
-          "runs": [
-            {
-              "text": "Produção do anime",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A primeira temporada ganhou produção do estúdio BONES, com direção de Fumihiko Suganuma e roteiros de Hiroshi Seko. Satoshi Ishino ficou responsável pelo design dos personagens, enquanto Taku Iwasaki compôs a trilha sonora.",
-          "runs": [
-            {
-              "text": "A primeira temporada ganhou produção do estúdio "
-            },
-            {
-              "text": "BONES",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com direção de Fumihiko Suganuma e roteiros de Hiroshi Seko. Satoshi Ishino ficou responsável pelo design dos personagens, enquanto Taku Iwasaki compôs a trilha sonora."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O mangá de Kei Urana estreou em fevereiro de 2022 na revista Weekly Shonen Magazine, da Kodansha. Por fim até o momento, a produção não revelou uma data específica para a estreia da segunda temporada.",
-          "runs": [
-            {
-              "text": "O mangá de Kei Urana estreou em fevereiro de 2022 na revista "
-            },
-            {
-              "text": "Weekly Shonen Magazine",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", da Kodansha. Por fim até o momento, a produção não revelou uma data específica para a estreia da segunda temporada."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Gachiakuta confirma estreia da 2ª temporada em 2027.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-              "href": "https://animenew.com.br/gachiakuta-2-temporada-estreia-2027/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-08T13:29:07.000Z",
-      "updatedAt": "2026-12-08T13:29:07.000Z",
-      "expiresAt": "2026-12-15T13:29:07.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/gachiakuta-2-temporada-estreia-2027",
-          "publishedAt": "2026-12-08T13:29:07.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 239,
-      "qualityScore": 0.969,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 10,
         "sourceCount": 1,
         "ingestMode": "rss-full",
         "contentMode": "full",
@@ -6265,1391 +7738,6 @@
         "contentMode": "full",
         "mediaCount": 1,
         "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-698c7d48",
-      "slug": "the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer-jbox-698c7d48",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "The One Piece: Reboot ganha data de estreia em novo trailer",
-      "originalTitle": "The One Piece: Reboot ganha data de estreia em novo trailer",
-      "summary": "Foi divulgado pela Netflix que The One Piece, nova adaptação do mangá de Eiichiro Oda, estreia na plataforma no dia 4 de fevereiro de 2027. A informação foi divulgada junto a um novo trailer.",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "Streaming",
-        "reboot de One Piece",
-        "remake de one piece",
-        "THE ONE PIECE",
-        "voz do cabaji"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/02/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/02/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-destacada.jpg",
-      "mediaQuery": "The One Piece: Reboot ganha data de estreia em novo trailer",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-poster-nacional.jpg",
-          "alt": "imagem: pôster de 'The One Piece' recriando a capa do volume 1 do mangá.",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/EvwqBJKzcOY"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/Rk6U-WLdUck"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Foi divulgado pela Netflix que The One Piece, nova adaptação do mangá de Eiichiro Oda, estreia na plataforma no dia 4 de fevereiro de 2027. A informação foi divulgada junto a um novo trailer.",
-          "runs": [
-            {
-              "text": "Foi divulgado pela "
-            },
-            {
-              "text": "Netflix",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " que "
-            },
-            {
-              "text": "The One Piece",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", nova adaptação do mangá de "
-            },
-            {
-              "text": "Eiichiro Oda",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", estreia na plataforma no dia"
-            },
-            {
-              "text": " 4 de fevereiro de 2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". A informação foi divulgada junto a um novo trailer."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Confira abaixo as versões dublada e a com áudio original do vídeo:",
-          "runs": [
-            {
-              "text": "Confira abaixo as versões dublada e a com áudio original do vídeo:"
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=EvwqBJKzcOY",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/EvwqBJKzcOY"
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=Rk6U-WLdUck",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/Rk6U-WLdUck"
-        },
-        {
-          "type": "paragraph",
-          "text": "The One Piece vai trazer (mais uma vez) a história da série para seus primórdios, com uma adaptação em ritmo mais acelerado, refeita do zero. O WIT Studio é responsável pela produção. O remake tem Masashi Koizuka (Attack on Titan) como diretor, Taku Kishimoto (Haikyu!!) na composição de roteiro, Hideaki Abe (episódio 7 de 2020 – Japão Submerso) na assistência de direção e a dupla Kyoji Asano (Spy x Family) e Takatoshi Honda (In/Spectre) no design de personagens. A Toei Animation, responsável pela animação atual da franquia, também faz parte do comitê de produção.",
-          "runs": [
-            {
-              "text": "The One Piece",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " vai trazer (mais uma vez) a história da série para seus primórdios, com uma adaptação em ritmo mais acelerado, refeita do zero. O "
-            },
-            {
-              "text": "WIT Studio",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " é responsável pela produção. O remake tem "
-            },
-            {
-              "text": "Masashi Koizuka",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Attack on Titan",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") como diretor, "
-            },
-            {
-              "text": "Taku Kishimoto",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Haikyu!!",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") na composição de roteiro,"
-            },
-            {
-              "text": " Hideaki Abe",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " (episódio 7 de "
-            },
-            {
-              "text": "2020 – Japão Submerso",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") na assistência de direção e a dupla "
-            },
-            {
-              "text": "Kyoji Asano",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Spy x Family",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") e "
-            },
-            {
-              "text": "Takatoshi Honda",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "In/Spectre",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") no design de personagens. A "
-            },
-            {
-              "text": "Toei Animation",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", responsável pela animação atual da franquia, também faz parte do comitê de produção."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Além de Mayumi Tanaka, que já estava confirmada anteriormente para voltar ao papel de Luffy, também foi divulgado que outros nomes do elenco original retornam para reprisar seus personagens, sendo eles:",
-          "runs": [
-            {
-              "text": "Além de "
-            },
-            {
-              "text": "Mayumi Tanaka",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", que já estava confirmada anteriormente para voltar ao papel de Luffy, também foi divulgado que outros nomes do elenco original retornam para reprisar seus personagens, sendo eles:"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Kazuya Nakai como Roronoa Zoro",
-              "runs": [
-                {
-                  "text": "Kazuya Nakai",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " como "
-                },
-                {
-                  "text": "Roronoa Zoro",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Akemi Okamura como Nami",
-              "runs": [
-                {
-                  "text": "Akemi Okamura",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " como "
-                },
-                {
-                  "text": "Nami",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Kappei Yamaguchi como Usopp",
-              "runs": [
-                {
-                  "text": "Kappei Yamaguchi",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " como "
-                },
-                {
-                  "text": "Usopp",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Hiroaki Hirata como Sanji",
-              "runs": [
-                {
-                  "text": "Hiroaki Hirata",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " como "
-                },
-                {
-                  "text": "Sanji",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Shuichi Ikeda como Shanks",
-              "runs": [
-                {
-                  "text": "Shuichi Ikeda",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " como "
-                },
-                {
-                  "text": "Shanks",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Mika Doi como Koby",
-              "runs": [
-                {
-                  "text": "Mika Doi",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " como "
-                },
-                {
-                  "text": "Koby",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Shigeru Chiba como Buggy",
-              "runs": [
-                {
-                  "text": "Shigeru Chiba",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " como "
-                },
-                {
-                  "text": "Buggy",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A única mudança no elenco divulgado fica por conta de Tasuku Hatanaka (Denki em My Hero Academia) como Cabaji. O personagem é interpretado originalmente por Moriya Endou.",
-          "runs": [
-            {
-              "text": "A única mudança no elenco divulgado fica por conta de "
-            },
-            {
-              "text": "Tasuku Hatanaka",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " (Denki em "
-            },
-            {
-              "text": "My Hero Academia",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") como "
-            },
-            {
-              "text": "Cabaji",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". O personagem é interpretado originalmente por "
-            },
-            {
-              "text": "Moriya Endou",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Confira também o novo pôster divulgado para o animê, que é uma recriação da capa do 1º volume do mangá:",
-          "runs": [
-            {
-              "text": "Confira também o novo pôster divulgado para o animê, que é uma recriação da capa do 1º volume do mangá:"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-poster-nacional.jpg",
-          "alt": "imagem: pôster de 'The One Piece' recriando a capa do volume 1 do mangá."
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Divulgação/Toei Animation",
-          "runs": [
-            {
-              "text": "Imagem: Divulgação/Toei Animation"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Segundo informações anteriores, os 7 primeiros episódios serão lançados de uma vez na plataforma, adaptando os 50 primeiros capítulos da história, até o momento em que a tripulação do Chapéu de Palha conhece Sanji (no volume 6). Também foi confirmado que os 7 episódios vão totalizar cerca de 300 minutos, o que equivale a aproximadamente 42 minutos por episódio.",
-          "runs": [
-            {
-              "text": "Segundo informações anteriores, os 7 primeiros episódios serão lançados de uma vez na plataforma, adaptando os 50 primeiros capítulos da história, até o momento em que a tripulação do Chapéu de Palha conhece Sanji (no volume 6). Também foi confirmado que os 7 episódios vão totalizar cerca de 300 minutos, o que equivale a "
-            },
-            {
-              "text": "aproximadamente 42 minutos por episódio",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Apesar da nova versão, a adaptação original de One Piece vai continuar sendo transmitida normalmente, ou seja, seguindo o padrão atual, com maiores pausas na exibição, contando apenas com cerca de 26 episódios por ano.",
-          "runs": [
-            {
-              "text": "Apesar da nova versão, a adaptação original de "
-            },
-            {
-              "text": "One Piece",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " vai continuar sendo transmitida normalmente, ou seja, seguindo o padrão atual, com maiores pausas na exibição, contando "
-            },
-            {
-              "text": "apenas com cerca de 26 episódios por ano",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2025/10/28/one-piece-serie-animada-assume-novo-esquema-de-producao-a-partir-de-2026-e-live-action-ganha-data/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Netflix, Site oficial de The One Piece",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "Netflix",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://www.netflix.com/tudum/pt-br/artigos/the-one-piece-anime-imagens-data-de-lancamento"
-            },
-            {
-              "text": ", ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Site oficial de The One Piece",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://the-one-piece.net/news/index.html"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-02T18:55:54.000Z",
-      "updatedAt": "2026-12-02T18:57:54.000Z",
-      "expiresAt": "2026-12-09T18:55:54.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/02/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer",
-          "publishedAt": "2026-12-02T18:55:54.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 369,
-      "qualityScore": 0.931,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 16,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 2,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-123eb9ad",
-      "slug": "gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime-jbox-123eb9ad",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
-      "originalTitle": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
-      "summary": "A Toei Animation anunciou na segunda-feira (30) um novo curta-metragem de GeGeGe no Kitaro, que dará continuidade à história da quinta série de animê da franquia. Intitulado Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari (O Retorno de GeGeGe no Kitaro: A 101ª História, em livre tradução), o projeto será lançado na Temporada de Outono de 2027, como parte das comemorações pelos 20 anos do animê.",
-      "author": "Igor Lunei",
-      "tags": [
-        "Anime",
-        "gegege no kitaro",
-        "gegege no kitaro 2027",
-        "Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari",
-        "novo anime gegege n kitaro"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/gegege-no-kitaro-destacada-1.jpg",
-      "mediaQuery": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/N1x7CwwzdR0"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "A Toei Animation anunciou na segunda-feira (30) um novo curta-metragem de GeGeGe no Kitaro, que dará continuidade à história da quinta série de animê da franquia. Intitulado Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari (O Retorno de GeGeGe no Kitaro: A 101ª História, em livre tradução), o projeto será lançado na Temporada de Outono de 2027, como parte das comemorações pelos 20 anos do animê.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "Toei Animation",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " anunciou na segunda-feira (30) um novo curta-metragem de "
-            },
-            {
-              "text": "GeGeGe no Kitaro",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", que dará continuidade à história da quinta série de animê da franquia. Intitulado "
-            },
-            {
-              "text": "Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "O Retorno de GeGeGe no Kitaro: A 101ª História",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", em livre tradução), o projeto será lançado na "
-            },
-            {
-              "text": "Temporada de Outono",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " de 2027, como parte das comemorações pelos 20 anos do animê."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Confira o teaser:",
-          "runs": [
-            {
-              "text": "Confira o "
-            },
-            {
-              "text": "teaser",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ":"
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=N1x7CwwzdR0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/N1x7CwwzdR0"
-        },
-        {
-          "type": "paragraph",
-          "text": "Como o título indica, o curta se passa após os acontecimentos do episódio 100, que encerrou a quinta série. Minami Takayama retorna para dar voz ao protagonista Kitaro.",
-          "runs": [
-            {
-              "text": "Como o título indica, o curta se passa após os acontecimentos do"
-            },
-            {
-              "text": " episódio 100",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", que encerrou a quinta série. "
-            },
-            {
-              "text": "Minami Takayama",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " retorna para dar voz ao protagonista Kitaro."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A produção também contará com o retorno de integrantes importantes da equipe original, incluindo Yukio Kaizawa na direção, Riku Sanjo (Dragon Quest: The Adventure of Dai) nos roteiros, Ken Ueno no design de personagens e Yosuke Yabumoto no design de personagens secundários. A equipe terá ainda Shohei Hachiya na direção de arte, Narumi Konno na supervisão de cores, Kaori Kobayashi e Ryoko Mita nos efeitos especiais, Mei Ling Xuan na direção de fotografia e composição, e Kasumi Shibata na edição. Embora a Toei Animation apresente o projeto, a produção da animação ficará a cargo do estúdio Musuhi.",
-          "runs": [
-            {
-              "text": "A produção também contará com o retorno de integrantes importantes da equipe original, incluindo "
-            },
-            {
-              "text": "Yukio Kaizawa",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " na direção, "
-            },
-            {
-              "text": "Riku Sanjo",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Dragon Quest: The Adventure of Dai",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") nos roteiros, "
-            },
-            {
-              "text": "Ken Ueno",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " no design de personagens e "
-            },
-            {
-              "text": "Yosuke Yabumoto",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " no design de personagens secundários. A equipe terá ainda "
-            },
-            {
-              "text": "Shohei Hachiya",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " na direção de arte,"
-            },
-            {
-              "text": " Narumi Konno",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " na supervisão de cores,"
-            },
-            {
-              "text": " Kaori Kobayashi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Ryoko Mita",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " nos efeitos especiais, "
-            },
-            {
-              "text": "Mei Ling Xuan",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " na direção de fotografia e composição, e "
-            },
-            {
-              "text": "Kasumi Shibata",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " na edição. Embora a Toei Animation apresente o projeto, a produção da animação ficará a cargo do estúdio "
-            },
-            {
-              "text": "Musuhi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Criado por Shigeru Mizuki, o mangá original começou a ser publicado em 1959, inicialmente sob o título Hakaba Kitaro. Ao todo, foram lançados seis animês seriados adaptando as histórias, cada um em uma década, sempre atualizando uma nova geração de espectadores: em 1968, 1971, 1985, 1996, o de 2007 (que comemorará 20 anos) e o mais recente de 2018, disponível por aqui pela Crunchyroll. Em 2008, foi lançado também um spin-off com o mesmo nome original do mangá, Hakaba Kitaro, exibido no bloco noturno Noitamina, da Fuji TV, com uma pegada mais sombria.",
-          "runs": [
-            {
-              "text": "Criado por "
-            },
-            {
-              "text": "Shigeru Mizuki",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", o mangá original começou a ser publicado em "
-            },
-            {
-              "text": "1959",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", inicialmente sob o título "
-            },
-            {
-              "text": "Hakaba Kitaro",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ". Ao todo, foram lançados seis animês seriados adaptando as histórias, cada um em uma década, sempre atualizando uma nova geração de espectadores: em 1968, 1971, 1985, 1996, o de 2007 (que comemorará 20 anos) e o mais recente de 2018, disponível por aqui pela "
-            },
-            {
-              "text": "Crunchyroll",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Em 2008, foi lançado também um"
-            },
-            {
-              "text": " spin-off",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " com o mesmo nome original do mangá, "
-            },
-            {
-              "text": "Hakaba Kitaro",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", exibido no bloco noturno"
-            },
-            {
-              "text": " Noitamina",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", da Fuji TV, com uma pegada mais sombria."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A trama acompanha Kitaro, último representante da Tribo Fantasma, que tem a missão nada tranquila de manter a convivência pacífica entre humanos e yokais. Para isso, ele conta com a ajuda de uma turma pra lá de peculiar: seu pai, Medama-Oyaji, um fantasma que acabou reencarnando em um globo ocular, o inconveniente Nezumi-Otoko, e a poderosa Neko-Musume. Juntos, eles encaram todo tipo de confusão e ameaça sobrenatural.",
-          "runs": [
-            {
-              "text": "A trama acompanha Kitaro, último representante da Tribo Fantasma, que tem a missão nada tranquila de manter a convivência pacífica entre humanos e yokais. Para isso, ele conta com a ajuda de uma turma pra lá de peculiar: seu pai, Medama-Oyaji, um fantasma que acabou reencarnando em um globo ocular, o inconveniente Nezumi-Otoko, e a poderosa Neko-Musume. Juntos, eles encaram todo tipo de confusão e ameaça sobrenatural."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Canal oficial da Toei Animation no YouTube",
-          "runs": [
-            {
-              "text": "Fonte: ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Canal oficial da Toei Animation no YouTube",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.youtube.com/watch?v=N1x7CwwzdR0"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-02T15:57:11.000Z",
-      "updatedAt": "2026-12-02T15:57:58.000Z",
-      "expiresAt": "2026-12-09T15:57:11.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
-          "publishedAt": "2026-12-02T15:57:11.000Z",
-          "author": "Igor Lunei"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 379,
-      "qualityScore": 0.925,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 10,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-12ac2cbc",
-      "slug": "rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro-jbox-12ac2cbc",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
-      "originalTitle": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
-      "summary": "Foi anunciado pela Netflix que a tetralogia Rebuild of Evangelion estreia na plataforma no próximo dia 18 de dezembro. A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo.",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "Cinema",
-        "Streaming",
-        "Evangelion",
-        "filmes de Evangelion",
-        "netflix",
-        "rebuild of evangelion"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-destacada.jpg",
-      "mediaQuery": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-poster.jpg",
-          "alt": "imagem: pôster da tetralogia 'Rebuild of Evangelion' apresentand cenas de cada um dos filmes.",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Foi anunciado pela Netflix que a tetralogia Rebuild of Evangelion estreia na plataforma no próximo dia 18 de dezembro. A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo.",
-          "runs": [
-            {
-              "text": "Foi anunciado pela "
-            },
-            {
-              "text": "Netflix",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " que a tetralogia "
-            },
-            {
-              "text": "Rebuild of Evangelion",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " estreia na plataforma no próximo dia "
-            },
-            {
-              "text": "18 de dezembro",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-poster.jpg",
-          "alt": "imagem: pôster da tetralogia 'Rebuild of Evangelion' apresentand cenas de cada um dos filmes."
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Divulgação/Netflix.",
-          "runs": [
-            {
-              "text": "Imagem: Divulgação/Netflix."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Rebuild of Evangelion estava anteriormente disponível no Prime Video, da Amazon, mas foi removido no último mês de agosto da plataforma. Os filmes estrearam por lá em 2021, ação que marcou o lançamento mundial de Evangelion:3.0+1.01: A Esperança, que encerrou a tetralogia.",
-          "runs": [
-            {
-              "text": "Rebuild of Evangelion",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " estava "
-            },
-            {
-              "text": "anteriormente disponível no Prime Video",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2021/08/13/rebuild-of-evangelion-estreia-na-amazon-prime-video/"
-            },
-            {
-              "text": ", da Amazon, mas foi removido no último mês de agosto da plataforma. Os filmes estrearam por lá em 2021, ação que marcou o lançamento mundial de "
-            },
-            {
-              "text": "Evangelion:3.0+1.01: A Esperança",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", que encerrou a tetralogia."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O projeto Rebuild of Evangelion foi iniciado em 2007 com o lançamento do primeiro filme. Os seguintes vieram em 2009, 2012 e 2021. Os filmes fazem uma releitura da história original do animê, com o começo bem similar à série original, mas com mudanças substanciais acontecendo a partir do segundo longa-metragem",
-          "runs": [
-            {
-              "text": "O projeto "
-            },
-            {
-              "text": "Rebuild of Evangelion",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " foi iniciado em 2007 com o lançamento do primeiro filme. Os seguintes vieram em 2009, 2012 e 2021. Os filmes fazem uma releitura da história original do animê, com o começo bem similar à série original, mas com mudanças substanciais acontecendo a partir do segundo longa-metragem"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Além do lançamento no Prime Video, os longas chegaram a ter lançamento em homevídeo no Brasil pela Paris Filmes, com apenas as duas primeiras produções de Rebuild tendo sido lançadas.",
-          "runs": [
-            {
-              "text": "Além do lançamento no Prime Video, os longas chegaram a ter lançamento em homevídeo no Brasil pela "
-            },
-            {
-              "text": "Paris Filmes",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com apenas as duas primeiras produções de "
-            },
-            {
-              "text": "Rebuild",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " tendo sido lançadas."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "No início deste ano, Evangelion teve um novo animê anunciado para a franquia, conhecido por enquanto apenas pelo título do projeto, Next Genesis.",
-          "runs": [
-            {
-              "text": "No início deste ano, "
-            },
-            {
-              "text": "Evangelion",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.jbox.com.br/2026/02/23/evangelion-ganha-anime-escrito-por-yoko-taro-criador-de-nier/"
-            },
-            {
-              "text": " teve um novo animê anunciado para a franquia",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/02/23/evangelion-ganha-anime-escrito-por-yoko-taro-criador-de-nier/"
-            },
-            {
-              "text": ", conhecido por enquanto apenas pelo título do projeto, "
-            },
-            {
-              "text": "Next Genesis",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Netflix (X/Twitter)",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "Netflix (X/Twitter)",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://x.com/NetflixBrasil/status/2127356968155152494"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-02T13:50:48.000Z",
-      "updatedAt": "2026-12-02T13:51:49.000Z",
-      "expiresAt": "2026-12-09T13:50:48.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
-          "publishedAt": "2026-12-02T13:50:48.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 1,
-      "wordCount": 210,
-      "qualityScore": 0.906,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 10,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
         "sourcePagesRead": 0
       }
     }
