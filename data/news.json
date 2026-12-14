@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:58:20.922Z",
+  "generatedAt": "2026-12-14T05:35:25.227Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -65,7 +65,7 @@
     "withOrderedMedia": 20,
     "skippedTranslation": 0,
     "skippedQuality": 23,
-    "durationMs": 6193
+    "durationMs": 15195
   },
   "items": [
     {
@@ -1277,7 +1277,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 320,
-      "qualityScore": 0.979,
+      "qualityScore": 0.919,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -1651,7 +1651,7 @@
       "sourceCount": 1,
       "readingMinutes": 3,
       "wordCount": 516,
-      "qualityScore": 1,
+      "qualityScore": 0.946,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
