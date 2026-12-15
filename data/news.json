@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:19:58.145Z",
+  "generatedAt": "2026-12-15T16:53:09.519Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 36,
+      "count": 35,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,658 @@
     }
   ],
   "stats": {
-    "collected": 46,
-    "grouped": 21,
-    "published": 21,
-    "newStories": 21,
-    "fullArticles": 21,
+    "collected": 45,
+    "grouped": 18,
+    "published": 18,
+    "newStories": 18,
+    "fullArticles": 18,
     "previewArticles": 0,
-    "avgWords": 343,
-    "withHeroImage": 21,
-    "withOrderedMedia": 18,
+    "avgWords": 371,
+    "withHeroImage": 18,
+    "withOrderedMedia": 15,
     "skippedTranslation": 0,
-    "skippedQuality": 24,
-    "durationMs": 7691
+    "skippedQuality": 26,
+    "durationMs": 14257
   },
   "items": [
+    {
+      "id": "jbox-1570bb28",
+      "slug": "digimon-novo-anime-e-anunciado-para-abril-de-2027-jbox-1570bb28",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Digimon: Novo animê é anunciado para abril de 2027",
+      "originalTitle": "Digimon: Novo animê é anunciado para abril de 2027",
+      "summary": "Foi anunciado nas redes oficiais de Digimon um novo animê para a franquia. Chamado de Digimon Crest Azul (Digimon Ao no Akashi), o animê tem estreia marcada para o dia 4 de abril do ano que vem.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Digimon Ao no Akashi",
+        "Digimon Crest Azul",
+        "novo anime de digimon"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/15/digimon-novo-anime-e-anunciado-para-abril-de-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/15/digimon-novo-anime-e-anunciado-para-abril-de-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-crest-azul-doppelmon-destacada.jpg",
+      "mediaQuery": "Digimon: Novo animê é anunciado para abril de 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-crest-azul-poster.jpg",
+          "alt": "imagem: pôster de 'Digimon Crest Azul' destacando os quatro personagens principais e seus Digimons parceiros.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi anunciado nas redes oficiais de Digimon um novo animê para a franquia. Chamado de Digimon Crest Azul (Digimon Ao no Akashi), o animê tem estreia marcada para o dia 4 de abril do ano que vem.",
+          "runs": [
+            {
+              "text": "Foi anunciado nas redes oficiais de "
+            },
+            {
+              "text": "Digimon",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "um novo animê para a franquia. Chamado de "
+            },
+            {
+              "text": "Digimon Crest Azul",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Digimon Ao no Akashi",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), o animê tem estreia marcada para o dia "
+            },
+            {
+              "text": "4 de abril do ano que vem",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira o teaser e o pôster divulgados:",
+          "runs": [
+            {
+              "text": "Confira o teaser e o pôster divulgados:"
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "View this post on Instagram",
+          "runs": [
+            {
+              "text": " View this post on Instagram ",
+              "href": "https://www.instagram.com/reel/Dg9qK6ODhC5/?utm_source=ig_embed&utm_campaign=loading"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-crest-azul-poster.jpg",
+          "alt": "imagem: pôster de 'Digimon Crest Azul' destacando os quatro personagens principais e seus Digimons parceiros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Divulgação/Toei Animation",
+          "runs": [
+            {
+              "text": "Imagem: Divulgação/Toei Animation"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Digimon Crest Azul conta com direção de Toshinori Watanabe (Tokyo Ghoul:re) e composição da história por Toshiaki Sato (Noble Reincarnation: Born Blessed, So I’ll Obtain Ultimate Power). A trilha sonora por Taro Umebayashi (Yuri!!! on Ice). O design original de personagens é por Aki Minamino (Gakuen iDOLM@STER), sendo adaptado para animação por Norie Kanekubo (design secundário de personagens em Digimon Beatbreak). Já o design original dos novos Digimons é por Fumiya Kobayashi, sendo adaptado para animação por Akihiro Asanuma, já veterano no trabalho em outros animês da franquia.",
+          "runs": [
+            {
+              "text": "Digimon Crest Azul",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " conta com direção de "
+            },
+            {
+              "text": "Toshinori Watanabe",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Tokyo Ghoul:re",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") e composição da história por "
+            },
+            {
+              "text": "Toshiaki Sato",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Noble Reincarnation: Born Blessed, So I’ll Obtain Ultimate Power",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "). A trilha sonora por "
+            },
+            {
+              "text": "Taro Umebayashi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Yuri!!! on Ice",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "). O design original de personagens é por "
+            },
+            {
+              "text": "Aki Minamino",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Gakuen iDOLM@STER",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), sendo adaptado para animação por "
+            },
+            {
+              "text": "Norie Kanekubo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (design secundário de personagens em "
+            },
+            {
+              "text": "Digimon Beatbreak",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2026/10/27/critica-digimon-beatbreak/"
+            },
+            {
+              "text": "). Já o design original dos novos Digimons é por "
+            },
+            {
+              "text": "Fumiya Kobayashi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", sendo adaptado para animação por "
+            },
+            {
+              "text": "Akihiro Asanuma",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", já veterano no trabalho em outros animês da franquia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção da animação, como de costume, é pela Toei Animation, e comemora os 30 anos da franquia.",
+          "runs": [
+            {
+              "text": "A produção da animação, como de costume, é pela "
+            },
+            {
+              "text": "Toei Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", e comemora os 30 anos da franquia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A história se passa em uma escola de elite para humanos e Digimons, chamada Academia de Domadores Tsukuyomi. A escola conta com quatro casas nobres, compostas por famílias que tem o poder de manifestar seus respectivos brasões que podem evoluir os Digimons, algo herdado através da própria linhagem familiar. Aochika Utsugi se transfere para a escola junto ao seu Doppelmon, entrando para o dormitório Cavaleiro, considerado o mais fraco da escola. No entanto, Aochika ainda pretende chegar ao topo do colégio — e para isso ele conta um poder secreto: a capacidade de usar um quinto brasão que não pertence a nenhuma das famílias tradicionais.",
+          "runs": [
+            {
+              "text": "A história se passa em uma escola de elite para humanos e Digimons, chamada Academia de Domadores Tsukuyomi. A escola conta com quatro casas nobres, compostas por famílias que tem o poder de manifestar seus respectivos brasões que podem evoluir os Digimons, algo herdado através da própria linhagem familiar. Aochika Utsugi se transfere para a escola junto ao seu Doppelmon, entrando para o dormitório Cavaleiro, considerado o mais fraco da escola. No entanto, Aochika ainda pretende chegar ao topo do colégio — e para isso ele conta um poder secreto: a capacidade de usar um quinto brasão que não pertence a nenhuma das famílias tradicionais."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os nomes principais do elenco de Crest Azul foram divulgados. Confira:",
+          "runs": [
+            {
+              "text": "Os nomes principais do elenco de "
+            },
+            {
+              "text": "Crest Azul",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " foram divulgados. Confira:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Reiji Kawashima (Fushi em To Your Eternity) como Aochika Utsugi",
+              "runs": [
+                {
+                  "text": "Reiji Kawashima",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Fushi em "
+                },
+                {
+                  "text": "To Your Eternity",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Aochika Utsugi",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Marina Inoue (Armin em Attack on Titan) como Doppelmon",
+              "runs": [
+                {
+                  "text": "Marina Inoue",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Armin em "
+                },
+                {
+                  "text": "Attack on Titan",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Doppelmon ",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Shion Wakayama (Momo em Dandadan) como Kasumi Shidare",
+              "runs": [
+                {
+                  "text": "Shion Wakayama",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Momo em "
+                },
+                {
+                  "text": "Dandadan",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Kasumi Shidare",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Saori Hayami (Yor em Spy x Family) como Tobinemon",
+              "runs": [
+                {
+                  "text": "Saori Hayami",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Yor em "
+                },
+                {
+                  "text": "Spy x Family",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Tobinemon",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Outros personagens divulgados não tiverem dubladores responsáveis informados, sendo eles:",
+          "runs": [
+            {
+              "text": "Outros personagens divulgados não tiverem dubladores responsáveis informados, sendo eles:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Oboro Tsuji e seu parceiro, Kotemon",
+              "runs": [
+                {
+                  "text": "Oboro Tsuji",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " e seu parceiro, "
+                },
+                {
+                  "text": "Kotemon",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Yamame Yukishiro e seu parceiro, Muchomon",
+              "runs": [
+                {
+                  "text": "Yamame Yukishiro",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " e seu parceiro, "
+                },
+                {
+                  "text": "Muchomon",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O animê mais recente da franquia foi Digimon Beatbreak, exibido entre outubro de 2025 e setembro de 2026. A série está disponível com legendas na Crunchyroll. Além disso, uma reprise especial que compila os episódios favoritos dos fãs em Adventure, 02, Tamers e Frontier está atualmente em exibição.",
+          "runs": [
+            {
+              "text": "O animê mais recente da franquia foi "
+            },
+            {
+              "text": "Digimon Beatbreak",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2026/10/27/critica-digimon-beatbreak/"
+            },
+            {
+              "text": ", exibido entre outubro de 2025 e setembro de 2026. A série está disponível com legendas na Crunchyroll. Além disso, uma reprise especial que compila os episódios favoritos dos fãs em "
+            },
+            {
+              "text": "Adventure",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "02",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Tamers",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Frontier",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "está atualmente em exibição",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/12/11/digimon-serie-com-episodios-selecionados-estreia-no-brasil-este-mes-via-youtube/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Digimon Crest Azul (site oficial)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Digimon Crest Azul (site oficial)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.toei-anim.co.jp/tv/digimon_aonoakashi/en/index.php"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-15T16:35:56.000Z",
+      "updatedAt": "2026-12-15T16:36:55.000Z",
+      "expiresAt": "2026-12-22T16:35:56.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/15/digimon-novo-anime-e-anunciado-para-abril-de-2027",
+          "publishedAt": "2026-12-15T16:35:56.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 403,
+      "qualityScore": 0.995,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 16,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-e3b137c3",
       "slug": "evangelion-ganha-perfil-oficial-em-portugues-no-instagram-jbox-e3b137c3",
@@ -6579,1028 +7217,6 @@
         "ingestMode": "wp-rest",
         "contentMode": "full",
         "mediaCount": 4,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-2ae20b43",
-      "slug": "shangri-la-frontier-3-revela-musicas-de-abertura-e-encerramento-animenew-2ae20b43",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-      "originalTitle": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-      "summary": "O anime Shangri-La Frontier divulgou nesta terça-feira (8) o trailer principal de sua terceira temporada, apresentando as músicas-tema interpretadas por Porno Graffitti e HALVES.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Shangri-La Frontier"
-      ],
-      "url": "https://animenew.com.br/shangri-la-frontier-3-musicas-tema-trailer",
-      "sourceUrl": "https://animenew.com.br/shangri-la-frontier-3-musicas-tema-trailer",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Shangri-La-Frontier-3-revela-musicas-de-abertura-e-encerramento.webp",
-      "mediaQuery": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/r9DnqHnNDh4"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O anime Shangri-La Frontier divulgou nesta terça-feira (8) o trailer principal de sua terceira temporada, apresentando as músicas-tema interpretadas por Porno Graffitti e HALVES.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Shangri-La Frontier",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " divulgou nesta terça-feira (8) o trailer principal de sua terceira temporada, apresentando as músicas-tema interpretadas por "
-            },
-            {
-              "text": "Porno Graffitti",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "HALVES",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Spirit Circle revela novos dubladores e estreia em dezembro",
-              "runs": [
-                {
-                  "text": "Spirit Circle revela novos dubladores e estreia em dezembro",
-                  "href": "https://animenew.com.br/spirit-circle-anime-revela-elenco-e-estreia"
-                }
-              ]
-            },
-            {
-              "text": "Magical Buffs revela novas vozes e música de encerramento",
-              "runs": [
-                {
-                  "text": "Magical Buffs revela novas vozes e música de encerramento",
-                  "href": "https://animenew.com.br/magical-buffs-anime-trailer-elenco-netflix"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O vídeo promocional traz uma prévia de “THE WAY OF THE WOLF”, nova abertura da banda Porno Graffitti. Já o encerramento, intitulado “Laggy”, ficará sob responsabilidade da dupla de irmãos HALVES.",
-          "runs": [
-            {
-              "text": "O vídeo promocional traz uma prévia de “THE WAY OF THE WOLF”, nova abertura da banda Porno Graffitti. Já o encerramento, intitulado “Laggy”, ficará sob responsabilidade da dupla de irmãos HALVES."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=r9DnqHnNDh4",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/r9DnqHnNDh4"
-        },
-        {
-          "type": "paragraph",
-          "text": "A terceira temporada estreia em 10 de janeiro de 2027, às 17h (horário do Japão), nos canais MBS, TBS e outras 26 emissoras afiliadas. A exibição terá dois cours consecutivos. A Crunchyroll também confirmou a transmissão internacional.",
-          "runs": [
-            {
-              "text": "A terceira temporada estreia em "
-            },
-            {
-              "text": "10 de janeiro de 2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", às 17h (horário do Japão), nos canais MBS, TBS e outras 26 emissoras afiliadas. A exibição terá dois cours consecutivos. A Crunchyroll também confirmou a transmissão internacional."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Produção mantém equipe anterior",
-          "runs": [
-            {
-              "text": "Produção mantém equipe anterior",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "O estúdio C2C retorna para animar a série. Toshiyuki Kubooka assume novamente a direção-chefe, enquanto Hiro Ōki atua como diretor e Naoki Kotani como assistente de direção.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "estúdio C2C",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " retorna para animar a série. "
-            },
-            {
-              "text": "Toshiyuki Kubooka",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " assume novamente a direção-chefe, enquanto Hiro Ōki atua como diretor e Naoki Kotani como assistente de direção."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Kazuyuki Fudeyasu retorna para cuidar dos roteiros, Ayumi Kurashima fica responsável pelo design de personagens e MONACA assina novamente a trilha sonora. O elenco principal também reprisa seus respectivos papéis.",
-          "runs": [
-            {
-              "text": "Kazuyuki Fudeyasu retorna para cuidar dos roteiros, Ayumi Kurashima fica responsável pelo design de personagens e MONACA assina novamente a trilha sonora. O elenco principal também reprisa seus respectivos papéis."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A história acompanha Rakurō Hizutome, um estudante que gosta de superar jogos considerados ruins. Por fim ao experimentar o VR game Shangri-La Frontier, ele decide aplicar suas habilidades em um dos maiores desafios de sua carreira.",
-          "runs": [
-            {
-              "text": "A história acompanha Rakurō Hizutome, um estudante que gosta de superar jogos considerados ruins. Por fim ao experimentar o VR game Shangri-La Frontier, ele decide aplicar suas habilidades em um dos maiores desafios de sua carreira."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Shangri-La Frontier 3 revela músicas de abertura e encerramento.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-              "href": "https://animenew.com.br/shangri-la-frontier-3-musicas-tema-trailer/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-08T13:45:44.000Z",
-      "updatedAt": "2026-12-08T13:45:44.000Z",
-      "expiresAt": "2026-12-15T13:45:44.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/shangri-la-frontier-3-musicas-tema-trailer",
-          "publishedAt": "2026-12-08T13:45:44.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 228,
-      "qualityScore": 0.908,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 10,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-4529fd90",
-      "slug": "spirit-circle-revela-novos-dubladores-e-estreia-em-dezembro-animenew-4529fd90",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Spirit Circle revela novos dubladores e estreia em dezembro",
-      "originalTitle": "Spirit Circle revela novos dubladores e estreia em dezembro",
-      "summary": "O anime Spirit Circle divulgou seu segundo trailer, novos integrantes do elenco e da equipe de produção. De acordo com o site oficial, a série estreia no dia 27 de dezembro, com 18 episódios.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Spirit Circle"
-      ],
-      "url": "https://animenew.com.br/spirit-circle-anime-revela-elenco-e-estreia",
-      "sourceUrl": "https://animenew.com.br/spirit-circle-anime-revela-elenco-e-estreia",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Spirit-Circle-revela-novos-dubladores-e-estreia-em-dezembro.webp",
-      "mediaQuery": "Spirit Circle revela novos dubladores e estreia em dezembro",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Spirit-Circle-anime.webp",
-          "alt": "Spirit Circle anime",
-          "caption": "©SATOSHI MIZUKAMI, SHONENGAHOSHA/TWIN ENGINE"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/PxtqrgRAHc0"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O anime Spirit Circle divulgou seu segundo trailer, novos integrantes do elenco e da equipe de produção. De acordo com o site oficial, a série estreia no dia 27 de dezembro, com 18 episódios.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Spirit Circle",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " divulgou seu segundo trailer, novos integrantes do elenco e da equipe de produção. De acordo com o site oficial, a série estreia no dia 27 de dezembro, com 18 episódios."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Magical Buffs revela novas vozes e música de encerramento",
-              "runs": [
-                {
-                  "text": "Magical Buffs revela novas vozes e música de encerramento",
-                  "href": "https://animenew.com.br/magical-buffs-anime-trailer-elenco-netflix"
-                }
-              ]
-            },
-            {
-              "text": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-              "runs": [
-                {
-                  "text": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-                  "href": "https://animenew.com.br/gachiakuta-2-temporada-estreia-2027"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=PxtqrgRAHc0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/PxtqrgRAHc0"
-        },
-        {
-          "type": "paragraph",
-          "text": "O anúncio aconteceu pela REMOW nesta terça-feira (8). O vídeo também apresenta uma prévia da música de abertura, intitulada “ZendaiMimon”, interpretada pelo grupo Girls Archives. A canção foi escrita e composta pelo produtor musical 40mP especialmente para a adaptação.",
-          "runs": [
-            {
-              "text": "O anúncio aconteceu pela REMOW nesta terça-feira (8). O vídeo também apresenta uma prévia da música de abertura, intitulada “ZendaiMimon”, interpretada pelo grupo "
-            },
-            {
-              "text": "Girls Archives",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". A canção foi escrita e composta pelo produtor musical 40mP especialmente para a adaptação."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Spirit-Circle-anime.webp",
-          "alt": "Spirit Circle anime",
-          "caption": "©SATOSHI MIZUKAMI, SHONENGAHOSHA/TWIN ENGINE"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entre os novos nomes do anime Spirit Circle do elenco estão Hiromu Mineta como Tetsuma Mashiro, Shōmaru Zōza como Daiki Takayama, Kana Asumi como Mizuno Umishima e Rina Honnizumi como Miyabi Nonomura.",
-          "runs": [
-            {
-              "text": "Entre os novos nomes do anime Spirit Circle do elenco estão Hiromu Mineta como Tetsuma Mashiro, Shōmaru Zōza como Daiki Takayama, Kana Asumi como Mizuno Umishima e Rina Honnizumi como Miyabi Nonomura."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História de Spirit Circle",
-          "runs": [
-            {
-              "text": "História de Spirit Circle",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A trama acompanha Fuuta Okeya, um estudante capaz de enxergar espíritos. Sua vida muda após conhecer Kouko Ishigami, uma misteriosa aluna transferida que revela uma ligação entre os dois envolvendo vidas passadas.",
-          "runs": [
-            {
-              "text": "A trama acompanha Fuuta Okeya, um estudante capaz de enxergar espíritos. Sua vida muda após conhecer Kouko Ishigami, uma misteriosa aluna transferida que revela uma ligação entre os dois envolvendo vidas passadas.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Contudo a produção marca o último trabalho de direção de Tatsuo Satō, que também ficou responsável pelos roteiros. Assim o estúdio TWIN ENGINE produz a animação.",
-          "runs": [
-            {
-              "text": "Contudo a produção marca o último trabalho de direção de Tatsuo Satō, que também ficou responsável pelos roteiros. Assim o estúdio TWIN ENGINE produz a animação."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Por fim os sete primeiros episódios chegam ao Crunchyroll em 27 de dezembro, enquanto os seguintes serão lançados a partir de 8 de janeiro.",
-          "runs": [
-            {
-              "text": "Por fim os sete primeiros episódios chegam ao "
-            },
-            {
-              "text": "Crunchyroll",
-              "href": "https://animenew.com.br/tag/crunchyroll/"
-            },
-            {
-              "text": " em 27 de dezembro, enquanto os seguintes serão lançados a partir de 8 de janeiro."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site oficial",
-              "href": "https://www.spiritcircle.jp/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Spirit Circle revela novos dubladores e estreia em dezembro.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Spirit Circle revela novos dubladores e estreia em dezembro",
-              "href": "https://animenew.com.br/spirit-circle-anime-revela-elenco-e-estreia/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-08T13:41:58.000Z",
-      "updatedAt": "2026-12-08T13:41:58.000Z",
-      "expiresAt": "2026-12-15T13:41:58.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/spirit-circle-anime-revela-elenco-e-estreia",
-          "publishedAt": "2026-12-08T13:41:58.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 236,
-      "qualityScore": 0.911,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 12,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-63a0039d",
-      "slug": "magical-buffs-revela-novas-vozes-e-musica-de-encerramento-animenew-63a0039d",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Magical Buffs revela novas vozes e música de encerramento",
-      "originalTitle": "Magical Buffs revela novas vozes e música de encerramento",
-      "summary": "O anime Magical Buffs: The Support Caster is Stronger Than He Realized! divulgou um novo trailer com três integrantes do elenco, a música de encerramento e detalhes sobre sua estreia antecipada na Netflix.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Magical Buffs"
-      ],
-      "url": "https://animenew.com.br/magical-buffs-anime-trailer-elenco-netflix",
-      "sourceUrl": "https://animenew.com.br/magical-buffs-anime-trailer-elenco-netflix",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Magical-Buffs-revela-novas-vozes-e-musica-de-encerramento.webp",
-      "mediaQuery": "Magical Buffs revela novas vozes e música de encerramento",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/hELUzP0tcAg"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O anime Magical Buffs: The Support Caster is Stronger Than He Realized! divulgou um novo trailer com três integrantes do elenco, a música de encerramento e detalhes sobre sua estreia antecipada na Netflix.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " divulgou um novo trailer com três integrantes do elenco, a música de encerramento e detalhes sobre sua estreia antecipada na "
-            },
-            {
-              "text": "Netflix",
-              "href": "https://animenew.com.br/tag/netflix/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Bless revela música de abertura em novo trailer",
-              "runs": [
-                {
-                  "text": "Bless revela música de abertura em novo trailer",
-                  "href": "https://animenew.com.br/bless-anime-trailer-musica-abertura-tuki"
-                }
-              ]
-            },
-            {
-              "text": "The Cynical Knight and Gentle Princess ganhará anime",
-              "runs": [
-                {
-                  "text": "The Cynical Knight and Gentle Princess ganhará anime",
-                  "href": "https://animenew.com.br/the-cynical-knight-and-gentle-princess-anime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A prévia apresenta a canção “revive”, interpretada por Mori Calliope. Contudo também foram anunciadas Iori Noguchi como Laura, Asuna Tomari como Simon e Aimi Ozawa como Marianne.",
-          "runs": [
-            {
-              "text": "A prévia apresenta a canção "
-            },
-            {
-              "text": "“revive”",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", interpretada por Mori Calliope. Contudo também foram anunciadas Iori Noguchi como Laura, Asuna Tomari como Simon e Aimi Ozawa como Marianne."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=hELUzP0tcAg",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/hELUzP0tcAg"
-        },
-        {
-          "type": "heading",
-          "text": "Estreia antecipada na Netflix",
-          "runs": [
-            {
-              "text": "Estreia antecipada na Netflix",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A série estreia em 4 de janeiro de 2027 na TV japonesa, pelo canal Tokyo MX, às 22h. A Netflix disponibilizará os dois primeiros episódios na mesma data. A partir do terceiro, os capítulos chegarão primeiro à plataforma, antes da exibição televisiva, embora a diferença de horário ainda não tenha sido informada.",
-          "runs": [
-            {
-              "text": "A série estreia em 4 de janeiro de 2027 na TV japonesa, pelo canal Tokyo MX, às 22h. A Netflix disponibilizará os dois primeiros episódios na mesma data. A partir do terceiro, os capítulos chegarão primeiro à plataforma, antes da exibição televisiva, embora a diferença de horário ainda não tenha sido informada."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Outros serviços confirmados incluem U-NEXT, d Anime Store, Amazon Prime Video e ABEMA.",
-          "runs": [
-            {
-              "text": "Outros serviços confirmados incluem "
-            },
-            {
-              "text": "U-NEXT",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "d Anime Store",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Amazon Prime Video",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "ABEMA",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História e produção",
-          "runs": [
-            {
-              "text": "História e produção",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A trama acompanha Wim Strauss, um mago especializado em suporte que acaba expulso de seu grupo. No entanto sua sorte muda quando recebe um convite para integrar a guilda Nachtlibelle, conhecida por reunir aventureiros de elite.",
-          "runs": [
-            {
-              "text": "A trama acompanha Wim Strauss, um mago especializado em suporte que acaba expulso de seu grupo. No entanto sua sorte muda quando recebe um convite para integrar a guilda Nachtlibelle, conhecida por reunir aventureiros de elite.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A produção está nas mãos do estúdio J.C. Staff, com direção de Hideki Okamoto e roteiros de Takao Yoshioka. Ademais cantora LiSA interpreta a abertura, intitulada “Ecstatic Buffer” .",
-          "runs": [
-            {
-              "text": "A produção está nas mãos do estúdio "
-            },
-            {
-              "text": "J.C. Staff",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com direção de Hideki Okamoto e roteiros de Takao Yoshioka. Ademais cantora LiSA interpreta a abertura, intitulada “Ecstatic Buffer” ."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site Oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site Oficial",
-              "href": "https://zatsuyofuyo-pr.com/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Magical Buffs revela novas vozes e música de encerramento.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Magical Buffs revela novas vozes e música de encerramento",
-              "href": "https://animenew.com.br/magical-buffs-anime-trailer-elenco-netflix/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-08T13:34:40.000Z",
-      "updatedAt": "2026-12-08T13:34:40.000Z",
-      "expiresAt": "2026-12-15T13:34:40.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/magical-buffs-anime-trailer-elenco-netflix",
-          "publishedAt": "2026-12-08T13:34:40.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 237,
-      "qualityScore": 0.911,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 12,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-52ab7f8f",
-      "slug": "bless-revela-musica-de-abertura-em-novo-trailer-animenew-52ab7f8f",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Bless revela música de abertura em novo trailer",
-      "originalTitle": "Bless revela música de abertura em novo trailer",
-      "summary": "O anime Bless divulgou seu segundo vídeo promocional nesta terça-feira (8), apresentando uma prévia da música de abertura “Bunshakalaka”, interpretada pela cantora tuki. A estreia está marcada para janeiro de 2027.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "A-1 Pictures",
-        "Bless"
-      ],
-      "url": "https://animenew.com.br/bless-anime-trailer-musica-abertura-tuki",
-      "sourceUrl": "https://animenew.com.br/bless-anime-trailer-musica-abertura-tuki",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Bless-revela-musica-de-abertura-em-novo-trailer.webp",
-      "mediaQuery": "Bless revela música de abertura em novo trailer",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/P1819uxciP8"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O anime Bless divulgou seu segundo vídeo promocional nesta terça-feira (8), apresentando uma prévia da música de abertura “Bunshakalaka”, interpretada pela cantora tuki. A estreia está marcada para janeiro de 2027.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Bless",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " divulgou seu segundo vídeo promocional nesta terça-feira (8), apresentando uma prévia da música de abertura “Bunshakalaka”, interpretada pela cantora tuki. A estreia está marcada para janeiro de 2027."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "The Cynical Knight and Gentle Princess ganhará anime",
-              "runs": [
-                {
-                  "text": "The Cynical Knight and Gentle Princess ganhará anime",
-                  "href": "https://animenew.com.br/the-cynical-knight-and-gentle-princess-anime"
-                }
-              ]
-            },
-            {
-              "text": "Doom Breaker ganhará anime previsto para 2027",
-              "runs": [
-                {
-                  "text": "Doom Breaker ganhará anime previsto para 2027",
-                  "href": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A série baseada no mangá de Yukino Sonoyama será exibida a partir de 8 de janeiro de 2027, às 23h30, no bloco Noitamina, da Fuji TV. Contudo a cantora HIKKA ficará responsável pelo tema de encerramento, intitulado “New Page”.",
-          "runs": [
-            {
-              "text": "A série baseada no "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " de "
-            },
-            {
-              "text": "Yukino Sonoyama",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " será exibida a partir de "
-            },
-            {
-              "text": "8 de janeiro de 2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", às 23h30, no bloco Noitamina, da Fuji TV. Contudo a cantora HIKKA ficará responsável pelo tema de encerramento, intitulado “New Page”."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=P1819uxciP8",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/P1819uxciP8"
-        },
-        {
-          "type": "heading",
-          "text": "Elenco e produção",
-          "runs": [
-            {
-              "text": "Elenco e produção",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A animação é produzida pelo estúdio A-1 Pictures, com direção de Shōtarō Kitamura e assistência de Takayuki Kikuchi. Fukurou Kamiza cuida da composição dos roteiros, enquanto Honoka Yokoyama assina o design dos personagens.",
-          "runs": [
-            {
-              "text": "A animação é produzida pelo estúdio "
-            },
-            {
-              "text": "A-1 Pictures",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com direção de Shōtarō Kitamura e assistência de Takayuki Kikuchi. Fukurou Kamiza cuida da composição dos roteiros, enquanto Honoka Yokoyama assina o design dos personagens."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A história acompanha Aia Udagawa, apontado como alguém destinado a ser modelo, e Jun Sumisaki, que sofreu bullying por causa de suas sardas. Juntos, eles enfrentam os padrões de beleza impostos pela sociedade e buscam conquistar o direito de definir a própria identidade.",
-          "runs": [
-            {
-              "text": "A história acompanha Aia Udagawa, apontado como alguém destinado a ser modelo, e Jun Sumisaki, que sofreu bullying por causa de suas sardas. Juntos, eles enfrentam os padrões de beleza impostos pela sociedade e buscam conquistar o direito de definir a própria identidade."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O anime também terá transmissão mundial pela Crunchyroll, com exceção do Japão e da China. Além disso, a obra ganhará uma adaptação live-action exclusiva do Amazon Prime Video, prevista para a primavera de 2027.",
-          "runs": [
-            {
-              "text": "O anime também terá transmissão mundial pela "
-            },
-            {
-              "text": "Crunchyroll",
-              "href": "https://animenew.com.br/tag/crunchyroll/"
-            },
-            {
-              "text": ", com exceção do Japão e da China. Além disso, a obra ganhará uma adaptação live-action exclusiva do Amazon Prime Video, prevista para a primavera de 2027."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site Oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site Oficial",
-              "href": "https://www.animenewsnetwork.com/news/2026-12-07/bless-tv-anime-2nd-promo-video-reveals-opening-theme-song-by-tuki/.244563"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Bless revela música de abertura em novo trailer.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Bless revela música de abertura em novo trailer",
-              "href": "https://animenew.com.br/bless-anime-trailer-musica-abertura-tuki/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-08T13:23:51.000Z",
-      "updatedAt": "2026-12-08T13:23:51.000Z",
-      "expiresAt": "2026-12-15T13:23:51.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/bless-anime-trailer-musica-abertura-tuki",
-          "publishedAt": "2026-12-08T13:23:51.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 221,
-      "qualityScore": 0.907,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 10,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
         "embedCount": 1,
         "sourcePagesRead": 0
       }
