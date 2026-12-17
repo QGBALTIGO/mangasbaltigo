@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:50:50.834Z",
+  "generatedAt": "2026-12-17T18:42:44.432Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 34,
+      "count": 33,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,7 +54,7 @@
     }
   ],
   "stats": {
-    "collected": 44,
+    "collected": 43,
     "grouped": 8,
     "published": 15,
     "newStories": 8,
@@ -64,8 +64,8 @@
     "withHeroImage": 15,
     "withOrderedMedia": 12,
     "skippedTranslation": 0,
-    "skippedQuality": 33,
-    "durationMs": 7840
+    "skippedQuality": 32,
+    "durationMs": 8140
   },
   "items": [
     {
