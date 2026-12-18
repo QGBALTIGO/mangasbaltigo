@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T07:21:05.780Z",
+  "generatedAt": "2026-12-18T14:07:10.255Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "fresh",
+  "feedStatus": "degraded",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -17,11 +17,13 @@
     {
       "key": "JBOX",
       "name": "JBox",
-      "ok": true,
+      "ok": false,
       "enabled": true,
-      "count": 33,
-      "mode": "wp-rest",
-      "errors": []
+      "count": 0,
+      "mode": "failed",
+      "errors": [
+        "This operation was aborted"
+      ]
     },
     {
       "key": "ANMTV",
@@ -54,20 +56,334 @@
     }
   ],
   "stats": {
-    "collected": 43,
-    "grouped": 13,
-    "published": 13,
-    "newStories": 13,
-    "fullArticles": 13,
+    "collected": 10,
+    "grouped": 7,
+    "published": 15,
+    "newStories": 7,
+    "fullArticles": 15,
     "previewArticles": 0,
-    "avgWords": 268,
-    "withHeroImage": 13,
-    "withOrderedMedia": 11,
+    "avgWords": 264,
+    "withHeroImage": 15,
+    "withOrderedMedia": 13,
     "skippedTranslation": 0,
-    "skippedQuality": 25,
-    "durationMs": 8820
+    "skippedQuality": 3,
+    "durationMs": 18034
   },
   "items": [
+    {
+      "id": "animenew-aa1d2158",
+      "slug": "star-tripper-ganhara-anime-previsto-para-2027-animenew-aa1d2158",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Star Tripper ganhará anime previsto para 2027",
+      "originalTitle": "Star Tripper ganhará anime previsto para 2027",
+      "summary": "O mangá Star Tripper (Hoshitabi Shōnen), de Sakana Sakatsuki, ganhará uma adaptação em anime para televisão com estreia prevista para 2027. O projeto já revelou sua primeira imagem promocional e equipe principal.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Hoshitabi Shōnen",
+        "Star Tripper"
+      ],
+      "url": "https://animenew.com.br/star-tripper-anime-estreia-2027",
+      "sourceUrl": "https://animenew.com.br/star-tripper-anime-estreia-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Star-Tripper-ganhara-anime-previsto-para-2027.webp",
+      "mediaQuery": "Star Tripper ganhará anime previsto para 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Star-Tripper.webp",
+          "alt": "anime Star Tripper",
+          "caption": "©坂月さかな／パイ インターナショナル／星旅少年製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/KlWt-uUQgzo"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá Star Tripper (Hoshitabi Shōnen), de Sakana Sakatsuki, ganhará uma adaptação em anime para televisão com estreia prevista para 2027. O projeto já revelou sua primeira imagem promocional e equipe principal.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Star Tripper",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (Hoshitabi Shōnen), de "
+            },
+            {
+              "text": "Sakana Sakatsuki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ganhará uma adaptação em "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " para televisão com estreia prevista para 2027. O projeto já revelou sua primeira imagem promocional e equipe principal."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+              "runs": [
+                {
+                  "text": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+                  "href": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer"
+                }
+              ]
+            },
+            {
+              "text": "Monogatari ganha prévia de novo episódio especial",
+              "runs": [
+                {
+                  "text": "Monogatari ganha prévia de novo episódio especial",
+                  "href": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A protagonista 303 (Sanmarusan) será interpretada por Megumi Han, conhecida por trabalhos em outras produções de anime. A animação ficará sob responsabilidade do estúdio Ajiado.",
+          "runs": [
+            {
+              "text": "A protagonista 303 (Sanmarusan) será interpretada por "
+            },
+            {
+              "text": "Megumi Han",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", conhecida por trabalhos em outras produções de anime. A animação ficará sob responsabilidade do estúdio "
+            },
+            {
+              "text": "Ajiado",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=KlWt-uUQgzo",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/KlWt-uUQgzo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yūta Murano, diretor de A Sign of Affection e Kakushigoto, comandará a série e também supervisionará os roteiros. Yumi Nakamura cuidará do design dos personagens, enquanto Yukari Hashimoto será responsável pela composição musical.",
+          "runs": [
+            {
+              "text": "Yūta Murano",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", diretor de "
+            },
+            {
+              "text": "A Sign of Affection",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Kakushigoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", comandará a série e também supervisionará os roteiros. "
+            },
+            {
+              "text": "Yumi Nakamura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " cuidará do design dos personagens, enquanto Yukari Hashimoto será responsável pela composição musical."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Star-Tripper.webp",
+          "alt": "anime Star Tripper",
+          "caption": "©坂月さかな／パイ インターナショナル／星旅少年製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "História de Star Tripper",
+          "runs": [
+            {
+              "text": "História de Star Tripper",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acompanha 303, um viajante da empresa Planetarium Ghost Travel. Durante suas jornadas, ele visita um planeta adormecido, onde a maioria dos habitantes está dormindo. Assim sua missão é preservar e registrar a cultura que ainda permanece naquele lugar.",
+          "runs": [
+            {
+              "text": "A trama acompanha 303, um viajante da empresa Planetarium Ghost Travel. Durante suas jornadas, ele visita um planeta adormecido, onde a maioria dos habitantes está dormindo. Assim sua missão é preservar e registrar a cultura que ainda permanece naquele lugar.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Portanto o mangá começou como uma história única em novembro de 2020, na plataforma PIE Comics, antes de ganhar serialização em julho de 2021.",
+          "runs": [
+            {
+              "text": "Portanto o mangá começou como uma história única em novembro de 2020, na plataforma "
+            },
+            {
+              "text": "PIE Comics",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", antes de ganhar serialização em julho de 2021."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A obra também conquistou o prêmio de mangá da 54ª edição do Japan Cartoonists Association Awards, em 2025. Por fim a PIE International publicará o sétimo volume no dia 23 de dezembro de 2026.",
+          "runs": [
+            {
+              "text": "A obra também conquistou o prêmio de mangá da 54ª edição do Japan Cartoonists Association Awards, em 2025. Por fim a "
+            },
+            {
+              "text": "PIE International",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " publicará o sétimo volume no dia 23 de dezembro de 2026."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://hoshitabi-pr.com/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Star Tripper ganhará anime previsto para 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Star Tripper ganhará anime previsto para 2027",
+              "href": "https://animenew.com.br/star-tripper-anime-estreia-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T12:35:49.000Z",
+      "updatedAt": "2026-12-18T12:35:49.000Z",
+      "expiresAt": "2026-12-25T12:35:49.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/star-tripper-anime-estreia-2027",
+          "publishedAt": "2026-12-18T12:35:49.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 235,
+      "qualityScore": 0.971,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-ff3549ae",
       "slug": "the-wrong-way-to-use-healing-magic-ganha-trailer-da-2-temporada-animenew-ff3549ae",
@@ -2310,6 +2626,302 @@
         "facts": 0,
         "sections": 0,
         "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-56f99b62",
+      "slug": "digimon-crest-azul-revela-trailer-e-estreia-em-abril-animenew-56f99b62",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Digimon Crest Azul revela trailer e estreia em abril",
+      "originalTitle": "Digimon Crest Azul revela trailer e estreia em abril",
+      "summary": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Digimon",
+        "Digimon Crest Azul",
+        "Toei Animation"
+      ],
+      "url": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+      "sourceUrl": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul-revela-trailer-e-estreia-em-abril.webp",
+      "mediaQuery": "Digimon Crest Azul revela trailer e estreia em abril",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul.webp",
+          "alt": "Digimon Crest Azul",
+          "caption": "© 本郷あきよし・東映アニメーション"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/LWJ9SWEHaZ4"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027.",
+          "runs": [
+            {
+              "text": "O novo "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " da franquia "
+            },
+            {
+              "text": "Digimon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
+              "runs": [
+                {
+                  "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
+                  "href": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
+              "runs": [
+                {
+                  "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
+                  "href": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade foi anunciada em 15 de dezembro, junto com a divulgação do visual principal e dos primeiros detalhes da história. A transmissão acontecerá pela Fuji TV e outros canais japoneses, às 9h (horário local).",
+          "runs": [
+            {
+              "text": "A novidade foi anunciada em 15 de dezembro, junto com a divulgação do visual principal e dos primeiros detalhes da história. A transmissão acontecerá pela Fuji TV e outros canais japoneses, às 9h (horário local)."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=LWJ9SWEHaZ4",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/LWJ9SWEHaZ4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre os integrantes do elenco estão Reiji Kawashima como Aochika Utsugi e Marina Inoue como Doppelmon, seu parceiro Digimon. Shion Wakayama interpreta Kasumi Shidare, enquanto Saori Hayami dá voz a Tobinemon.",
+          "runs": [
+            {
+              "text": "Entre os integrantes do elenco estão "
+            },
+            {
+              "text": "Reiji Kawashima",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Aochika Utsugi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e Marina Inoue como Doppelmon, seu parceiro Digimon. "
+            },
+            {
+              "text": "Shion Wakayama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " interpreta "
+            },
+            {
+              "text": "Kasumi Shidare",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", enquanto "
+            },
+            {
+              "text": "Saori Hayami",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dá voz a "
+            },
+            {
+              "text": "Tobinemon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul.webp",
+          "alt": "Digimon Crest Azul",
+          "caption": "© 本郷あきよし・東映アニメーション"
+        },
+        {
+          "type": "heading",
+          "text": "História se passa em uma academia",
+          "runs": [
+            {
+              "text": "História se passa em uma academia",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama apresenta a Tsukuyomi Tamer Academy, uma escola de elite onde jovens treinam ao lado de seus parceiros Digimon. O protagonista Aochika Utsugi é transferido para o Knight Dorm, considerado o alojamento mais fraco da instituição.",
+          "runs": [
+            {
+              "text": "A trama apresenta a Tsukuyomi Tamer Academy, uma escola de elite onde jovens treinam ao lado de seus parceiros Digimon. O protagonista Aochika Utsugi é transferido para o Knight Dorm, considerado o alojamento mais fraco da instituição.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao lado dos colegas, ele pretende alcançar o título de First Stars, reservado aos melhores estudantes. Entretanto, o protagonista esconde um segredo relacionado a Doppelmon.",
+          "runs": [
+            {
+              "text": "Ao lado dos colegas, ele pretende alcançar o título de First Stars, reservado aos melhores estudantes. Entretanto, o protagonista esconde um segredo relacionado a Doppelmon.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Toshinori Watanabe dirige a produção, enquanto Toshiaki Satō cuida dos roteiros. Aki Minamino assina o design dos personagens. Por fim a animação é produzida pela Fuji TV, Yomiko Advertising e Toei Animation.",
+          "runs": [
+            {
+              "text": "Toshinori Watanabe dirige a produção, enquanto Toshiaki Satō cuida dos roteiros. Aki Minamino assina o design dos personagens. Por fim a animação é produzida pela Fuji TV, Yomiko Advertising e "
+            },
+            {
+              "text": "Toei Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://www.toei-anim.co.jp/tv/digimon_aonoakashi/news/index.php"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Digimon Crest Azul revela trailer e estreia em abril.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Digimon Crest Azul revela trailer e estreia em abril",
+              "href": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-17T21:09:54.000Z",
+      "updatedAt": "2026-12-17T21:09:54.000Z",
+      "expiresAt": "2026-12-24T21:09:54.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+          "publishedAt": "2026-12-17T21:09:54.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 240,
+      "qualityScore": 0.972,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
         "sourceCount": 1,
         "ingestMode": "rss-full",
         "contentMode": "full",
