@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T22:34:20.115Z",
+  "generatedAt": "2026-12-18T01:43:15.930Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "fresh",
+  "feedStatus": "degraded",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -55,9 +55,9 @@
   ],
   "stats": {
     "collected": 43,
-    "grouped": 10,
+    "grouped": 9,
     "published": 10,
-    "newStories": 10,
+    "newStories": 9,
     "fullArticles": 10,
     "previewArticles": 0,
     "avgWords": 285,
@@ -65,7 +65,7 @@
     "withOrderedMedia": 8,
     "skippedTranslation": 0,
     "skippedQuality": 29,
-    "durationMs": 11174
+    "durationMs": 8967
   },
   "items": [
     {
