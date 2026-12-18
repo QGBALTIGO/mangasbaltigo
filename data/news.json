@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T01:43:15.930Z",
+  "generatedAt": "2026-12-18T07:21:05.780Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "degraded",
+  "feedStatus": "fresh",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -55,19 +55,1186 @@
   ],
   "stats": {
     "collected": 43,
-    "grouped": 9,
-    "published": 10,
-    "newStories": 9,
-    "fullArticles": 10,
+    "grouped": 13,
+    "published": 13,
+    "newStories": 13,
+    "fullArticles": 13,
     "previewArticles": 0,
-    "avgWords": 285,
-    "withHeroImage": 10,
-    "withOrderedMedia": 8,
+    "avgWords": 268,
+    "withHeroImage": 13,
+    "withOrderedMedia": 11,
     "skippedTranslation": 0,
-    "skippedQuality": 29,
-    "durationMs": 8967
+    "skippedQuality": 25,
+    "durationMs": 8820
   },
   "items": [
+    {
+      "id": "animenew-ff3549ae",
+      "slug": "the-wrong-way-to-use-healing-magic-ganha-trailer-da-2-temporada-animenew-ff3549ae",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+      "originalTitle": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+      "summary": "A segunda temporada de The Wrong Way to Use Healing Magic (The Wrong Way to Use Healing Magic: Recovery Team Running Through the Battlefield) recebeu seu primeiro trailer e uma nova imagem promocional. O anime também confirmou estreia para julho de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes"
+      ],
+      "url": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer",
+      "sourceUrl": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Wrong-Way-to-Use-Healing-Magic-ganha-trailer-da-2a-temporada.webp",
+      "mediaQuery": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Wrong-Way-to-Use-Healing-Magic.webp",
+          "alt": "The Wrong Way to Use Healing Magic",
+          "caption": "©くろかた／MFブックス／「治癒魔法の間違った使い方」S2製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/WBKhtUGbMec"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A segunda temporada de The Wrong Way to Use Healing Magic (The Wrong Way to Use Healing Magic: Recovery Team Running Through the Battlefield) recebeu seu primeiro trailer e uma nova imagem promocional. O anime também confirmou estreia para julho de 2027.",
+          "runs": [
+            {
+              "text": "A segunda temporada de "
+            },
+            {
+              "text": "The Wrong Way to Use Healing Magic",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "The Wrong Way to Use Healing Magic: Recovery Team Running Through the Battlefield",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") recebeu seu primeiro trailer e uma nova imagem promocional. O anime também confirmou estreia para julho de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+              "runs": [
+                {
+                  "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+                  "href": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Walking Home with You revela trailer e elenco principal",
+              "runs": [
+                {
+                  "text": "Walking Home with You revela trailer e elenco principal",
+                  "href": "https://animenew.com.br/walking-home-with-you-anime-trailer-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Além das novidades, a produção revelou uma mudança importante no elenco de voz. Kikuko Inoue assumirá o papel de Rose, substituindo Atsuko Tanaka, que faleceu em agosto de 2024.",
+          "runs": [
+            {
+              "text": "Além das novidades, a produção revelou uma mudança importante no elenco de voz. "
+            },
+            {
+              "text": "Kikuko Inoue",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " assumirá o papel de Rose, substituindo "
+            },
+            {
+              "text": "Atsuko Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que faleceu em agosto de 2024."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=WBKhtUGbMec",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/WBKhtUGbMec"
+        },
+        {
+          "type": "paragraph",
+          "text": "A nova temporada contará novamente com integrantes da equipe anterior. Chiemi Kishi e Soji Nezu retornam ao design de personagens, ao lado de Kenji Tanabe.",
+          "runs": [
+            {
+              "text": "A nova temporada contará novamente com integrantes da equipe anterior. "
+            },
+            {
+              "text": "Chiemi Kishi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Soji Nezu",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " retornam ao design de personagens, ao lado de "
+            },
+            {
+              "text": "Kenji Tanabe",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Wrong-Way-to-Use-Healing-Magic.webp",
+          "alt": "The Wrong Way to Use Healing Magic",
+          "caption": "©くろかた／MFブックス／「治癒魔法の間違った使い方」S2製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "Produção e história",
+          "runs": [
+            {
+              "text": "Produção e história"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção continua sob responsabilidade de Takahide Ogata, com animação dos estúdios Studio Add e Shinei Animation. Shōgo Yasukawa permanece responsável pelos roteiros, enquanto a trilha sonora fica novamente com Elements Garden.",
+          "runs": [
+            {
+              "text": "A direção continua sob responsabilidade de Takahide Ogata, com animação dos estúdios Studio Add e Shinei Animation. Shōgo Yasukawa permanece responsável pelos roteiros, enquanto a trilha sonora fica novamente com Elements Garden."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de The Wrong Way to Use Healing Magic",
+          "runs": [
+            {
+              "text": "História de The Wrong Way to Use Healing Magic"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A história acompanha Usato, um estudante transportado para outro mundo junto de dois colegas. Enquanto seus companheiros são convocados como heróis, ele descobre possuir uma rara habilidade de magia de cura e acaba recrutado por Rose para integrar um grupo de resgate.",
+          "runs": [
+            {
+              "text": "A história acompanha Usato, um estudante transportado para outro mundo junto de dois colegas. Enquanto seus companheiros são convocados como heróis, ele descobre possuir uma rara habilidade de magia de cura e acaba recrutado por Rose para integrar um grupo de resgate.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Contudo a primeira temporada estreou em janeiro de 2024. Assim como no lançamento anterior, a Crunchyroll confirmou a transmissão da continuação.",
+          "runs": [
+            {
+              "text": "Contudo a primeira temporada estreou em janeiro de 2024. Assim como no lançamento anterior, a "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " confirmou a transmissão da continuação."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://season1.chiyumahou-anime.com/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+              "href": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T05:01:03.000Z",
+      "updatedAt": "2026-12-18T05:01:03.000Z",
+      "expiresAt": "2026-12-25T05:01:03.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer",
+          "publishedAt": "2026-12-18T05:01:03.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 250,
+      "qualityScore": 0.974,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-8b8ab8a6",
+      "slug": "monogatari-ganha-previa-de-novo-episodio-especial-animenew-8b8ab8a6",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Monogatari ganha prévia de novo episódio especial",
+      "originalTitle": "Monogatari ganha prévia de novo episódio especial",
+      "summary": "O anime MONOGATARI Series: OFF & MONSTER Season divulgou um novo vídeo promocional do episódio especial Wazamonogatari: Karen Ogre, que estreia em 31 de dezembro no Japão.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Monogatari Series Off & Monster Season",
+        "Shaft"
+      ],
+      "url": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio",
+      "sourceUrl": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Monogatari-ganha-previa-de-novo-episodio-especial.webp",
+      "mediaQuery": "Monogatari ganha prévia de novo episódio especial",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/81NKxsWgdvM"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime MONOGATARI Series: OFF & MONSTER Season divulgou um novo vídeo promocional do episódio especial Wazamonogatari: Karen Ogre, que estreia em 31 de dezembro no Japão.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "MONOGATARI Series: OFF & MONSTER Season",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou um novo vídeo promocional do episódio especial Wazamonogatari: Karen Ogre, que estreia em 31 de dezembro no Japão."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+              "runs": [
+                {
+                  "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+                  "href": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Walking Home with You revela trailer e elenco principal",
+              "runs": [
+                {
+                  "text": "Walking Home with You revela trailer e elenco principal",
+                  "href": "https://animenew.com.br/walking-home-with-you-anime-trailer-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O segundo trailer foi apresentado pela Aniplex e traz uma prévia da música de abertura, intitulada “Honey Mastered”, interpretada por Eri Kitamura, que também retorna como a personagem Karen Araragi.",
+          "runs": [
+            {
+              "text": "O segundo trailer foi apresentado pela Aniplex e traz uma prévia da música de abertura, intitulada “Honey Mastered”, interpretada por "
+            },
+            {
+              "text": "Eri Kitamura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que também retorna como a personagem Karen Araragi."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=81NKxsWgdvM",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/81NKxsWgdvM"
+        },
+        {
+          "type": "paragraph",
+          "text": "O especial será exibido às 21h (horário do Japão) nos canais Tokyo MX, BS11, Gunma TV e Tochigi TV.",
+          "runs": [
+            {
+              "text": "O especial será exibido às 21h (horário do Japão) nos canais Tokyo MX, BS11, Gunma TV e Tochigi TV."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Equipe de produção",
+          "runs": [
+            {
+              "text": "Equipe de produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção-chefe fica novamente nas mãos de Akiyuki Simbo, enquanto Midori Yoshizawa assume a direção do episódio no estúdio SHAFT. Fuyashi Tou retorna para supervisionar os roteiros ao lado de Simbo, e Akio Watanabe participa novamente como designer de personagens e diretor-chefe de animação.",
+          "runs": [
+            {
+              "text": "A direção-chefe fica novamente nas mãos de "
+            },
+            {
+              "text": "Akiyuki Simbo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", enquanto "
+            },
+            {
+              "text": "Midori Yoshizawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " assume a direção do episódio no estúdio "
+            },
+            {
+              "text": "SHAFT",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Fuyashi Tou retorna para supervisionar os roteiros ao lado de Simbo, e Akio Watanabe participa novamente como designer de personagens e diretor-chefe de animação."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A música “Shelter”, interpretada por Mulasaki Ima, também faz parte do episódio.",
+          "runs": [
+            {
+              "text": "A música “Shelter”, interpretada por Mulasaki Ima, também faz parte do episódio.",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A série começou sua exibição em julho de 2024, inicialmente pelo serviço ABEMA no Japão. Já a Crunchyroll disponibilizou o anime internacionalmente durante seu lançamento original.",
+          "runs": [
+            {
+              "text": "A série começou sua exibição em julho de 2024, inicialmente pelo serviço ABEMA no Japão. Já a "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://animenew.com.br/tag/crunchyroll/"
+            },
+            {
+              "text": " disponibilizou o anime internacionalmente durante seu lançamento original."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://www.monogatari-series.com/oms/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Monogatari ganha prévia de novo episódio especial.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Monogatari ganha prévia de novo episódio especial",
+              "href": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T04:55:09.000Z",
+      "updatedAt": "2026-12-18T04:55:09.000Z",
+      "expiresAt": "2026-12-25T04:55:09.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio",
+          "publishedAt": "2026-12-18T04:55:09.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 1,
+      "wordCount": 202,
+      "qualityScore": 0.966,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-1891ea7c",
+      "slug": "the-greatest-magicmaster-ganha-trailer-e-estreia-em-2027-animenew-1891ea7c",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+      "originalTitle": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+      "summary": "O anime The Greatest Magicmaster’s Retirement Plan (Saikyō Mahōshi no Inton Keikaku) divulgou seu primeiro trailer, confirmou uma nova integrante do elenco e anunciou sua estreia para abril de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Saikyō Mahōshi no Inton Keikaku",
+        "The Greatest Magicmaster's Retirement Plan"
+      ],
+      "url": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027",
+      "sourceUrl": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmaster-ganha-trailer-e-estreia-em-2027.webp",
+      "mediaQuery": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmasters-Retirement-Plan.webp",
+          "alt": "The Greatest Magicmaster's Retirement Plan",
+          "caption": "©イズシロ・ホビージャパン／『最強魔法師の隠遁󠄀計画』製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/SDG9-cdTJGE"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime The Greatest Magicmaster’s Retirement Plan (Saikyō Mahōshi no Inton Keikaku) divulgou seu primeiro trailer, confirmou uma nova integrante do elenco e anunciou sua estreia para abril de 2027.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "The Greatest Magicmaster’s Retirement Plan",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Saikyō Mahōshi no Inton Keikaku",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") divulgou seu primeiro trailer, confirmou uma nova integrante do elenco e anunciou sua estreia para abril de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+              "runs": [
+                {
+                  "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+                  "href": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Walking Home with You revela trailer e elenco principal",
+              "runs": [
+                {
+                  "text": "Walking Home with You revela trailer e elenco principal",
+                  "href": "https://animenew.com.br/walking-home-with-you-anime-trailer-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade foi revelada no dia 16 de dezembro. A atriz Yūki Kuwahara dará voz a Alice Tilake, uma usuária rara de magia de luz e melhor amiga de Tesfia.",
+          "runs": [
+            {
+              "text": "A novidade foi revelada no dia 16 de dezembro. A atriz "
+            },
+            {
+              "text": "Yūki Kuwahara",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dará voz a Alice Tilake, uma usuária rara de magia de luz e melhor amiga de Tesfia."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=SDG9-cdTJGE",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/SDG9-cdTJGE"
+        },
+        {
+          "type": "paragraph",
+          "text": "A série adapta a light novel escrita por Izushiro e ilustrada por Ruria Miyuki. A exibição acontecerá no bloco Agaru Anime, da CBC, TBS e outras 26 emissoras afiliadas.",
+          "runs": [
+            {
+              "text": "A série adapta a light novel escrita por "
+            },
+            {
+              "text": "Izushiro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e ilustrada por Ruria Miyuki. A exibição acontecerá no bloco Agaru Anime, da CBC, TBS e outras 26 emissoras afiliadas."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmasters-Retirement-Plan.webp",
+          "alt": "The Greatest Magicmaster's Retirement Plan",
+          "caption": "©イズシロ・ホビージャパン／『最強魔法師の隠遁󠄀計画』製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "Elenco e produção",
+          "runs": [
+            {
+              "text": "Elenco e produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Sendo assim o elenco principal conta com Yūto Uemura como Alus Reigin, Yui Ogura como Loki Leevahl e Eri Yukimura como Tesfia Fable.",
+          "runs": [
+            {
+              "text": "Sendo assim o elenco principal conta com Yūto Uemura como Alus Reigin, Yui Ogura como Loki Leevahl e Eri Yukimura como Tesfia Fable."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção está nas mãos de Yūsuke Suzuki, no estúdio HOTLINE. Gigaemon Ichikawa cuida dos roteiros, enquanto Yūki Kitajima assina o design de personagens. Takatoshi Hamano atua como diretor de som.",
+          "runs": [
+            {
+              "text": "A direção está nas mãos de Yūsuke Suzuki, no estúdio HOTLINE. Gigaemon Ichikawa cuida dos roteiros, enquanto Yūki Kitajima assina o design de personagens. Takatoshi Hamano atua como diretor de som."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História e mangá prequel",
+          "runs": [
+            {
+              "text": "História e mangá prequel",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acompanha Alus, um jovem prodígio que deseja abandonar o serviço militar após derrotar inúmeros Fiends. Entretanto, ele acaba ingressando em uma academia mágica para treinar novos sucessores, enquanto continua enfrentando criaturas secretamente.",
+          "runs": [
+            {
+              "text": "A trama acompanha Alus, um jovem prodígio que deseja abandonar o serviço militar após derrotar inúmeros Fiends. Entretanto, ele acaba ingressando em uma academia mágica para treinar novos sucessores, enquanto continua enfrentando criaturas secretamente.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Por fim além do anime, a franquia ganhará um mangá prequel chamado Saikyō Mahōshi no Inton Keikaku Zero, previsto para este inverno no Japão.",
+          "runs": [
+            {
+              "text": "Por fim além do anime, a franquia ganhará um mangá prequel chamado "
+            },
+            {
+              "text": "Saikyō Mahōshi no Inton Keikaku Zero",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", previsto para este inverno no Japão."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://saikyo-mahoushi.com/news/261216_character-kv-3/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Greatest Magicmaster ganha trailer e estreia em 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+              "href": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T04:49:37.000Z",
+      "updatedAt": "2026-12-18T04:49:37.000Z",
+      "expiresAt": "2026-12-25T04:49:37.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027",
+          "publishedAt": "2026-12-18T04:49:37.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 252,
+      "qualityScore": 0.976,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 14,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-1d256b2a",
+      "slug": "code-geass-star-chaser-aspal-revela-trailer-e-elenco-completo-animenew-1d256b2a",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+      "originalTitle": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+      "summary": "O novo anime Code Geass: Star Chaser Aspal divulgou um trailer inédito, novos integrantes do elenco. Sebdi assim temos as datas de exibição de suas quatro partes nos cinemas japoneses, entre março e maio de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Code Geass: Star Chaser"
+      ],
+      "url": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco",
+      "sourceUrl": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Code-Geass-Star-Chaser-Aspal-revela-trailer-e-elenco-completo.webp",
+      "mediaQuery": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/G9pJfW749sQ"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O novo anime Code Geass: Star Chaser Aspal divulgou um trailer inédito, novos integrantes do elenco. Sebdi assim temos as datas de exibição de suas quatro partes nos cinemas japoneses, entre março e maio de 2027.",
+          "runs": [
+            {
+              "text": "O novo "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Code Geass: Star Chaser Aspal",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou um trailer inédito, novos integrantes do elenco. Sebdi assim temos as datas de exibição de suas quatro partes nos "
+            },
+            {
+              "text": "cinemas japoneses",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", entre março e maio de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Digimon Crest Azul revela trailer e estreia em abril",
+              "runs": [
+                {
+                  "text": "Digimon Crest Azul revela trailer e estreia em abril",
+                  "href": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027"
+                }
+              ]
+            },
+            {
+              "text": "Walking Home with You revela trailer e elenco principal",
+              "runs": [
+                {
+                  "text": "Walking Home with You revela trailer e elenco principal",
+                  "href": "https://animenew.com.br/walking-home-with-you-anime-trailer-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Bandai Namco Filmworks confirmou que a produção terá estreias mensais. A primeira parte chega em 5 de março, seguida pela segunda em 2 de abril, a terceira em 30 de abril e a quarta em 28 de maio.",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "Bandai Namco Filmworks",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " confirmou que a produção terá estreias mensais. A primeira parte chega em 5 de março, seguida pela segunda em 2 de abril, a terceira em 30 de abril e a quarta em 28 de maio."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=G9pJfW749sQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/G9pJfW749sQ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre as novas vozes anunciadas estão Takuya Satō como Heraclius, Taito Ban como Nestor, Kenyū Horiuchi como Ilnarios, Yūya Uchida como Connon, Minami Tanaka como Hilda, Yui Tsukada como Skiar e Mamiko Noto como Embra.",
+          "runs": [
+            {
+              "text": "Entre as novas vozes anunciadas estão "
+            },
+            {
+              "text": "Takuya Satō",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Heraclius, "
+            },
+            {
+              "text": "Taito Ban",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Nestor, "
+            },
+            {
+              "text": "Kenyū Horiuchi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Ilnarios, "
+            },
+            {
+              "text": "Yūya Uchida",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Connon, "
+            },
+            {
+              "text": "Minami Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Hilda, "
+            },
+            {
+              "text": "Yui Tsukada",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Skiar e "
+            },
+            {
+              "text": "Mamiko Noto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Embra."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História e equipe de produção",
+          "runs": [
+            {
+              "text": "História e equipe de produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Ambientada no ano 606 do calendário Kōreki, a trama acompanha Aspal, um jovem escravizado que vive na cidade imperial de Neapolis, sob o domínio tirânico do imperador Fokasu. Sua vida muda após conhecer Zoe, uma mulher misteriosa que possui apenas a cabeça.",
+          "runs": [
+            {
+              "text": "Ambientada no ano 606 do calendário Kōreki, a trama acompanha Aspal, um jovem escravizado que vive na cidade imperial de Neapolis, sob o domínio tirânico do imperador Fokasu. Sua vida muda após conhecer Zoe, uma mulher misteriosa que possui apenas a cabeça.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ivan Shibata interpreta Aspal, enquanto Hibiku Yamamura dá voz a Zoe.",
+          "runs": [
+            {
+              "text": "Ivan Shibata interpreta Aspal, enquanto Hibiku Yamamura dá voz a Zoe."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kazuya Nomura dirige o projeto no estúdio Sunrise. Ademais Mado Nozaki cuida dos roteiros, Rolua desenvolve os personagens e Taro Iwashiro assina a trilha sonora.",
+          "runs": [
+            {
+              "text": "Kazuya Nomura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige o projeto no estúdio "
+            },
+            {
+              "text": "Sunrise",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Ademais "
+            },
+            {
+              "text": "Mado Nozaki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " cuida dos roteiros, Rolua desenvolve os personagens e Taro Iwashiro assina a trilha sonora."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto também terá sessões antecipadas no Japão em janeiro e fevereiro de 2027, antes das exibições especiais abertas ao público.",
+          "runs": [
+            {
+              "text": "O projeto também terá sessões antecipadas no Japão em janeiro e fevereiro de 2027, antes das exibições especiais abertas ao público."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://geass.jp/aspal/character/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Code Geass: Star Chaser Aspal revela trailer e elenco completo.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+              "href": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T04:41:00.000Z",
+      "updatedAt": "2026-12-18T04:41:00.000Z",
+      "expiresAt": "2026-12-25T04:41:00.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco",
+          "publishedAt": "2026-12-18T04:41:00.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 257,
+      "qualityScore": 0.974,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-a4480967",
       "slug": "chainsaw-man-direitos-da-serie-podem-ter-sido-transferidos-jbox-a4480967",
@@ -3526,408 +4693,6 @@
         "ingestMode": "wp-rest",
         "contentMode": "full",
         "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-4ca50786",
-      "slug": "pokemon-jornadas-de-mestre-estreia-no-sbt-jbox-4ca50786",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
-      "originalTitle": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
-      "summary": "O +SBT adicionou hoje (10) a 2ª temporada da série Pokémon Jornadas, chamada de Jornadas de Mestre. Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior.",
-      "author": "Rafael Jiback",
-      "tags": [
-        "Anime",
-        "Streaming",
-        "animes no sbt",
-        "pokémon em streaming",
-        "POKEMON JORNADAS",
-        "Pokémon Jornadas de Mestre",
-        "Pokémon no SBT"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/pokemonjornadasdemestre-destacada.jpg",
-      "mediaQuery": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/maissbt-pokemonjornadasdemestre.jpg",
-          "alt": "imagem: tela de Pokémon Jornadas de Mestre no +SBT",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/dihcy9kIdkQ"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O +SBT adicionou hoje (10) a 2ª temporada da série Pokémon Jornadas, chamada de Jornadas de Mestre. Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "+SBT",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " adicionou hoje (10) a 2ª temporada da série"
-            },
-            {
-              "text": " Pokémon Jornadas",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", chamada de "
-            },
-            {
-              "text": "Jornadas de Mestre",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ". Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Por enquanto, a 3ª temporada, chamada de Jornadas Supremas, vai ao ar somente no SBT (o canal de TV), dentro do Sábado Animado. A estreia da série no bloco infantil foi a partir dessa fase, sem ter exibido as anteriores. O streaming do SBT anunciou a aquisição de toda a fase ‘Jornadas’ ainda em janeiro deste ano, mas lançou o animê apenas em novembro, tanto no canal linear SBT Kids, quanto no serviço sob demanda.",
-          "runs": [
-            {
-              "text": "Por enquanto, a 3ª temporada, chamada de "
-            },
-            {
-              "text": "Jornadas Supremas",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", vai ao ar somente no SBT (o canal de TV), "
-            },
-            {
-              "text": "dentro do ",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio/"
-            },
-            {
-              "text": "Sábado Animado",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio/"
-            },
-            {
-              "text": ". A estreia da série no bloco infantil foi a partir dessa fase, sem ter exibido as anteriores. O streaming do SBT anunciou a aquisição de toda a fase "
-            },
-            {
-              "text": "‘Jornadas’",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ainda em "
-            },
-            {
-              "text": "janeiro",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/01/05/sbt-kids-tera-pokemon-jornadas-em-sua-programacao/"
-            },
-            {
-              "text": " deste ano, mas lançou o animê apenas em novembro, tanto no canal linear SBT Kids, quanto no serviço sob demanda."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/maissbt-pokemonjornadasdemestre.jpg",
-          "alt": "imagem: tela de Pokémon Jornadas de Mestre no +SBT"
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Reprodução/SBT",
-          "runs": [
-            {
-              "text": "Imagem: Reprodução/SBT"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "▶️ Clique aqui para acessar a página da série no +SBT",
-          "runs": [
-            {
-              "text": "▶️ Clique aqui para acessar a página da série no +SBT",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://mais.sbt.com.br/serie/bd76dfae-0ab6-4aa5-ae35-783d7969d67d"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Pokémon Jornadas foi exibido no Japão com o título simples de Pocket Monsters (o mesmo da 1ª fase da série) de 2019 a 2022, trazendo uma nova jornada para Ash Ketchum e seu companheiro Pikachu, que agora contam também com a companhia do novato Goh. Enquanto Ash segue seu sonho de se tornar um Mestre Pokémon, Goh demonstra interesse especial pelo lendário Mew, almejando capturá-lo. A história dessa vez acompanha os protagonistas por todas as regiões conhecidas do universo da franquia até Galar.",
-          "runs": [
-            {
-              "text": "Pokémon Jornadas",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " foi exibido no Japão com o título simples de "
-            },
-            {
-              "text": "Pocket Monsters",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " (o mesmo da 1ª fase da série) de 2019 a 2022, trazendo uma nova jornada para Ash Ketchum e seu companheiro Pikachu, que agora contam também com a companhia do novato Goh. Enquanto Ash segue seu sonho de se tornar um Mestre Pokémon, Goh demonstra interesse especial pelo lendário Mew, almejando capturá-lo. A história dessa vez acompanha os protagonistas por todas as regiões conhecidas do universo da franquia até Galar."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "24ª temporada de todo o animê de Pokémon, a fase Jornadas de Mestre é marcada pelo retorno de vários personagens que marcaram a série, como Mewtwo, Iris, Dawn, Cynthia e o clássico rival Gary. A estreia no Brasil aconteceu em janeiro de 2022, pela Netflix, que foi a plataforma de streaming exclusiva de toda a saga ‘Jornadas’. Na época, foi chamada de Grandes Jornadas, título alterado pouco depois. No começo deste ano, chegou a ganhar exibição também pelo Prime Video, já estando fora de catálogo (provavelmente foi o que atrasou o lançamento do SBT, mas aqui é só especulação).",
-          "runs": [
-            {
-              "text": "24ª temporada de todo o animê de Pokémon, a fase "
-            },
-            {
-              "text": "Jornadas de Mestre",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " é marcada pelo retorno de vários personagens que marcaram a série, como"
-            },
-            {
-              "text": " Mewtwo",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2020/11/15/pokemon-jornadas-video-promocional-de-episodio-com-mewtwo-e-postado/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Iris",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2021/04/06/pokemon-iris-faz-aparicao-em-jornadas-em-maio/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Dawn, Cynthia",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2021/11/05/jornadas-pokemon-episodio-especial-com-dawn-e-cynthia-ganha-trailer/"
-            },
-            {
-              "text": " e o "
-            },
-            {
-              "text": "clássico rival Gary",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2021/01/09/pokemon-conta-oficial-da-indicio-de-retorno-de-gary-e-iris-em-jornadas/"
-            },
-            {
-              "text": ". A estreia no Brasil aconteceu em "
-            },
-            {
-              "text": "janeiro de 2022",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2022/01/28/grandes-jornadas-pokemon-estreia-dublado-na-netflix/"
-            },
-            {
-              "text": ", pela "
-            },
-            {
-              "text": "Netflix",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", que foi a plataforma de streaming exclusiva de toda a saga"
-            },
-            {
-              "text": " ‘Jornadas’",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". Na época, foi chamada de "
-            },
-            {
-              "text": "Grandes Jornadas",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", título alterado pouco depois. No começo deste ano, chegou a ganhar exibição também pelo "
-            },
-            {
-              "text": "Prime Video",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", já estando fora de catálogo (provavelmente foi o que atrasou o lançamento do SBT, mas aqui é só especulação)."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=dihcy9kIdkQ",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/dihcy9kIdkQ"
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fontes: +SBT",
-          "runs": [
-            {
-              "text": "Fontes",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "+SBT",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://mais.sbt.com.br/serie/bd76dfae-0ab6-4aa5-ae35-783d7969d67d"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-10T23:16:56.000Z",
-      "updatedAt": "2026-12-10T23:18:03.000Z",
-      "expiresAt": "2026-12-17T23:16:56.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
-          "publishedAt": "2026-12-10T23:16:56.000Z",
-          "author": "Rafael Jiback"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 320,
-      "qualityScore": 0.919,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
         "embedCount": 1,
         "sourcePagesRead": 0
       }

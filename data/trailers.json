@@ -1,9 +1,57 @@
 {
-  "generatedAt": "2026-12-18T01:43:15.930Z",
+  "generatedAt": "2026-12-18T07:21:05.780Z",
   "source": "AniNexus Noticias",
   "freshnessWindowDays": 21,
-  "total": 2,
+  "total": 6,
   "items": [
+    {
+      "id": "WBKhtUGbMec",
+      "videoId": "WBKhtUGbMec",
+      "title": "The Wrong Way to Use Healing Magic",
+      "articleTitle": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+      "kind": "TRAILER",
+      "publishedAt": "2026-12-18T05:01:03.000Z",
+      "source": "AnimeNew",
+      "articlePath": "/noticias/the-wrong-way-to-use-healing-magic-ganha-trailer-da-2-temporada-animenew-ff3549ae",
+      "thumbnail": "https://i.ytimg.com/vi/WBKhtUGbMec/maxresdefault.jpg",
+      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Wrong-Way-to-Use-Healing-Magic-ganha-trailer-da-2a-temporada.webp"
+    },
+    {
+      "id": "81NKxsWgdvM",
+      "videoId": "81NKxsWgdvM",
+      "title": "Monogatari ganha prévia de novo episódio especial",
+      "articleTitle": "Monogatari ganha prévia de novo episódio especial",
+      "kind": "PV",
+      "publishedAt": "2026-12-18T04:55:09.000Z",
+      "source": "AnimeNew",
+      "articlePath": "/noticias/monogatari-ganha-previa-de-novo-episodio-especial-animenew-8b8ab8a6",
+      "thumbnail": "https://i.ytimg.com/vi/81NKxsWgdvM/maxresdefault.jpg",
+      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Monogatari-ganha-previa-de-novo-episodio-especial.webp"
+    },
+    {
+      "id": "SDG9-cdTJGE",
+      "videoId": "SDG9-cdTJGE",
+      "title": "The Greatest Magicmaster",
+      "articleTitle": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+      "kind": "TRAILER",
+      "publishedAt": "2026-12-18T04:49:37.000Z",
+      "source": "AnimeNew",
+      "articlePath": "/noticias/the-greatest-magicmaster-ganha-trailer-e-estreia-em-2027-animenew-1891ea7c",
+      "thumbnail": "https://i.ytimg.com/vi/SDG9-cdTJGE/maxresdefault.jpg",
+      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmaster-ganha-trailer-e-estreia-em-2027.webp"
+    },
+    {
+      "id": "G9pJfW749sQ",
+      "videoId": "G9pJfW749sQ",
+      "title": "Code Geass: Star Chaser Aspal",
+      "articleTitle": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+      "kind": "TRAILER",
+      "publishedAt": "2026-12-18T04:41:00.000Z",
+      "source": "AnimeNew",
+      "articlePath": "/noticias/code-geass-star-chaser-aspal-revela-trailer-e-elenco-completo-animenew-1d256b2a",
+      "thumbnail": "https://i.ytimg.com/vi/G9pJfW749sQ/maxresdefault.jpg",
+      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Code-Geass-Star-Chaser-Aspal-revela-trailer-e-elenco-completo.webp"
+    },
     {
       "id": "n-Xstr2Puk4",
       "videoId": "n-Xstr2Puk4",
