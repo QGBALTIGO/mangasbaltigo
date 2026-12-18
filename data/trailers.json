@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-18T14:07:10.255Z",
+  "generatedAt": "2026-12-18T18:50:55.287Z",
   "source": "AniNexus Noticias",
   "freshnessWindowDays": 21,
-  "total": 7,
+  "total": 9,
   "items": [
+    {
+      "id": "upjK7lOq3Y4",
+      "videoId": "upjK7lOq3Y4",
+      "title": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
+      "articleTitle": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
+      "kind": "TRAILER",
+      "publishedAt": "2026-12-18T18:44:39.000Z",
+      "source": "JBox",
+      "articlePath": "/noticias/pokemon-continuacao-de-horizontes-tem-trailer-divulgado-jbox-437abb08",
+      "thumbnail": "https://i.ytimg.com/vi/upjK7lOq3Y4/maxresdefault.jpg",
+      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/anipokemon2027-pv-destacada.jpg"
+    },
     {
       "id": "WBKhtUGbMec",
       "videoId": "WBKhtUGbMec",
@@ -75,6 +87,18 @@
       "articlePath": "/noticias/digimon-crest-azul-revela-trailer-e-estreia-em-abril-animenew-56f99b62",
       "thumbnail": "https://i.ytimg.com/vi/LWJ9SWEHaZ4/maxresdefault.jpg",
       "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul-revela-trailer-e-estreia-em-abril.webp"
+    },
+    {
+      "id": "9dLKNxWn7ro",
+      "videoId": "9dLKNxWn7ro",
+      "title": "‘Necromancer Isekai’",
+      "articleTitle": "‘Necromancer Isekai’ ganha primeiro teaser e confirma estreia para 2027",
+      "kind": "TEASER",
+      "publishedAt": "2026-12-15T17:05:24.000Z",
+      "source": "JBox",
+      "articlePath": "/noticias/necromancer-isekai-ganha-primeiro-teaser-e-confirma-estreia-para-2027-jbox-6bb0c4f5",
+      "thumbnail": "https://i.ytimg.com/vi/9dLKNxWn7ro/maxresdefault.jpg",
+      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/necromancer-isekai-destacada.jpg"
     },
     {
       "id": "NRmNzRQEMOI",
