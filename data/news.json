@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T18:50:55.287Z",
+  "generatedAt": "2026-12-18T22:30:26.585Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "fresh",
+  "feedStatus": "degraded",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -17,11 +17,13 @@
     {
       "key": "JBOX",
       "name": "JBox",
-      "ok": true,
+      "ok": false,
       "enabled": true,
-      "count": 33,
-      "mode": "wp-rest",
-      "errors": []
+      "count": 0,
+      "mode": "failed",
+      "errors": [
+        "This operation was aborted"
+      ]
     },
     {
       "key": "ANMTV",
@@ -54,18 +56,18 @@
     }
   ],
   "stats": {
-    "collected": 43,
-    "grouped": 20,
-    "published": 20,
-    "newStories": 20,
-    "fullArticles": 20,
+    "collected": 10,
+    "grouped": 8,
+    "published": 21,
+    "newStories": 8,
+    "fullArticles": 21,
     "previewArticles": 0,
-    "avgWords": 290,
-    "withHeroImage": 20,
-    "withOrderedMedia": 18,
+    "avgWords": 286,
+    "withHeroImage": 21,
+    "withOrderedMedia": 19,
     "skippedTranslation": 0,
-    "skippedQuality": 20,
-    "durationMs": 9592
+    "skippedQuality": 2,
+    "durationMs": 18034
   },
   "items": [
     {
@@ -419,6 +421,296 @@
         "contentMode": "full",
         "mediaCount": 0,
         "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-4e5db783",
+      "slug": "lisa-anuncia-show-no-brasil-no-anime-friends-2027-animenew-4e5db783",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "LiSA anuncia show no Brasil no Anime Friends 2027",
+      "originalTitle": "LiSA anuncia show no Brasil no Anime Friends 2027",
+      "summary": "A popular cantora japonesa LiSA, conhecida por interpretar músicas do anime Demon Slayer, fará sua estreia nos palcos brasileiros em julho de 2027. A apresentação acontecerá durante o Anime Friends, em São Paulo.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Eventos",
+        "Notícias",
+        "Otaku",
+        "Anime Friends",
+        "LiSA"
+      ],
+      "url": "https://animenew.com.br/lisa-no-brasil-anime-friends-2027",
+      "sourceUrl": "https://animenew.com.br/lisa-no-brasil-anime-friends-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/LiSA-anuncia-show-no-Brasil-no-Anime-Friends-2027.webp",
+      "mediaQuery": "LiSA anuncia show no Brasil no Anime Friends 2027",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/x1FV6IrjZCY"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/oe4XJ851oOk"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A popular cantora japonesa LiSA, conhecida por interpretar músicas do anime Demon Slayer, fará sua estreia nos palcos brasileiros em julho de 2027. A apresentação acontecerá durante o Anime Friends, em São Paulo.",
+          "runs": [
+            {
+              "text": "A popular cantora japonesa "
+            },
+            {
+              "text": "LiSA",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", conhecida por interpretar músicas do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Demon Slayer",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", fará sua estreia nos palcos brasileiros em julho de 2027. A apresentação acontecerá durante o Anime Friends, em São Paulo."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Star Tripper ganhará anime previsto para 2027",
+              "runs": [
+                {
+                  "text": "Star Tripper ganhará anime previsto para 2027",
+                  "href": "https://animenew.com.br/star-tripper-anime-estreia-2027"
+                }
+              ]
+            },
+            {
+              "text": "Monogatari ganha prévia de novo episódio especial",
+              "runs": [
+                {
+                  "text": "Monogatari ganha prévia de novo episódio especial",
+                  "href": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A artista foi anunciada como uma das atrações do evento, que reúne anualmente fãs de animes, mangás, games e da cultura japonesa. O show marcará a primeira apresentação de LiSA no Brasil, levando ao público brasileiro algumas de suas músicas mais conhecidas.",
+          "runs": [
+            {
+              "text": "A artista foi anunciada como uma das atrações do evento, que reúne anualmente fãs de animes, mangás, games e da cultura japonesa. O show marcará a primeira apresentação de LiSA no Brasil, levando ao público brasileiro algumas de suas músicas mais conhecidas."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=x1FV6IrjZCY",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/x1FV6IrjZCY"
+        },
+        {
+          "type": "heading",
+          "text": "Sucesso com Demon Slayer",
+          "runs": [
+            {
+              "text": "Sucesso com Demon Slayer"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "LiSA ganhou reconhecimento internacional ao interpretar Gurenge, abertura da primeira temporada de Demon Slayer: Kimetsu no Yaiba. A cantora também ficou conhecida por Homura, música tema do filme Mugen Train.",
+          "runs": [
+            {
+              "text": "LiSA ganhou reconhecimento internacional ao interpretar "
+            },
+            {
+              "text": "Gurenge",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", abertura da primeira temporada de "
+            },
+            {
+              "text": "Demon Slayer: Kimetsu no Yaiba",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A cantora também ficou conhecida por "
+            },
+            {
+              "text": "Homura",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", música tema do filme "
+            },
+            {
+              "text": "Mugen Train",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Animes que LiSA já interpretou músicas",
+          "runs": [
+            {
+              "text": "Animes que LiSA já interpretou músicas"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Além da franquia, sua carreira inclui diversas músicas utilizadas em animes populares como Solo Leveling, Sword Art Online, Fate/Zero, The Irregular at Magic High School entre outros. A cantora também recebeu indicação ao Grammy 2027, ampliando sua presença no cenário musical internacional.",
+          "runs": [
+            {
+              "text": "Além da franquia, sua carreira inclui diversas músicas utilizadas em animes populares como "
+            },
+            {
+              "text": "Solo Leveling",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Sword Art Online",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Fate/Zero",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "The Irregular at Magic High School",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " entre outros. A cantora também recebeu indicação ao Grammy 2027, ampliando sua presença no cenário musical internacional."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=oe4XJ851oOk",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/oe4XJ851oOk"
+        },
+        {
+          "type": "paragraph",
+          "text": "Por fim a edição de 2027 do Anime Friends será o palco dessa estreia, aproximando a artista de seus fãs brasileiros.",
+          "runs": [
+            {
+              "text": "Por fim a edição de 2027 do Anime Friends será o palco dessa estreia, aproximando a artista de seus fãs brasileiros."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em LiSA anuncia show no Brasil no Anime Friends 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "LiSA anuncia show no Brasil no Anime Friends 2027",
+              "href": "https://animenew.com.br/lisa-no-brasil-anime-friends-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T14:44:43.000Z",
+      "updatedAt": "2026-12-18T14:44:43.000Z",
+      "expiresAt": "2026-12-25T14:44:43.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/lisa-no-brasil-anime-friends-2027",
+          "publishedAt": "2026-12-18T14:44:43.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 213,
+      "qualityScore": 0.967,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 2,
         "sourcePagesRead": 0
       }
     },
