@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:00:15.112Z",
+  "generatedAt": "2026-12-22T19:10:37.615Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -62,14 +62,275 @@
     "newStories": 10,
     "fullArticles": 10,
     "previewArticles": 0,
-    "avgWords": 228,
-    "withHeroImage": 7,
+    "avgWords": 223,
+    "withHeroImage": 6,
     "withOrderedMedia": 9,
     "skippedTranslation": 0,
     "skippedQuality": 0,
-    "durationMs": 18036
+    "durationMs": 18029
   },
   "items": [
+    {
+      "id": "animenew-379d317f",
+      "slug": "zelda-ganha-primeiro-trailer-do-filme-live-action-animenew-379d317f",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Zelda ganha primeiro trailer do filme live-action",
+      "originalTitle": "Zelda ganha primeiro trailer do filme live-action",
+      "summary": "O filme live-action de The Legend of Zelda teve seu primeiro trailer divulgado nesta terça-feira (22), durante uma apresentação especial do Nintendo Direct dedicada à produção.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Cinema",
+        "Live action",
+        "Notícias",
+        "Nintendo",
+        "The Legend of Zelda"
+      ],
+      "url": "https://animenew.com.br/filme-live-action-the-legend-of-zelda-trailer",
+      "sourceUrl": "https://animenew.com.br/filme-live-action-the-legend-of-zelda-trailer",
+      "image": "",
+      "mediaQuery": "Zelda ganha primeiro trailer do filme live-action",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/nij2SeF120M"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O filme live-action de The Legend of Zelda teve seu primeiro trailer divulgado nesta terça-feira (22), durante uma apresentação especial do Nintendo Direct dedicada à produção.",
+          "runs": [
+            {
+              "text": "O filme "
+            },
+            {
+              "text": "live-action",
+              "href": "https://animenew.com.br/live-action"
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "The Legend of Zelda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " teve seu primeiro trailer divulgado nesta terça-feira (22), durante uma apresentação especial do "
+            },
+            {
+              "text": "Nintendo Direct",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " dedicada à produção."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Attack on Titan ganhará filme live-action com produção de Hollywood",
+              "runs": [
+                {
+                  "text": "Attack on Titan ganhará filme live-action com produção de Hollywood",
+                  "href": "https://animenew.com.br/filme-live-action-attack-on-titan-hollywood"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/nij2SeF120M"
+        },
+        {
+          "type": "paragraph",
+          "text": "A prévia apresenta as primeiras imagens da adaptação cinematográfica, que também aproveitou a ocasião para confirmar novos integrantes do elenco. O longa tem estreia prevista para 30 de abril de 2027 e contará com Benjamin Evan Ainsworth no papel de Link e Bo Bragason como a Princesa Zelda.",
+          "runs": [
+            {
+              "text": "A prévia apresenta as primeiras imagens da adaptação cinematográfica, que também aproveitou a ocasião para confirmar novos integrantes do elenco. O longa tem estreia prevista para "
+            },
+            {
+              "text": "30 de abril de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e contará com "
+            },
+            {
+              "text": "Benjamin Evan Ainsworth ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "no papel de Link e "
+            },
+            {
+              "text": "Bo Bragason",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como a "
+            },
+            {
+              "text": "Princesa Zelda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Elenco e produção",
+          "runs": [
+            {
+              "text": "Elenco e produção"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A adaptação marca a chegada de uma das franquias mais conhecidas da Nintendo aos cinemas em formato live-action. A divulgação do trailer também amplia as informações sobre o projeto, que já havia confirmado outros nomes, incluindo Sam Neill.",
+          "runs": [
+            {
+              "text": "A adaptação marca a chegada de uma das franquias mais conhecidas da Nintendo aos "
+            },
+            {
+              "text": "cinemas",
+              "href": "https://animenew.com.br/cinema"
+            },
+            {
+              "text": " em formato live-action. A divulgação do trailer também amplia as informações sobre o projeto, que já havia confirmado outros nomes, incluindo "
+            },
+            {
+              "text": "Sam Neill",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O filme live-action faz parte das comemorações dos 40 anos de The Legend of Zelda, franquia que começou em 1986 e se tornou uma das principais propriedades da Nintendo.",
+          "runs": [
+            {
+              "text": "O filme live-action faz parte das comemorações dos 40 anos de "
+            },
+            {
+              "text": "The Legend of Zelda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", franquia que começou em 1986 e se tornou uma das principais propriedades da "
+            },
+            {
+              "text": "Nintendo",
+              "href": "https://animenew.com.br/tag/nintendo/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Live Nintendo Direct",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Live Nintendo Direct",
+              "href": "https://www.youtube.com/watch?v=nij2SeF120M"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Zelda ganha primeiro trailer do filme live-action.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Zelda ganha primeiro trailer do filme live-action",
+              "href": "https://animenew.com.br/filme-live-action-the-legend-of-zelda-trailer/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-22T14:44:25.000Z",
+      "updatedAt": "2026-12-22T14:44:25.000Z",
+      "expiresAt": "2026-12-29T14:44:25.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/filme-live-action-the-legend-of-zelda-trailer",
+          "publishedAt": "2026-12-22T14:44:25.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 1,
+      "wordCount": 177,
+      "qualityScore": 0.821,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 9,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-5f77df20",
       "slug": "magic-knight-rayearth-revela-novo-trailer-da-parte-2-animenew-5f77df20",
@@ -2951,257 +3212,6 @@
         "contentMode": "full",
         "mediaCount": 1,
         "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-4f0f0258",
-      "slug": "spy-x-family-confirma-4-temporada-e-novo-filme-animenew-4f0f0258",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Spy x Family confirma 4ª temporada e novo filme",
-      "originalTitle": "Spy x Family confirma 4ª temporada e novo filme",
-      "summary": "O anime Spy x Family confirmou a estreia de sua quarta temporada para outubro de 2027. A franquia também ganhará um segundo filme original, previsto para o inverno japonês do mesmo ano.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Spy × Family"
-      ],
-      "url": "https://animenew.com.br/spy-x-family-4-temporada-novo-filme-2027",
-      "sourceUrl": "https://animenew.com.br/spy-x-family-4-temporada-novo-filme-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HZ9WiY8bcAAHqrS.webp",
-      "mediaQuery": "Spy x Family confirma 4ª temporada e novo filme",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HZ9WiY8bcAAHqrS.webp",
-          "alt": "",
-          "caption": "©遠藤達哉／集英社・SPY×FAMILY製作委員会"
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HZ9Tk4TbIAAkD26.webp",
-          "alt": "",
-          "caption": "©遠藤達哉／集英社・SPY×FAMILY製作委員会"
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O anime Spy x Family confirmou a estreia de sua quarta temporada para outubro de 2027. A franquia também ganhará um segundo filme original, previsto para o inverno japonês do mesmo ano.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Spy x Family",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " confirmou a estreia de sua quarta temporada para outubro de 2027. A franquia também ganhará um segundo filme original, previsto para o inverno japonês do mesmo ano."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Witch Watch revela estreia da 2ª temporada em 2027",
-              "runs": [
-                {
-                  "text": "Witch Watch revela estreia da 2ª temporada em 2027",
-                  "href": "https://animenew.com.br/witch-watch-2-temporada-outubro-2027"
-                }
-              ]
-            },
-            {
-              "text": "Mashle: 3ª temporada revela músicas de abertura e encerramento",
-              "runs": [
-                {
-                  "text": "Mashle: 3ª temporada revela músicas de abertura e encerramento",
-                  "href": "https://animenew.com.br/mashle-3-temporada-musicas-abertura-encerramento"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "As novidades foram anunciadas durante o evento Jump Festa ’27, que apresentou uma nova imagem promocional do longa. A produção terá uma história inédita, com supervisão completa de Tatsuya Endo, criador do mangá.",
-          "runs": [
-            {
-              "text": "As novidades foram anunciadas durante o evento "
-            },
-            {
-              "text": "Jump Festa ’27",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", que apresentou uma nova imagem promocional do longa. A produção terá uma história inédita, com supervisão completa de "
-            },
-            {
-              "text": "Tatsuya Endo",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", criador do mangá."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HZ9WiY8bcAAHqrS.webp",
-          "caption": "©遠藤達哉／集英社・SPY×FAMILY製作委員会"
-        },
-        {
-          "type": "paragraph",
-          "text": "O material divulgado traz a frase: “Quando duas garotas de países diferentes se encontram, a história começa a cantar”, indicando um possível ponto de partida para o novo filme.",
-          "runs": [
-            {
-              "text": "O material divulgado traz a frase: “Quando duas garotas de países diferentes se encontram, a história começa a cantar”, indicando um possível ponto de partida para o novo filme."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HZ9Tk4TbIAAkD26.webp",
-          "caption": "©遠藤達哉／集英社・SPY×FAMILY製作委員会"
-        },
-        {
-          "type": "heading",
-          "text": "História de Spy x Family",
-          "runs": [
-            {
-              "text": "História de Spy x Family"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A trama acompanha Twilight, um espião encarregado de formar uma família falsa para cumprir uma missão secreta. Ele adota Anya, uma garota com poderes telepáticos, e se casa com Yor, uma assassina profissional. O que ele não sabe é que cada integrante esconde sua verdadeira identidade.",
-          "runs": [
-            {
-              "text": "A trama acompanha Twilight, um espião encarregado de formar uma família falsa para cumprir uma missão secreta. Ele adota Anya, uma garota com poderes telepáticos, e se casa com Yor, uma assassina profissional. O que ele não sabe é que cada integrante esconde sua verdadeira identidade.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Contudo a primeira temporada estreou em abril de 2022, seguida pela segunda em outubro de 2023. Já a terceira chegou em outubro de 2025.",
-          "runs": [
-            {
-              "text": "Contudo a primeira temporada estreou em abril de 2022, seguida pela segunda em outubro de 2023. Já a terceira chegou em outubro de 2025."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O primeiro longa, Spy x Family Code: White, estreou nos cinemas japoneses em dezembro de 2023 e apresentou uma história original.",
-          "runs": [
-            {
-              "text": "O primeiro longa, "
-            },
-            {
-              "text": "Spy x Family Code: White",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", estreou nos cinemas japoneses em dezembro de 2023 e apresentou uma história original."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Live Jump Festa ’27",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Live Jump Festa ’27",
-              "href": "https://www.youtube.com/watch?v=w2Wx4K0_vmM"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Spy x Family confirma 4ª temporada e novo filme.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Spy x Family confirma 4ª temporada e novo filme",
-              "href": "https://animenew.com.br/spy-x-family-4-temporada-novo-filme-2027/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-20T17:42:44.000Z",
-      "updatedAt": "2026-12-20T17:42:44.000Z",
-      "expiresAt": "2026-12-27T17:42:44.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/spy-x-family-4-temporada-novo-filme-2027",
-          "publishedAt": "2026-12-20T17:42:44.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 236,
-      "qualityScore": 0.971,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 12,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 2,
-        "embedCount": 0,
         "sourcePagesRead": 0
       }
     }
