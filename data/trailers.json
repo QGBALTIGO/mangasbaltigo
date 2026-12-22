@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T04:22:56.464Z",
+  "generatedAt": "2026-12-22T12:00:15.112Z",
   "source": "AniNexus Noticias",
   "freshnessWindowDays": 21,
-  "total": 7,
+  "total": 5,
   "items": [
     {
       "id": "Adda8uxkS6A",
@@ -63,30 +63,6 @@
       "articlePath": "/noticias/love-live-hasu-no-sora-ganha-teaser-de-historia-animenew-5a0aac35",
       "thumbnail": "https://i.ytimg.com/vi/5ejsy0KTY-Y/maxresdefault.jpg",
       "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HU6cX_6bYAET8LO.webp"
-    },
-    {
-      "id": "upjK7lOq3Y4",
-      "videoId": "upjK7lOq3Y4",
-      "title": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
-      "articleTitle": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
-      "kind": "TRAILER",
-      "publishedAt": "2026-12-18T18:44:39.000Z",
-      "source": "JBox",
-      "articlePath": "/noticias/pokemon-continuacao-de-horizontes-tem-trailer-divulgado-jbox-437abb08",
-      "thumbnail": "https://i.ytimg.com/vi/upjK7lOq3Y4/maxresdefault.jpg",
-      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/anipokemon2027-pv-destacada.jpg"
-    },
-    {
-      "id": "9dLKNxWn7ro",
-      "videoId": "9dLKNxWn7ro",
-      "title": "‘Necromancer Isekai’",
-      "articleTitle": "‘Necromancer Isekai’ ganha primeiro teaser e confirma estreia para 2027",
-      "kind": "TEASER",
-      "publishedAt": "2026-12-15T17:05:24.000Z",
-      "source": "JBox",
-      "articlePath": "/noticias/necromancer-isekai-ganha-primeiro-teaser-e-confirma-estreia-para-2027-jbox-6bb0c4f5",
-      "thumbnail": "https://i.ytimg.com/vi/9dLKNxWn7ro/maxresdefault.jpg",
-      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/necromancer-isekai-destacada.jpg"
     }
   ]
 }
