@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T19:10:37.615Z",
+  "generatedAt": "2026-12-22T23:53:13.732Z",
   "source": "AniNexus Noticias",
   "freshnessWindowDays": 21,
-  "total": 5,
+  "total": 4,
   "items": [
     {
       "id": "Adda8uxkS6A",
       "videoId": "Adda8uxkS6A",
-      "title": "Magic Knight Rayearth",
-      "articleTitle": "Magic Knight Rayearth revela novo trailer da parte 2",
+      "title": "Rayearth: 2ª parte do remake tem trailer divulgado",
+      "articleTitle": "Rayearth: 2ª parte do remake tem trailer divulgado",
       "kind": "TRAILER",
-      "publishedAt": "2026-12-21T17:18:52.000Z",
-      "source": "AnimeNew",
-      "articlePath": "/noticias/magic-knight-rayearth-revela-novo-trailer-da-parte-2-animenew-5f77df20",
+      "publishedAt": "2026-12-22T22:22:06.000Z",
+      "source": "JBox",
+      "articlePath": "/noticias/rayearth-2-parte-do-remake-tem-trailer-divulgado-jbox-1f68506d",
       "thumbnail": "https://i.ytimg.com/vi/Adda8uxkS6A/maxresdefault.jpg",
-      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Magic-Knight-Rayearth.webp"
+      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/guerreiras-magicas-de-rayearth-remake-lantis-destacada.jpg"
     },
     {
       "id": "qtIKkR-RIm4",
@@ -29,18 +29,6 @@
       "fallbackImage": ""
     },
     {
-      "id": "cywJXkBtHMY",
-      "videoId": "cywJXkBtHMY",
-      "title": "One Piece Film God Valley ganha data de lançamento",
-      "articleTitle": "One Piece Film God Valley ganha data de lançamento",
-      "kind": "TEASER",
-      "publishedAt": "2026-12-20T23:46:29.000Z",
-      "source": "AnimeNew",
-      "articlePath": "/noticias/one-piece-film-god-valley-ganha-data-de-lancamento-animenew-452435e3",
-      "thumbnail": "https://i.ytimg.com/vi/cywJXkBtHMY/maxresdefault.jpg",
-      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-Filme-God-Valley.webp"
-    },
-    {
       "id": "tbMEC689ZVI",
       "videoId": "tbMEC689ZVI",
       "title": "Dark Gathering: 2ª temporada ganha estreia para 2027",
@@ -53,16 +41,16 @@
       "fallbackImage": ""
     },
     {
-      "id": "5ejsy0KTY-Y",
-      "videoId": "5ejsy0KTY-Y",
-      "title": "Love Live! Hasu no Sora",
-      "articleTitle": "Love Live! Hasu no Sora ganha teaser de história",
-      "kind": "TEASER",
-      "publishedAt": "2026-12-20T23:12:55.000Z",
-      "source": "AnimeNew",
-      "articlePath": "/noticias/love-live-hasu-no-sora-ganha-teaser-de-historia-animenew-5a0aac35",
-      "thumbnail": "https://i.ytimg.com/vi/5ejsy0KTY-Y/maxresdefault.jpg",
-      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HU6cX_6bYAET8LO.webp"
+      "id": "upjK7lOq3Y4",
+      "videoId": "upjK7lOq3Y4",
+      "title": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
+      "articleTitle": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
+      "kind": "TRAILER",
+      "publishedAt": "2026-12-18T18:44:39.000Z",
+      "source": "JBox",
+      "articlePath": "/noticias/pokemon-continuacao-de-horizontes-tem-trailer-divulgado-jbox-437abb08",
+      "thumbnail": "https://i.ytimg.com/vi/upjK7lOq3Y4/maxresdefault.jpg",
+      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/anipokemon2027-pv-destacada.jpg"
     }
   ]
 }
