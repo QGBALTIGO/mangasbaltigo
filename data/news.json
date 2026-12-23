@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:45:15.968Z",
+  "generatedAt": "2026-12-23T19:21:44.604Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 33,
+      "count": 34,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,2643 @@
     }
   ],
   "stats": {
-    "collected": 43,
-    "grouped": 23,
-    "published": 23,
-    "newStories": 23,
-    "fullArticles": 23,
+    "collected": 44,
+    "grouped": 25,
+    "published": 25,
+    "newStories": 25,
+    "fullArticles": 25,
     "previewArticles": 0,
-    "avgWords": 359,
-    "withHeroImage": 20,
-    "withOrderedMedia": 21,
+    "avgWords": 365,
+    "withHeroImage": 22,
+    "withOrderedMedia": 22,
     "skippedTranslation": 0,
-    "skippedQuality": 17,
-    "durationMs": 17671
+    "skippedQuality": 16,
+    "durationMs": 16702
   },
   "items": [
+    {
+      "id": "jbox-6bd4b5ac",
+      "slug": "politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal-jbox-6bd4b5ac",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Políticas de direitos autorais da Bandai Namco proíbem uso e criação pessoal",
+      "originalTitle": "Políticas de direitos autorais da Bandai Namco proíbem uso e criação pessoal",
+      "summary": "Nesta semana, uma das páginas de políticas envolvendo direitos autorais da Bandai Namco Filmworks começou a chamar atenção nas redes sociais, principalmente pelo teor um tanto exagerado das proibições. Segundo o site da empresa, coisas como publicações de trabalhos autorais, como ilustrações e livros, e até mesmo o uso pessoal e não comercial de imagens relacionadas a franquias da empresa são proibidos.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Cotidiano",
+        "Mangá",
+        "Bandai Namco Filmworks",
+        "syundei"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/23/politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/23/politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/robogenericosaidaquibandai-destacada.jpg",
+      "mediaQuery": "Políticas de direitos autorais da Bandai Namco proíbem uso e criação pessoal",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Nesta semana, uma das páginas de políticas envolvendo direitos autorais da Bandai Namco Filmworks começou a chamar atenção nas redes sociais, principalmente pelo teor um tanto exagerado das proibições. Segundo o site da empresa, coisas como publicações de trabalhos autorais, como ilustrações e livros, e até mesmo o uso pessoal e não comercial de imagens relacionadas a franquias da empresa são proibidos.",
+          "runs": [
+            {
+              "text": "Nesta semana, uma das páginas de "
+            },
+            {
+              "text": "políticas envolvendo direitos autorais da Bandai Namco Filmworks",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.bnfw.co.jp/security/copyright/"
+            },
+            {
+              "text": " começou a chamar atenção nas redes sociais, principalmente pelo"
+            },
+            {
+              "text": " teor um tanto exagerado das proibições",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Segundo o site da empresa, coisas como publicações de trabalhos autorais, como ilustrações e livros, e até mesmo o uso pessoal e não comercial de imagens relacionadas a franquias da empresa são proibidos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A preocupação principal da Bandai Namco Filmworks é em especial com a publicação na internet: no caso de ilustrações, romances e outros trabalhos criativos, a empresa afirma que é necessário solicitar permissão para a publicação na internet. No caso do uso de imagens de forma privada, a empresa aponta que o uso em sites pessoais, por exemplo, acaba deixando de ser pessoal, pela natureza de como a internet funciona, já que as informações são expostas, então não se torna algo totalmente privado para o usuário.",
+          "runs": [
+            {
+              "text": "A preocupação principal da Bandai Namco Filmworks é em especial com a publicação na internet: no caso de ilustrações, romances e outros trabalhos criativos, a empresa afirma que é necessário solicitar permissão para a publicação na internet. No caso do uso de imagens de forma privada, a empresa aponta que o uso em sites pessoais, por exemplo, acaba deixando de ser pessoal, pela natureza de como a internet funciona, já que as informações são expostas, então não se torna algo totalmente privado para o usuário."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Apesar da página no site da Bandai Namco Filmworks já existir há algum tempo, o crescimento das preocupações com uso envolvendo inteligência artificial generativa parece ter sido um fator que trouxe os apontamentos da empresa à tona. Um animador de Gundam se manifestou em seu perfil no X/Twitter apontando a página das políticas, expressando preocupação com o uso de IA generativa. Depois de receber ataques sobre sua preocupação, ele afirmou que pretende sair da indústria e não se envolver mais com a franquia Gundam.",
+          "runs": [
+            {
+              "text": "Apesar da página no site da Bandai Namco Filmworks já existir há algum tempo, o crescimento das preocupações com "
+            },
+            {
+              "text": "uso envolvendo inteligência artificial generativa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " parece ter sido um fator que trouxe os apontamentos da empresa à tona. Um animador de "
+            },
+            {
+              "text": "Gundam",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " se manifestou em seu perfil no X/Twitter apontando a página das políticas, expressando preocupação com o uso de IA generativa. Depois de receber ataques sobre sua preocupação, ele "
+            },
+            {
+              "text": "afirmou que pretende sair da indústria e não se envolver mais com a franquia ",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://x.com/keni08580/status/2135323373806948387"
+            },
+            {
+              "text": "Gundam",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://x.com/keni08580/status/2135323373806948387"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Outro caso envolvendo inteligência artificial generativa e a Bandai Namco veio à tona nos últimos dias, já que várias animações de One-Punch Man usando a ferramenta foram derrubadas pela empresa.",
+          "runs": [
+            {
+              "text": "Outro caso envolvendo inteligência artificial generativa e a Bandai Namco veio à tona nos últimos dias, já que várias animações de "
+            },
+            {
+              "text": "One-Punch Man",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "usando a ferramenta foram derrubadas pela empresa."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Outra preocupação envolvendo as proibições foi como isso afetaria também os jogos da Bandai Namco, mas as políticas são especificamente do site da Bandai Namco Filmworks, divisão responsável pela criação, distribuição e planejamento de animês e live-actions, incluindo franquias como Gundam.",
+          "runs": [
+            {
+              "text": "Outra preocupação envolvendo as proibições foi como isso afetaria também os jogos da Bandai Namco, mas as políticas são especificamente do site da Bandai Namco Filmworks, divisão responsável pela criação, distribuição e planejamento de animês e live-actions, incluindo franquias como "
+            },
+            {
+              "text": "Gundam",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Outro caso chamou a atenção",
+          "runs": [
+            {
+              "text": "Outro caso chamou a atenção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "Também nesta semana, outro caso envolvendo direitos autorais surgiu nas redes sociais. O perfil de Syundei, autora de Força, Nakamura!!, fez várias solicitações a usuários do X/Twitter para que apagassem imagens de sua autoria postadas de forma não autorizada. A autora anteriormente tinha apagado seu perfil na rede social devido a uma onda de ataques envolvendo a história do mangá. No caso das solicitações do perfil da autora, o motivo alegado foi a falta de controle do uso de imagens já apagadas anteriormente por ela e também da publicação oficial.",
+          "runs": [
+            {
+              "text": "Também nesta semana, outro caso envolvendo direitos autorais surgiu nas redes sociais. O "
+            },
+            {
+              "text": "perfil de Syundei",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://x.com/Sss8jf"
+            },
+            {
+              "text": ", autora de "
+            },
+            {
+              "text": "Força, Nakamura!!",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", fez várias solicitações a usuários do X/Twitter para que apagassem imagens de sua autoria postadas de forma não autorizada. A autora anteriormente tinha "
+            },
+            {
+              "text": "apagado seu perfil na rede social devido a uma onda de ataques envolvendo a história do mangá",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/04/15/syundei-mangaka-de-forca-nakamura-apaga-rede-social-apos-onda-de-ataques/"
+            },
+            {
+              "text": ". No caso das solicitações do perfil da autora, o motivo alegado foi a falta de controle do uso de imagens já apagadas anteriormente por ela e também da publicação oficial."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "É importante apontar que Força, Nakamura!! é publicado em site da editora Hero’s, que atualmente tem o acesso para estrangeiros bloqueado. Essa prática vem se tornando cada vez mais comum entre editoras do Japão, visando principalmente bloquear o crescimento da pirataria das obras.",
+          "runs": [
+            {
+              "text": "É importante apontar que "
+            },
+            {
+              "text": "Força, Nakamura!!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é publicado em site da editora Hero’s, que atualmente tem o acesso para estrangeiros bloqueado. Essa prática vem se tornando cada vez mais comum entre editoras do Japão, visando principalmente bloquear o crescimento da pirataria das obras."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "IA generativa sendo um novo fator para aumento da rigidez",
+          "runs": [
+            {
+              "text": "IA generativa sendo um novo fator para aumento da rigidez",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "A preocupação com a proteção de direitos autorais parece estar em uma crescente nos últimos anos. A pirataria sempre foi um fator para o comportamento rígido, mas o aumento do uso de inteligência artificial generativa também parece ser cada vez mais uma preocupação entre as empresas, já que as ferramentas ainda não contam com regulamentação geral que impeça o uso não autorizado de conteúdo.",
+          "runs": [
+            {
+              "text": "A preocupação com a proteção de direitos autorais parece estar em uma crescente nos últimos anos. A pirataria sempre foi um fator para o comportamento rígido, mas o aumento do uso de inteligência artificial generativa também parece ser cada vez mais uma preocupação entre as empresas, já que as ferramentas ainda não contam com regulamentação geral que impeça o uso não autorizado de conteúdo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No cenário de jogos, por exemplo, recentemente Demon Goddess Reflux ganharia uma versão de demonstração antes do lançamento, mas a preocupação com a criação de clones feitos com IA generativa, algo que está acontecendo com vários lançamentos, fez com que a Alliance Arts acabasse cancelando a versão de prévia.",
+          "runs": [
+            {
+              "text": "No cenário de jogos, por exemplo, recentemente "
+            },
+            {
+              "text": "Demon Goddess Reflux",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://store.steampowered.com/news/app/4150720/view/746066581090468248"
+            },
+            {
+              "text": " ganharia uma versão de demonstração antes do lançamento",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://store.steampowered.com/news/app/4150720/view/746066581090468248"
+            },
+            {
+              "text": ", mas a preocupação com a criação de clones feitos com IA generativa, algo que está acontecendo com vários lançamentos, fez com que a Alliance Arts acabasse cancelando a versão de prévia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "As empresas responsáveis por ferramentas de inteligência artificial generativa já parecem estar agindo para impedir o crescimento desenfreado da prática. No último mês de outubro, a Anthropic, dona do Claude, alterou o código da ferramenta para que ela não permitisse mais a recriação de jogos.",
+          "runs": [
+            {
+              "text": "As empresas responsáveis por ferramentas de inteligência artificial generativa já parecem estar agindo para impedir o crescimento desenfreado da prática. No último mês de outubro, a Anthropic, dona do Claude, alterou o código da ferramenta para que ela "
+            },
+            {
+              "text": "não permitisse mais a recriação de jogos",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.dexerto.com/gaming/anthropic-adds-new-claude-rule-banning-recreations-of-existing-games-3423516/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Bandai Namco Filmworks, Syundei (X/Twitter)",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Bandai Namco Filmworks",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.bnfw.co.jp/security/copyright/"
+            },
+            {
+              "text": ", ",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": "Syundei (X/Twitter)",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://x.com/Sss8jf"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T18:54:04.000Z",
+      "updatedAt": "2026-12-23T18:55:08.000Z",
+      "expiresAt": "2026-12-30T18:54:04.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/23/politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal",
+          "publishedAt": "2026-12-23T18:54:04.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 4,
+      "wordCount": 631,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 15,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-74a16dd1",
+      "slug": "chainsaw-man-2-temporada-ganha-previsao-de-estreia-em-trailer-jbox-74a16dd1",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Chainsaw Man: 2ª temporada ganha previsão de estreia em trailer",
+      "originalTitle": "Chainsaw Man: 2ª temporada ganha previsão de estreia em trailer",
+      "summary": "Foi anunciado durante a Jump Festa 2027 que Chainsaw Man: Arco dos Assassinos (Shikaku-hen), a segunda temporada do animê, estreia no terceiro trimestre do ano que vem. Um novo trailer foi divulgado:",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "chainsaw man",
+        "chainsaw man 2ª temporada",
+        "Chainsaw Man: Arco dos Assassinos",
+        "Chainsaw Man: Shikaku-hen"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/23/chainsaw-man-2a-temporada-ganha-previsao-de-estreia-em-trailer",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/23/chainsaw-man-2a-temporada-ganha-previsao-de-estreia-em-trailer",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/chainsaw-man-2a-temporada-arco-dos-assassinos-destacada.jpg",
+      "mediaQuery": "Chainsaw Man: 2ª temporada ganha previsão de estreia em trailer",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/FN42T38Ok4k"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi anunciado durante a Jump Festa 2027 que Chainsaw Man: Arco dos Assassinos (Shikaku-hen), a segunda temporada do animê, estreia no terceiro trimestre do ano que vem. Um novo trailer foi divulgado:",
+          "runs": [
+            {
+              "text": "Foi anunciado durante a Jump Festa 2027 que "
+            },
+            {
+              "text": "Chainsaw Man: Arco dos Assassinos",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Shikaku-hen",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), a segunda temporada do animê, "
+            },
+            {
+              "text": "estreia no terceiro trimestre do ano que vem",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Um novo trailer foi divulgado:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=FN42T38Ok4k",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/FN42T38Ok4k"
+        },
+        {
+          "type": "paragraph",
+          "text": "Outra novidade divulgada foram os novos nomes para o elenco original japonês da série. São eles:",
+          "runs": [
+            {
+              "text": "Outra novidade divulgada foram os novos nomes para o elenco original japonês da série. São eles:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Yuuma Uchida (Megumi em Jujutsu Kaisen) como Hirofumi Yoshida",
+              "runs": [
+                {
+                  "text": "Yuuma Uchida",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Megumi em "
+                },
+                {
+                  "text": "Jujutsu Kaisen",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Hirofumi Yoshida",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Ryoutarou Okiyayu (Byakuya em Bleach) como Irmão Mais Velho",
+              "runs": [
+                {
+                  "text": "Ryoutarou Okiyayu",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Byakuya em "
+                },
+                {
+                  "text": "Bleach",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Irmão Mais Velho",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Mamiko Noto (Ai em Hell Girl) como Mestre",
+              "runs": [
+                {
+                  "text": "Mamiko Noto",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Ai em "
+                },
+                {
+                  "text": "Hell Girl",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Mestre",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Yuu Kobayashi (Sasha em Attack on Titan) como Quanxi",
+              "runs": [
+                {
+                  "text": "Yuu Kobayashi",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Sasha em "
+                },
+                {
+                  "text": "Attack on Titan",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Quanxi",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Jin Urayama (Ragnar em Vinland Saga) como Papai Noel",
+              "runs": [
+                {
+                  "text": "Jin Urayama",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Ragnar em "
+                },
+                {
+                  "text": "Vinland Saga",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Papai Noel",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A equipe principal da nova temporada é a mesma que ficou responsável pelo filme de Chainsaw Man, com Tatsuya Yoshihara retornando para a direção, Hiroshi Seko para o roteiro, Kazutaka Sugiyama para o design de personagens e kensuke ushio na trilha sonora. O estúdio MAPPA continua responsável pela produção do animê.",
+          "runs": [
+            {
+              "text": "A equipe principal da nova temporada é a mesma que ficou responsável pelo filme de "
+            },
+            {
+              "text": "Chainsaw Man",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", com "
+            },
+            {
+              "text": "Tatsuya Yoshihara",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " retornando para a direção, "
+            },
+            {
+              "text": "Hiroshi Seko",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " para o roteiro, "
+            },
+            {
+              "text": "Kazutaka Sugiyama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " para o design de personagens e "
+            },
+            {
+              "text": "kensuke ushio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na trilha sonora. O estúdio MAPPA continua responsável pela produção do animê."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Como o título deixa a entender, na nova fase da história Denji está correndo risco de vida pelas mãos de vários assassinos. Uma força-tarefa é formada pela Segurança Pública e o protagonista é levado para um lugar afastado para ser protegido dos perigos que o ameaçam.",
+          "runs": [
+            {
+              "text": "Como o título deixa a entender, na nova fase da história Denji está correndo risco de vida pelas mãos de vários assassinos. Uma força-tarefa é formada pela Segurança Pública e o protagonista é levado para um lugar afastado para ser protegido dos perigos que o ameaçam."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção mais recente da obra foi Chainsaw Man: Arco da Reze, filme lançado no Japão em setembro do ano passado e exibido aqui no Brasil no mês seguinte. O filme está disponível na Crunchyroll e em plataformas de compra e aluguel. Chainsaw Man começou a ser adaptado para animê em 2022 com uma série de TV.",
+          "runs": [
+            {
+              "text": "A produção mais recente da obra foi"
+            },
+            {
+              "text": " ",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2025/10/26/critica-chainsaw-man-o-filme-arco-da-reze/"
+            },
+            {
+              "text": "Chainsaw Man: Arco da Reze",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2025/10/26/critica-chainsaw-man-o-filme-arco-da-reze/"
+            },
+            {
+              "text": ", filme lançado no Japão em setembro do ano passado e exibido aqui no Brasil no mês seguinte. O filme está "
+            },
+            {
+              "text": "disponível na Crunchyroll e em plataformas de compra e aluguel",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". "
+            },
+            {
+              "text": "Chainsaw Man",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " começou a ser adaptado para animê em 2022 com uma série de TV."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Recentemente, a franquia teve, aparentemente, seus direitos transferidos para a MIX GREEN.",
+          "runs": [
+            {
+              "text": "Recentemente, a franquia teve, aparentemente, seus "
+            },
+            {
+              "text": "direitos transferidos para a MIX GREEN",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/12/17/chainsaw-man-direitos-da-serie-podem-ter-sido-transferidos/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: MAPPA (YouTube)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "MAPPA (YouTube)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://youtu.be/FN42T38Ok4k"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T17:49:10.000Z",
+      "updatedAt": "2026-12-23T17:50:28.000Z",
+      "expiresAt": "2026-12-30T17:49:10.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/23/chainsaw-man-2a-temporada-ganha-previsao-de-estreia-em-trailer",
+          "publishedAt": "2026-12-23T17:49:10.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 278,
+      "qualityScore": 0.975,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-8cf0c793",
+      "slug": "projeto-anime-voices-brasil-retorna-com-show-em-sao-paulo-jbox-8cf0c793",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Projeto Anime Voices Brasil retorna com show em São Paulo",
+      "originalTitle": "Projeto Anime Voices Brasil retorna com show em São Paulo",
+      "summary": "No dia 15 de janeiro, a partir das 19h, o projeto Anime Voices Brasil retorna para apresentar o especial O Legado de Anísio Mello Júnior & Toninho Ghizzi, no Teatro FECAP. A apresentação nasce como um tributo a Anísio Mello Júnior e Toninho Ghizzi, duas figuras marcantes da música de animês e tokusatsu no país, falecidas em 2025.",
+      "author": "Equipe JBox",
+      "tags": [
+        "Eventos",
+        "Música",
+        "anime voices brasil",
+        "cantor de inuyasha",
+        "cantora de inuyasha",
+        "cantora de pokemon",
+        "cantora de shurato",
+        "cantores oficiais de aberturas de anime",
+        "show de animesongs"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/23/projeto-anime-voices-brasil-retorna-com-show-em-sao-paulo",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/23/projeto-anime-voices-brasil-retorna-com-show-em-sao-paulo",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/animevoicesbrasil-2027-destacada.jpg",
+      "mediaQuery": "Projeto Anime Voices Brasil retorna com show em São Paulo",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/flyer-animevoicesbrasil2027.jpg",
+          "alt": "Cartaz do show especial do Anime Voices Brasil",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/k-HKSWmXgeM"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "No dia 15 de janeiro, a partir das 19h, o projeto Anime Voices Brasil retorna para apresentar o especial O Legado de Anísio Mello Júnior & Toninho Ghizzi, no Teatro FECAP. A apresentação nasce como um tributo a Anísio Mello Júnior e Toninho Ghizzi, duas figuras marcantes da música de animês e tokusatsu no país, falecidas em 2025.",
+          "runs": [
+            {
+              "text": "No dia "
+            },
+            {
+              "text": "15 de janeiro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", a partir das "
+            },
+            {
+              "text": "19h",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", o projeto "
+            },
+            {
+              "text": "Anime Voices Brasil",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " retorna para apresentar o especial "
+            },
+            {
+              "text": "O Legado de Anísio Mello Júnior & Toninho Ghizzi",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", no "
+            },
+            {
+              "text": "Teatro FECAP",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A apresentação nasce como um tributo a "
+            },
+            {
+              "text": "Anísio Mello Júnior",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2025/06/28/morre-anisio-mello-junior-voz-brasileira-dos-temas-de-dragon-ball/"
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Toninho Ghizzi",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2025/07/15/morre-toninho-ghizzi-interprete-do-disco-brasileiro-de-black-kamen-rider/"
+            },
+            {
+              "text": ", duas figuras marcantes da música de animês e tokusatsu no país, falecidas em 2025."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nesse encontro, alguns intérpretes oficiais de aberturas de animê no Brasil se somam a outros convidados para celebrar um longo repertório.",
+          "runs": [
+            {
+              "text": "Nesse encontro, alguns intérpretes oficiais de aberturas de animê no Brasil se somam a outros convidados para celebrar um longo repertório."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/flyer-animevoicesbrasil2027.jpg",
+          "alt": "Cartaz do show especial do Anime Voices Brasil"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução/Instagram",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução/Instagram"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os cantores oficiais são:",
+          "runs": [
+            {
+              "text": "Os cantores oficiais são:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Graça Cunha (Shurato)",
+              "runs": [
+                {
+                  "text": "Graça Cunha",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " ("
+                },
+                {
+                  "text": "Shurato",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            },
+            {
+              "text": "Janaina Bianchi (Pokémon)",
+              "runs": [
+                {
+                  "text": "Janaina Bianchi",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " ("
+                },
+                {
+                  "text": "Pokémon",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            },
+            {
+              "text": "Sônia Santhelmo (InuYasha)",
+              "runs": [
+                {
+                  "text": "Sônia Santhelmo",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " ("
+                },
+                {
+                  "text": "InuYasha",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            },
+            {
+              "text": "Will Kawamura (Os Cavaleiros do Zodíaco)",
+              "runs": [
+                {
+                  "text": "Will Kawamura",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " ("
+                },
+                {
+                  "text": "Os Cavaleiros do Zodíaco",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            },
+            {
+              "text": "Frank Henrique (InuYasha)",
+              "runs": [
+                {
+                  "text": "Frank Henrique",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " ("
+                },
+                {
+                  "text": "InuYasha",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            },
+            {
+              "text": "Fernando Janson (Shaman King)",
+              "runs": [
+                {
+                  "text": "Fernando Janson",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " ("
+                },
+                {
+                  "text": "Shaman King",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            },
+            {
+              "text": "Deborah (Dragon Ball Super)",
+              "runs": [
+                {
+                  "text": "Deborah",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": "https://www.instagram.com/deborahdosfalsetes"
+                },
+                {
+                  "text": " ("
+                },
+                {
+                  "text": "Dragon Ball Super",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O time se completa com:",
+          "runs": [
+            {
+              "text": "O time se completa com:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Lucylu (temas de Naruto Shippuden)",
+              "runs": [
+                {
+                  "text": "Lucylu",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": "https://www.youtube.com/@lucylubr/videos"
+                },
+                {
+                  "text": " ",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": "(temas de "
+                },
+                {
+                  "text": "Naruto Shippuden",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            },
+            {
+              "text": "Diogo Miyahara (temas de Jaspion)",
+              "runs": [
+                {
+                  "text": "Diogo Miyahara",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": "https://www.youtube.com/@diogomiyaharamusic3241"
+                },
+                {
+                  "text": " ",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": "(temas de "
+                },
+                {
+                  "text": "Jaspion",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ")"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Formado em 2013, o projeto Anime Voices Brasil nasceu justamente com a presença de Anísio Mello Júnior e Toninho Ghizzi. À época, Frank Henrique, Ricardo Júnior, Luciane Saraiva (Lucylu) e Marcelo Ginnari também se somaram, gravando versões conhecidas ou novas de temas de animê e tokusatsu para o YouTube. Aos poucos, o time foi passando por diferentes formações, tendo sua última publicação postada em 2022, quando Anísio e Diogo Miyahara gravaram o tema de Kamen Rider Kuuga.",
+          "runs": [
+            {
+              "text": "Formado em 2013, o projeto Anime Voices Brasil nasceu justamente com a presença de Anísio Mello Júnior e Toninho Ghizzi. À época, Frank Henrique, Ricardo Júnior, Luciane Saraiva (Lucylu) e Marcelo Ginnari também se somaram, gravando versões conhecidas ou novas de temas de animê e tokusatsu"
+            },
+            {
+              "text": " para o YouTube. ",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.youtube.com/@AnimeVoicesBrasil/videos"
+            },
+            {
+              "text": "Aos poucos, o time foi passando por diferentes formações, tendo sua última publicação postada em 2022, quando Anísio e Diogo Miyahara"
+            },
+            {
+              "text": " gravaram o tema de ",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.youtube.com/watch?v=W-ppKgGA-OQ"
+            },
+            {
+              "text": "Kamen Rider Kuuga",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.youtube.com/watch?v=W-ppKgGA-OQ"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=k-HKSWmXgeM",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/k-HKSWmXgeM"
+        },
+        {
+          "type": "paragraph",
+          "text": "Os ingressos para o tributo já estão à venda, mas a organização alerta que a carga é bastante restrita: o teatro contará com apenas 300 lugares disponíveis para o público.",
+          "runs": [
+            {
+              "text": "Os ingressos para o tributo já estão à venda, mas a organização alerta que a carga é bastante restrita: o teatro contará com apenas "
+            },
+            {
+              "text": "300 lugares",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " disponíveis para o público."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Serviço",
+          "runs": [
+            {
+              "text": "Serviço"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Evento: O Legado de Anísio Mello Júnior & Toninho Ghizzi (Anime Voices Brasil)",
+              "runs": [
+                {
+                  "text": "Evento:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " O Legado de Anísio Mello Júnior & Toninho Ghizzi (Anime Voices Brasil)"
+                }
+              ]
+            },
+            {
+              "text": "Data: 15 de janeiro",
+              "runs": [
+                {
+                  "text": "Data:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " 15 de janeiro"
+                }
+              ]
+            },
+            {
+              "text": "Horário: A partir das 19h",
+              "runs": [
+                {
+                  "text": "Horário:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " A partir das 19h"
+                }
+              ]
+            },
+            {
+              "text": "Local: Teatro FECAP — São Paulo (SP)",
+              "runs": [
+                {
+                  "text": "Local:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Teatro FECAP — São Paulo (SP)"
+                }
+              ]
+            },
+            {
+              "text": "Capacidade: 300 lugares (limitados)",
+              "runs": [
+                {
+                  "text": "Capacidade:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " 300 lugares (limitados)"
+                }
+              ]
+            },
+            {
+              "text": "Ingressos: Disponíveis pela plataforma Cheers",
+              "runs": [
+                {
+                  "text": "Ingressos:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Disponíveis pela plataforma "
+                },
+                {
+                  "text": "Cheers",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": "https://cheers.com.br/evento/kenko-kai"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Kenko Festival",
+          "runs": [
+            {
+              "text": "Fonte:",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Kenko Festival",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.instagram.com/p/Dgvtu7VRN7h/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T17:03:36.000Z",
+      "updatedAt": "2026-12-23T17:11:30.000Z",
+      "expiresAt": "2026-12-30T17:03:36.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/23/projeto-anime-voices-brasil-retorna-com-show-em-sao-paulo",
+          "publishedAt": "2026-12-23T17:03:36.000Z",
+          "author": "Equipe JBox"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 292,
+      "qualityScore": 0.982,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 16,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-fa39afd1",
+      "slug": "filme-de-medalist-ganha-trailer-e-musica-tema-animenew-fa39afd1",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Filme de Medalist ganha trailer e música-tema",
+      "originalTitle": "Filme de Medalist ganha trailer e música-tema",
+      "summary": "O filme de Medalist ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em 19 de fevereiro de 2027, com música-tema de Tatsuya Kitani.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "ENGI",
+        "Medalist",
+        "Tatsuya Kitani"
+      ],
+      "url": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
+      "sourceUrl": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
+      "mediaQuery": "Filme de Medalist ganha trailer e música-tema",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
+          "alt": "Medalist",
+          "caption": "©つるまいかだ・講談社／メダリスト製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/vZ4RVDnM6OI"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O filme de Medalist ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em 19 de fevereiro de 2027, com música-tema de Tatsuya Kitani.",
+          "runs": [
+            {
+              "text": "O filme de "
+            },
+            {
+              "text": "Medalist",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em "
+            },
+            {
+              "text": "19 de fevereiro de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com música-tema de "
+            },
+            {
+              "text": "Tatsuya Kitani",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Medalist ganha filme de anime com estreia em fevereiro",
+              "runs": [
+                {
+                  "text": "Medalist ganha filme de anime com estreia em fevereiro",
+                  "href": "https://animenew.com.br/medalist-filme-estreia-fevereiro"
+                }
+              ]
+            },
+            {
+              "text": "Medalist 2ª temporada revela abertura e novo elenco",
+              "runs": [
+                {
+                  "text": "Medalist 2ª temporada revela abertura e novo elenco",
+                  "href": "https://animenew.com.br/medalist-2-temporada-opening-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=vZ4RVDnM6OI",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/vZ4RVDnM6OI"
+        },
+        {
+          "type": "paragraph",
+          "text": "A canção “Yakan Hikou” foi escrita, composta e arranjada pelo cantor especialmente para a produção. Fã da obra, Kitani contou que ficou feliz com o convite, mas também sentiu muita pressão. Ele disse ter se inspirado na determinação de Inori e na confiança que o treinador Tsukasa deposita nela.",
+          "runs": [
+            {
+              "text": "A canção “Yakan Hikou” foi escrita, composta e arranjada pelo cantor especialmente para a produção. Fã da obra, Kitani contou que ficou feliz com o convite, mas também sentiu muita pressão. Ele disse ter se inspirado na determinação de Inori e na confiança que o treinador Tsukasa deposita nela."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
+          "alt": "Medalist",
+          "caption": "©つるまいかだ・講談社／メダリスト製作委員会"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quem for às sessões entre 19 e 25 de fevereiro, no Japão, receberá um livreto com um mangá inédito de Tsurumaikada. A história mostra a patinadora Miku antes dos acontecimentos do filme.",
+          "runs": [
+            {
+              "text": "Quem for às sessões entre 19 e 25 de fevereiro, no Japão, receberá um livreto com um mangá inédito de "
+            },
+            {
+              "text": "Tsurumaikada",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A história mostra a patinadora Miku antes dos acontecimentos do filme."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História do filme de Medalist",
+          "runs": [
+            {
+              "text": "História do filme de Medalist"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Inori começou a patinar mais tarde que as rivais e encontrou em Tsukasa um treinador disposto a apostar nela. Depois de vencer o torneio regional de Chubu, a dupla chega ao campeonato nacional de novatos do Japão. Lá, Inori enfrenta Hikaru, considerada um gênio da patinação, treinada pelo medalhista de ouro Jun Yodaka.",
+          "runs": [
+            {
+              "text": "Inori começou a patinar mais tarde que as rivais e encontrou em Tsukasa um treinador disposto a apostar nela. Depois de vencer o torneio regional de Chubu, a dupla chega ao campeonato nacional de novatos do Japão. Lá, Inori enfrenta Hikaru, considerada um gênio da patinação, treinada pelo medalhista de ouro Jun Yodaka.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Produção do estúdio ENGI",
+          "runs": [
+            {
+              "text": "Produção do estúdio ENGI"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Yasutaka Yamamoto dirige o anime no estúdio ENGI, com roteiro de Jukki Hanada e música de Yuki Hayashi. A ex-patinadora Akiko Suzuki assina as coreografias. O mangá é publicado na revista Afternoon, da Kodansha.",
+          "runs": [
+            {
+              "text": "Yasutaka Yamamoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige o "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " no estúdio ENGI, com roteiro de Jukki Hanada e música de Yuki Hayashi. A ex-patinadora Akiko Suzuki assina as coreografias. O mangá é publicado na revista "
+            },
+            {
+              "text": "Afternoon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", da Kodansha."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Famitsu",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Famitsu",
+              "href": "https://www.famitsu.com/article/202612/98369"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Filme de Medalist ganha trailer e música-tema.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Filme de Medalist ganha trailer e música-tema",
+              "href": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T14:07:36.000Z",
+      "updatedAt": "2026-12-23T14:07:36.000Z",
+      "expiresAt": "2026-12-30T14:07:36.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
+          "publishedAt": "2026-12-23T14:07:36.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 248,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-dc0b7cfb",
+      "slug": "sekiro-no-defeat-ganha-trailer-e-estreia-em-janeiro-animenew-dc0b7cfb",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Sekiro: No Defeat ganha trailer e estreia em janeiro",
+      "originalTitle": "Sekiro: No Defeat ganha trailer e estreia em janeiro",
+      "summary": "A versão animada para TV de Sekiro: No Defeat estreia em 6 de janeiro de 2027 no Japão, com oito episódios. O anime ganhou nesta quarta-feira (23) o trailer principal, que também apresenta a música de abertura.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Crunchyroll",
+        "FromSoftware",
+        "Sekiro No Defeat"
+      ],
+      "url": "https://animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027",
+      "sourceUrl": "https://animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027",
+      "image": "",
+      "mediaQuery": "Sekiro: No Defeat ganha trailer e estreia em janeiro",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/oKWrL9A-F4E"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A versão animada para TV de Sekiro: No Defeat estreia em 6 de janeiro de 2027 no Japão, com oito episódios. O anime ganhou nesta quarta-feira (23) o trailer principal, que também apresenta a música de abertura.",
+          "runs": [
+            {
+              "text": "A versão animada para TV de "
+            },
+            {
+              "text": "Sekiro: No Defeat",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " estreia em "
+            },
+            {
+              "text": "6 de janeiro de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " no Japão, com oito episódios. O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " ganhou nesta quarta-feira (23) o trailer principal, que também apresenta a música de abertura."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Sekiro: No Defeat será lançado como série de 8 episódios",
+              "runs": [
+                {
+                  "text": "Sekiro: No Defeat será lançado como série de 8 episódios",
+                  "href": "https://animenew.com.br/sekiro-no-defeat-serie-8-episodios"
+                }
+              ]
+            },
+            {
+              "text": "Sekiro: No Defeat revela trailer e estreia nos cinemas em 2026",
+              "runs": [
+                {
+                  "text": "Sekiro: No Defeat revela trailer e estreia nos cinemas em 2026",
+                  "href": "https://animenew.com.br/sekiro-no-defeat-anime-trailer-estreia-2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=oKWrL9A-F4E",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/oKWrL9A-F4E"
+        },
+        {
+          "type": "paragraph",
+          "text": "A faixa “KIN-GYO” é interpretada por KITAMI, projeto solo de Reiji Okamoto, integrante da banda OKAMOTO’S. Já o encerramento usa “Blu”, de Ryuichi Sakamoto.",
+          "runs": [
+            {
+              "text": "A faixa “KIN-GYO” é interpretada por "
+            },
+            {
+              "text": "KITAMI",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", projeto solo de Reiji Okamoto, integrante da banda OKAMOTO’S. Já o encerramento usa “Blu”, de Ryuichi Sakamoto."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção chegou primeiro aos cinemas japoneses, em 4 de setembro. A série trará cenas e cortes que não aparecem no filme. A exibição começa às 22h30, no horário do Japão, pela Tokyo MX e outras emissoras. Fora do país, a Crunchyroll fará a transmissão.",
+          "runs": [
+            {
+              "text": "A produção chegou primeiro aos "
+            },
+            {
+              "text": "cinemas japoneses",
+              "href": "https://animenew.com.br/cinema"
+            },
+            {
+              "text": ", em 4 de setembro. A série trará cenas e cortes que não aparecem no filme. A exibição começa às 22h30, no horário do Japão, pela Tokyo MX e outras emissoras. Fora do país, a "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " fará a transmissão."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Sekiro: No Defeat",
+          "runs": [
+            {
+              "text": "História de Sekiro: No Defeat"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "No Japão do período Sengoku, o shinobi Lobo protege Kuro, um garoto cujo sangue concede a imortalidade. Os dois descobrem que esse poder também espalha uma doença mortal. Quando Kuro decide encerrar a própria linhagem, mesmo que isso custe sua vida, Lobo luta para mudar o destino do jovem mestre.",
+          "runs": [
+            {
+              "text": "No Japão do período Sengoku, o shinobi Lobo protege Kuro, um garoto cujo sangue concede a imortalidade. Os dois descobrem que esse poder também espalha uma doença mortal. Quando Kuro decide encerrar a própria linhagem, mesmo que isso custe sua vida, Lobo luta para mudar o destino do jovem mestre.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Estúdio Qzil.la assina a animação",
+          "runs": [
+            {
+              "text": "Estúdio Qzil.la assina a animação"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Kenichi Kutsuna dirige o anime no Qzil.la, com animação 2D feita à mão. Daisuke Namikawa dubla Lobo, e Miyuki Satō interpreta Kuro. A obra adapta Sekiro: Shadows Die Twice, jogo da FromSoftware lançado em 2019.",
+          "runs": [
+            {
+              "text": "Kenichi Kutsuna",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige o anime no Qzil.la, com animação 2D feita à mão. Daisuke Namikawa dubla Lobo, e Miyuki Satō interpreta Kuro. A obra adapta "
+            },
+            {
+              "text": "Sekiro: Shadows Die Twice",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", jogo da "
+            },
+            {
+              "text": "FromSoftware",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " lançado em 2019."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200084000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Sekiro: No Defeat ganha trailer e estreia em janeiro.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Sekiro: No Defeat ganha trailer e estreia em janeiro",
+              "href": "https://animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T13:38:52.000Z",
+      "updatedAt": "2026-12-23T13:38:52.000Z",
+      "expiresAt": "2026-12-30T13:38:52.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027",
+          "publishedAt": "2026-12-23T13:38:52.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 246,
+      "qualityScore": 0.831,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-d8c9615a",
+      "slug": "how-not-to-summon-a-demon-lord-3-estreia-em-2027-animenew-d8c9615a",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "How NOT to Summon a Demon Lord 3 estreia em 2027",
+      "originalTitle": "How NOT to Summon a Demon Lord 3 estreia em 2027",
+      "summary": "A terceira temporada de How NOT to Summon a Demon Lord será exibida em 2027. Divulgada nesta quarta-feira (23) no Japão, a novidade veio com a confirmação de Aoi Koga de volta ao anime como Rose.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "How NOT to Summon a Demon Lord",
+        "Isekai",
+        "Isekai Maou to Shoukan Shoujo no Dorei Majutsu"
+      ],
+      "url": "https://animenew.com.br/how-not-to-summon-a-demon-lord-3-temporada-2027",
+      "sourceUrl": "https://animenew.com.br/how-not-to-summon-a-demon-lord-3-temporada-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/How-NOT-to-Summon.webp",
+      "mediaQuery": "How NOT to Summon a Demon Lord 3 estreia em 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/How-NOT-to-Summon.webp",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/abez_-M6JCs"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A terceira temporada de How NOT to Summon a Demon Lord será exibida em 2027. Divulgada nesta quarta-feira (23) no Japão, a novidade veio com a confirmação de Aoi Koga de volta ao anime como Rose.",
+          "runs": [
+            {
+              "text": "A terceira temporada de "
+            },
+            {
+              "text": "How NOT to Summon a Demon Lord",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " será exibida em 2027. Divulgada nesta quarta-feira (23) no Japão, a novidade veio com a confirmação de "
+            },
+            {
+              "text": "Aoi Koga",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " de volta ao "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " como Rose."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "How NOT to Summon a Demon Lord ganha 3ª temporada",
+              "runs": [
+                {
+                  "text": "How NOT to Summon a Demon Lord ganha 3ª temporada",
+                  "href": "https://animenew.com.br/how-not-to-summon-a-demon-lord-ganha-3a-temporada"
+                }
+              ]
+            },
+            {
+              "text": "Os 30 melhores animes com protagonista overpower",
+              "runs": [
+                {
+                  "text": "Os 30 melhores animes com protagonista overpower",
+                  "href": "https://animenew.com.br/animes-onde-protagonista-e-overpower"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Koga disse estar feliz em ver a história continuar. A dubladora lembrou que Rose entrou na série a partir da segunda temporada e adiantou que a personagem seguirá tão devotada ao mestre quanto antes.",
+          "runs": [
+            {
+              "text": "Koga disse estar feliz em ver a história continuar. A dubladora lembrou que Rose entrou na série a partir da segunda temporada e adiantou que a personagem seguirá tão devotada ao mestre quanto antes."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/How-NOT-to-Summon.webp"
+        },
+        {
+          "type": "paragraph",
+          "text": "O canal oficial também publicou um vídeo de cinco minutos que resume a temporada anterior, com narração de Masaaki Mizunaka, voz de Diablo. Além disso, a franquia ganhará o jogo Diablo Rising na plataforma G123, previsto para 2027.",
+          "runs": [
+            {
+              "text": "O canal oficial também publicou um vídeo de cinco minutos que resume a temporada anterior, com narração de "
+            },
+            {
+              "text": "Masaaki Mizunaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", voz de Diablo. Além disso, a franquia ganhará o jogo Diablo Rising na plataforma G123, previsto para 2027."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=abez_-M6JCs",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/abez_-M6JCs"
+        },
+        {
+          "type": "heading",
+          "text": "História de How NOT to Summon a Demon Lord",
+          "runs": [
+            {
+              "text": "História de How NOT to Summon a Demon Lord"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Takuma Sakamoto é um dos melhores jogadores de um MMORPG, no qual é conhecido como Rei Demônio. Um dia, ele acorda em outro mundo com a aparência de seu personagem, Diablo. Tímido, passa a agir como um verdadeiro lorde demônio para lidar com as pessoas e enfrentar inimigos poderosos.",
+          "runs": [
+            {
+              "text": "Takuma Sakamoto é um dos melhores jogadores de um MMORPG, no qual é conhecido como Rei Demônio. Um dia, ele acorda em outro mundo com a aparência de seu personagem, Diablo. Tímido, passa a agir como um verdadeiro lorde demônio para lidar com as pessoas e enfrentar inimigos poderosos.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tezuka Productions anima a nova fase",
+          "runs": [
+            {
+              "text": "Tezuka Productions anima a nova fase"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Com o subtítulo ULT, a temporada tem direção de Satoshi Kuwabara e animação da Tezuka Productions. Kazuyuki Fudeyasu cuida do roteiro. A obra adapta a light novel de Yukiya Murasaki, publicada pela Kodansha. As fases anteriores foram ao ar em 2018 e 2021.",
+          "runs": [
+            {
+              "text": "Com o subtítulo "
+            },
+            {
+              "text": "ULT",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", a temporada tem direção de Satoshi Kuwabara e animação da "
+            },
+            {
+              "text": "Tezuka Productions",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Kazuyuki Fudeyasu cuida do roteiro. A obra adapta a "
+            },
+            {
+              "text": "light novel",
+              "href": "https://animenew.com.br/light-novel"
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "Yukiya Murasaki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", publicada pela Kodansha. As fases anteriores foram ao ar em 2018 e 2021."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200040000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em How NOT to Summon a Demon Lord 3 estreia em 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "How NOT to Summon a Demon Lord 3 estreia em 2027",
+              "href": "https://animenew.com.br/how-not-to-summon-a-demon-lord-3-temporada-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T10:14:46.000Z",
+      "updatedAt": "2026-12-23T10:14:46.000Z",
+      "expiresAt": "2026-12-30T10:14:46.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/how-not-to-summon-a-demon-lord-3-temporada-2027",
+          "publishedAt": "2026-12-23T10:14:46.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 258,
+      "qualityScore": 0.974,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-071ed80d",
+      "slug": "kuru-hi-mo-nekome-waku-ganha-adaptacao-para-anime-animenew-071ed80d",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
+      "originalTitle": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
+      "summary": "O mangá Kuru Hi mo Nekomewaku, de Izumi Takemoto, ganhará um anime para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23).",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Izumi Takemoto",
+        "Kuru Hi mo Nekomewaku",
+        "Mangá"
+      ],
+      "url": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
+      "sourceUrl": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
+      "mediaQuery": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
+          "alt": "Kuru Hi mo Nekomewaku",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá Kuru Hi mo Nekomewaku, de Izumi Takemoto, ganhará um anime para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23).",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Kuru Hi mo Nekomewaku",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", de "
+            },
+            {
+              "text": "Izumi Takemoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ganhará um "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "The Cat and the Dragon ganha trailer com estreia para 2026",
+              "runs": [
+                {
+                  "text": "The Cat and the Dragon ganha trailer com estreia para 2026",
+                  "href": "https://animenew.com.br/the-cat-and-the-dragon-ganha-trailer-com-estreia-para-2026"
+                }
+              ]
+            },
+            {
+              "text": "Would you like to be a tanuki? ganha adaptação para anime",
+              "runs": [
+                {
+                  "text": "Would you like to be a tanuki? ganha adaptação para anime",
+                  "href": "https://animenew.com.br/would-you-like-to-be-a-tanuki-anime"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto terá episódios curtos. Estúdio, equipe, elenco e data exata de estreia ainda não foram revelados, e a produção promete divulgar mais detalhes depois.",
+          "runs": [
+            {
+              "text": "O projeto terá episódios curtos. Estúdio, equipe, elenco e data exata de estreia ainda não foram revelados, e a produção promete divulgar mais detalhes depois."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
+          "alt": "Kuru Hi mo Nekomewaku"
+        },
+        {
+          "type": "heading",
+          "text": "Gatos do futuro invocam uma universitária",
+          "runs": [
+            {
+              "text": "Gatos do futuro invocam uma universitária"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Em um futuro distante, gatos que andam sobre duas patas e falam vivem de acordo com os costumes deixados pelos humanos. Por meio de um ritual, eles invocam a universitária Yuriko Murakami, que passa a lidar com o cotidiano estranho desses animais, cada um com sua própria personalidade.",
+          "runs": [
+            {
+              "text": "Em um futuro distante, gatos que andam sobre duas patas e falam vivem de acordo com os costumes deixados pelos humanos. Por meio de um ritual, eles invocam a universitária Yuriko Murakami, que passa a lidar com o cotidiano estranho desses animais, cada um com sua própria personalidade.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Série de Izumi Takemoto começou em 1991",
+          "runs": [
+            {
+              "text": "Série de Izumi Takemoto começou em 1991"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A primeira história de Nekomewaku saiu em 1991, e a série passou por diferentes revistas e editoras ao longo das décadas. A fase atual, Kuru Hi mo Nekomewaku, estreou em 2024 na revista Nekotomo, dedicada a mangás sobre gatos. Os volumes saem pela editora Daitosha.",
+          "runs": [
+            {
+              "text": "A primeira história de "
+            },
+            {
+              "text": "Nekomewaku",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " saiu em 1991, e a série passou por diferentes revistas e editoras ao longo das décadas. A fase atual, Kuru Hi mo Nekomewaku, estreou em 2024 na revista "
+            },
+            {
+              "text": "Nekotomo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", dedicada a mangás sobre gatos. Os volumes saem pela editora "
+            },
+            {
+              "text": "Daitosha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Takemoto comentou que desenhou o primeiro volume há cerca de 35 anos, o que o deixa um pouco confuso. O autor também disse esperar que 2027 seja o ano da obra e prometeu trabalhar bastante.",
+          "runs": [
+            {
+              "text": "Takemoto comentou que desenhou o primeiro volume há cerca de 35 anos, o que o deixa um pouco confuso. O autor também disse esperar que 2027 seja o ano da obra e prometeu trabalhar bastante."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200016000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Kuru Hi mo Nekome Waku ganha adaptação para anime.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
+              "href": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T05:10:00.000Z",
+      "updatedAt": "2026-12-23T05:10:00.000Z",
+      "expiresAt": "2026-12-30T05:10:00.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
+          "publishedAt": "2026-12-23T05:10:00.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 249,
+      "qualityScore": 0.971,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-d0c18bce",
       "slug": "uma-musume-volta-ao-ar-apos-16-dias-de-manutencao-animenew-d0c18bce",
@@ -345,327 +2968,6 @@
         "contentMode": "full",
         "mediaCount": 0,
         "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-a78b7011",
-      "slug": "ikki-tousen-novo-anime-de-estreia-em-2027-animenew-a78b7011",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Ikki Tousen: Novo anime de estreia em 2027",
-      "originalTitle": "Ikki Tousen: Novo anime de estreia em 2027",
-      "summary": "O novo anime de Ikki Tousen estreia em 2027 no Japão. Intitulada Ikki Tousen: Archetype Advent, a produção foi anunciada nesta quarta-feira (23) com teaser, visual e elenco principal. O anime vai recontar o arco de Toutaku, o primeiro da história, em quatro episódios.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Ikki Tousen",
-        "Shin Ikki Tousen",
-        "Yuji Shiozaki"
-      ],
-      "url": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027",
-      "sourceUrl": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ikki-tousen-archetype-advent-visual.webp",
-      "mediaQuery": "Ikki Tousen: Novo anime de estreia em 2027",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ikki-tousen-archetype-advent-visual.webp",
-          "alt": "Pôster do novo anime de Ikki Tousen, Archetype Advent",
-          "caption": "©2026 塩崎雄二・少年画報社／一騎当千AAパートナーズ"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/STUvgOfnVFo"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O novo anime de Ikki Tousen estreia em 2027 no Japão. Intitulada Ikki Tousen: Archetype Advent, a produção foi anunciada nesta quarta-feira (23) com teaser, visual e elenco principal. O anime vai recontar o arco de Toutaku, o primeiro da história, em quatro episódios.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "novo anime de Ikki Tousen",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " estreia em 2027 no Japão. Intitulada "
-            },
-            {
-              "text": "Ikki Tousen: Archetype Advent",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", a produção foi anunciada nesta quarta-feira (23) com teaser, visual e elenco principal. O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " vai recontar o arco de Toutaku, o primeiro da história, em quatro episódios."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Shin Ikki Tousen revela trailer e imagem promocional",
-              "runs": [
-                {
-                  "text": "Shin Ikki Tousen revela trailer e imagem promocional",
-                  "href": "https://animenew.com.br/shin-ikki-tousen-revela-trailer-e-imagem-promocional"
-                }
-              ]
-            },
-            {
-              "text": "Shin Ikki Tousen ganha imagem e previsão de estreia",
-              "runs": [
-                {
-                  "text": "Shin Ikki Tousen ganha imagem e previsão de estreia",
-                  "href": "https://animenew.com.br/shin-ikki-tousen-ganha-imagem-promocional-e-previsao-de-estreia"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=STUvgOfnVFo",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/STUvgOfnVFo"
-        },
-        {
-          "type": "paragraph",
-          "text": "O projeto celebra os 20 anos de Ikki Tousen: Dragon Destiny, exibido em 2007. Além disso, o autor Yuji Shiozaki acrescentou uma nova interpretação à trama. Segundo ele, é a nona adaptação da franquia para anime e a primeira em cinco anos.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "projeto celebra os 20 anos",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " de "
-            },
-            {
-              "text": "Ikki Tousen: Dragon Destiny",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", exibido em 2007. Além disso, o autor "
-            },
-            {
-              "text": "Yuji Shiozaki",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " acrescentou uma nova interpretação à trama. Segundo ele, é a nona adaptação da franquia para anime e a primeira em cinco anos."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ikki-tousen-archetype-advent-visual.webp",
-          "alt": "Pôster do novo anime de Ikki Tousen, Archetype Advent",
-          "caption": "©2026 塩崎雄二・少年画報社／一騎当千AAパートナーズ"
-        },
-        {
-          "type": "heading",
-          "text": "Elenco e equipe do novo anime de Ikki Tousen",
-          "runs": [
-            {
-              "text": "Elenco e equipe do novo anime de Ikki Tousen"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Masumi Asano interpreta Hakufu Sonsaku, enquanto Satoshi Hino dubla Koukin Shuuyu. O elenco também traz Yuko Kaida como Ryomou Shimei e Daisuke Namikawa como Toutaku.",
-          "runs": [
-            {
-              "text": "Masumi Asano interpreta Hakufu Sonsaku, enquanto Satoshi Hino dubla Koukin Shuuyu. O elenco também traz Yuko Kaida como Ryomou Shimei e Daisuke Namikawa como Toutaku."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Rion Kujo, de Shin Ikki Tousen, volta à direção no estúdio Arms. Já Masaya Honda assina o roteiro, e Yasuharu Takanashi compõe a trilha sonora.",
-          "runs": [
-            {
-              "text": "Rion Kujo, de "
-            },
-            {
-              "text": "Shin Ikki Tousen",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", volta à direção no estúdio "
-            },
-            {
-              "text": "Arms",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Já Masaya Honda assina o roteiro, e Yasuharu Takanashi compõe a trilha sonora."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História de Ikki Tousen",
-          "runs": [
-            {
-              "text": "História de Ikki Tousen"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Na região de Kanto, lutadores colegiais herdam a alma dos heróis dos Três Reinos por meio de joias sagradas. Toutaku, da escola Rakuyou, está prestes a dominar todos. Então Hakufu Sonsaku chega à academia Nanyou em busca de adversários fortes, e uma nova guerra começa.",
-          "runs": [
-            {
-              "text": "Na região de Kanto, lutadores colegiais herdam a alma dos heróis dos Três Reinos por meio de joias sagradas. Toutaku, da escola Rakuyou, está prestes a dominar todos. Então Hakufu Sonsaku chega à academia Nanyou em busca de adversários fortes, e uma nova guerra começa.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O mangá de Ikki Tousen começou em 2000. A franquia também terá um jogo de navegador, Ikki Tousen: Rival Rumble, já em pré-registro.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " de "
-            },
-            {
-              "text": "Ikki Tousen",
-              "href": "https://animenew.com.br/tag/ikki-tousen"
-            },
-            {
-              "text": " começou em 2000. A franquia também terá um "
-            },
-            {
-              "text": "jogo",
-              "href": "https://animenew.com.br/games"
-            },
-            {
-              "text": " de navegador, "
-            },
-            {
-              "text": "Ikki Tousen: Rival Rumble",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", já em pré-registro."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site Oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site Oficial",
-              "href": "https://ikkitousen.com/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Ikki Tousen: Novo anime de estreia em 2027.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Ikki Tousen: Novo anime de estreia em 2027",
-              "href": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T03:32:44.000Z",
-      "updatedAt": "2026-12-23T03:32:44.000Z",
-      "expiresAt": "2026-12-30T03:32:44.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027",
-          "publishedAt": "2026-12-23T03:32:44.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 259,
-      "qualityScore": 0.975,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 13,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
         "sourcePagesRead": 0
       }
     },
@@ -2750,958 +5052,6 @@
         "contentMode": "full",
         "mediaCount": 8,
         "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-e6f29e24",
-      "slug": "live-action-de-zelda-mostra-design-de-ganondorf-animenew-e6f29e24",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Live-action de Zelda mostra design de Ganondorf",
-      "originalTitle": "Live-action de Zelda mostra design de Ganondorf",
-      "summary": "O primeiro trailer mostra Ganondorf no filme de Zelda em uma situação incomum: viajando com Link, a princesa e Impa. A prévia saiu na terça-feira (22), em um Nintendo Direct dedicado ao live-action.",
-      "author": "AnimeNew",
-      "tags": [
-        "Cinema",
-        "Live action",
-        "Notícias",
-        "Ganondorf",
-        "The Legend of Zelda",
-        "Wes Ball"
-      ],
-      "url": "https://animenew.com.br/ganondorf-no-filme-de-zelda-trailer",
-      "sourceUrl": "https://animenew.com.br/ganondorf-no-filme-de-zelda-trailer",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Uli-Latukefu-Zelda-Live-Action.webp",
-      "mediaQuery": "Live-action de Zelda mostra design de Ganondorf",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Uli-Latukefu-Zelda-Live-Action.webp",
-          "alt": "Uli Latukefu Zelda Live-Action",
-          "caption": "Uli Latukefu interpretando Ganondorf"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/nij2SeF120M"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O primeiro trailer mostra Ganondorf no filme de Zelda em uma situação incomum: viajando com Link, a princesa e Impa. A prévia saiu na terça-feira (22), em um Nintendo Direct dedicado ao live-action.",
-          "runs": [
-            {
-              "text": "O primeiro trailer mostra "
-            },
-            {
-              "text": "Ganondorf",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " no filme de "
-            },
-            {
-              "text": "Zelda",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " em uma situação incomum: viajando com Link, a princesa e Impa. A prévia saiu na terça-feira (22), em um "
-            },
-            {
-              "text": "Nintendo Direct",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " dedicado ao "
-            },
-            {
-              "text": "live-action",
-              "href": "https://animenew.com.br/live-action"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Zelda ganha primeiro trailer do filme live-action",
-              "runs": [
-                {
-                  "text": "Zelda ganha primeiro trailer do filme live-action",
-                  "href": "https://animenew.com.br/filme-live-action-the-legend-of-zelda-trailer"
-                }
-              ]
-            },
-            {
-              "text": "Filme de Zelda ganha nova data de lançamento",
-              "runs": [
-                {
-                  "text": "Filme de Zelda ganha nova data de lançamento",
-                  "href": "https://animenew.com.br/filme-de-zelda-ganha-nova-data-de-lancamento"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Interpretado por Uli Latukefu, o personagem tem aparência humana, sem a pele esverdeada comum nos jogos. Na apresentação, o diretor Wes Ball o descreveu como um “poderoso Gerudo”, em referência ao povo do deserto de Hyrule.",
-          "runs": [
-            {
-              "text": "Interpretado por "
-            },
-            {
-              "text": "Uli Latukefu",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", o personagem tem aparência humana, sem a pele esverdeada comum nos jogos. Na apresentação, o diretor "
-            },
-            {
-              "text": "Wes Ball",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " o descreveu como um “poderoso Gerudo”, em referência ao povo do deserto de Hyrule."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=nij2SeF120M",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/nij2SeF120M"
-        },
-        {
-          "type": "heading",
-          "text": "Ganondorf será aliado de Link?",
-          "runs": [
-            {
-              "text": "Ganondorf será aliado de Link?"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Uli-Latukefu-Zelda-Live-Action.webp",
-          "alt": "Uli Latukefu Zelda Live-Action",
-          "caption": "Uli Latukefu interpretando Ganondorf"
-        },
-        {
-          "type": "paragraph",
-          "text": "O trailer não explica por que ele acompanha o grupo. Para diversos portais na internte, o futuro vilão pode começar a história como aliado, ou até mentor, antes de trair os heróis. A Nintendo não confirmou essa teoria. A hipótese tem base em Ocarina of Time, jogo de 1998 em que Ganondorf finge lealdade ao rei de Hyrule enquanto busca a Triforce.",
-          "runs": [
-            {
-              "text": "O trailer não explica por que ele acompanha o grupo. Para diversos portais na internte, o futuro vilão pode começar a história como aliado, ou até mentor, antes de trair os heróis. A Nintendo não confirmou essa teoria. A hipótese tem base em "
-            },
-            {
-              "text": "Ocarina of Time",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", jogo de 1998 em que Ganondorf finge lealdade ao rei de "
-            },
-            {
-              "text": "Hyrule",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " enquanto busca a "
-            },
-            {
-              "text": "Triforce",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História do filme",
-          "runs": [
-            {
-              "text": "História do filme"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Uma grande ameaça se aproxima de Hyrule, e a Triforce é a chave para manter a paz. A relíquia reúne Sabedoria, Poder e Coragem, forças ligadas a Zelda, Ganondorf e Link.",
-          "runs": [
-            {
-              "text": "Uma grande ameaça se aproxima de Hyrule, e a Triforce é a chave para manter a paz. A relíquia reúne Sabedoria, Poder e Coragem, forças ligadas a Zelda, Ganondorf e Link.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Elenco e estreia do filme Zelda",
-          "runs": [
-            {
-              "text": "Elenco e estreia do filme Zelda"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Benjamin Evan Ainsworth vive Link, e Bo Bragason interpreta Zelda. O elenco inclui Dichen Lachman como Impa e Sam Neill como o rei Rhoam.",
-          "runs": [
-            {
-              "text": "Benjamin Evan Ainsworth",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " vive Link, e "
-            },
-            {
-              "text": "Bo Bragason",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " interpreta Zelda. O elenco inclui "
-            },
-            {
-              "text": "Dichen Lachman",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " como Impa e "
-            },
-            {
-              "text": "Sam Neill",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " como o rei Rhoam."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "The Legend of Zelda estreia nos cinemas em 30 de abril de 2027.",
-          "runs": [
-            {
-              "text": "The Legend of Zelda",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " estreia nos "
-            },
-            {
-              "text": "cinemas",
-              "href": "https://animenew.com.br/cinema"
-            },
-            {
-              "text": " em 30 de abril de 2027."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: ScreenRant",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "ScreenRant",
-              "href": "https://screenrant.com/the-legend-zelda-movie-ganondorf-hero-twist-change-story/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Live-action de Zelda mostra design de Ganondorf.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Live-action de Zelda mostra design de Ganondorf",
-              "href": "https://animenew.com.br/ganondorf-no-filme-de-zelda-trailer/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T01:24:15.000Z",
-      "updatedAt": "2026-12-23T01:24:15.000Z",
-      "expiresAt": "2026-12-30T01:24:15.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/ganondorf-no-filme-de-zelda-trailer",
-          "publishedAt": "2026-12-23T01:24:15.000Z",
-          "author": "AnimeNew"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 253,
-      "qualityScore": 0.976,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 14,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-86c01138",
-      "slug": "my-bias-is-obsessed-with-me-ganha-anime-em-abril-de-2027-animenew-86c01138",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "My Bias Is Obsessed with Me ganha anime em abril de 2027",
-      "originalTitle": "My Bias Is Obsessed with Me ganha anime em abril de 2027",
-      "summary": "O webtoon My Bias Is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo) ganhará adaptação em anime para a TV, com estreia marcada para abril de 2027. O perfil oficial da obra confirmou a novidade e revelou o primeiro visual, com os protagonistas.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Isekai",
-        "My Bias Is Obsessed with Me",
-        "WEBTOON"
-      ],
-      "url": "https://animenew.com.br/my-bias-is-obsessed-with-me-anime",
-      "sourceUrl": "https://animenew.com.br/my-bias-is-obsessed-with-me-anime",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Bias-Is-Obsessed-with-Me.webp",
-      "mediaQuery": "My Bias Is Obsessed with Me ganha anime em abril de 2027",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Bias-Is-Obsessed-with-Me.webp",
-          "alt": "My Bias Is Obsessed with Me",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O webtoon My Bias Is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo) ganhará adaptação em anime para a TV, com estreia marcada para abril de 2027. O perfil oficial da obra confirmou a novidade e revelou o primeiro visual, com os protagonistas.",
-          "runs": [
-            {
-              "text": "O webtoon "
-            },
-            {
-              "text": "My Bias Is Obsessed with Me",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Oshi no Ichizu Sugiru Shuuchaku wo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") ganhará adaptação em "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " para a TV, com estreia marcada para abril de 2027. O perfil oficial da obra confirmou a novidade e revelou o primeiro visual, com os protagonistas."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Not Your Typical Reincarnation Story ganhará anime",
-              "runs": [
-                {
-                  "text": "Not Your Typical Reincarnation Story ganhará anime",
-                  "href": "https://animenew.com.br/not-your-typical-reincarnation-story-anime"
-                }
-              ]
-            },
-            {
-              "text": "Villains Are Destined to Die ganha adaptação para anime",
-              "runs": [
-                {
-                  "text": "Villains Are Destined to Die ganha adaptação para anime",
-                  "href": "https://animenew.com.br/villains-are-destined-to-die-anime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "No Japão, a série se chama Oshi no Ichizu Sugiru Shuchaku wo, Watashi wa Mada Shiranai. Até o momento, o estúdio e o elenco de voz não aparecem entre as informações reveladas.",
-          "runs": [
-            {
-              "text": "No Japão, a série se chama "
-            },
-            {
-              "text": "Oshi no Ichizu Sugiru Shuchaku wo, Watashi wa Mada Shiranai",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". Até o momento, o estúdio e o elenco de voz não aparecem entre as informações reveladas."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Bias-Is-Obsessed-with-Me.webp",
-          "alt": "My Bias Is Obsessed with Me"
-        },
-        {
-          "type": "heading",
-          "text": "Uma fã disposta a salvar seu personagem favorito",
-          "runs": [
-            {
-              "text": "Uma fã disposta a salvar seu personagem favorito"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Seha é apaixonada por Alexandrite, seu personagem preferido em um jogo de romance. Ao descobrir que ele morre em outras rotas, ela sofre um choque e desperta dentro do game como Lady Arianell, uma nobre secundária.",
-          "runs": [
-            {
-              "text": "Seha é apaixonada por Alexandrite, seu personagem preferido em um jogo de romance. Ao descobrir que ele morre em outras rotas, ela sofre um choque e desperta dentro do game como Lady Arianell, uma nobre secundária.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Para salvá-lo, a jovem decide agir como vilã e aproximá-lo da heroína. No entanto, o plano sai do controle quando Alexandrite se apaixona por ela, e o irmão mais novo dele também demonstra interesse.",
-          "runs": [
-            {
-              "text": "Para salvá-lo, a jovem decide agir como vilã e aproximá-lo da heroína. No entanto, o plano sai do controle quando Alexandrite se apaixona por ela, e o irmão mais novo dele também demonstra interesse.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Quem criou o webtoon",
-          "runs": [
-            {
-              "text": "Quem criou o webtoon"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "O STUDIO ZOON produz a obra, com história de Azusa Izumi, adaptação de Rin Natsukawa e arte de Aile. A publicação começou em 25 de setembro de 2024 no LINE Manga, plataforma japonesa de mangás digitais.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "STUDIO ZOON",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " produz a obra, com história de "
-            },
-            {
-              "text": "Azusa Izumi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", adaptação de Rin Natsukawa e arte de "
-            },
-            {
-              "text": "Aile",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". A publicação começou em 25 de setembro de 2024 no LINE Manga, plataforma japonesa de "
-            },
-            {
-              "text": "mangás",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " digitais."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Em inglês, a série está disponível no WEBTOON. Por lá, já passou de 7,5 milhões de visualizações e reúne mais de 200 mil inscritos. Além disso, o título concorreu no ranking do AnimeJapan de 2026 que elege os mangás que o público mais quer ver animados.",
-          "runs": [
-            {
-              "text": "Em inglês, a série está disponível no "
-            },
-            {
-              "text": "WEBTOON",
-              "href": "https://animenew.com.br/tag/webtoon"
-            },
-            {
-              "text": ". Por lá, já passou de 7,5 milhões de visualizações e reúne mais de 200 mil inscritos. Além disso, o título concorreu no ranking do AnimeJapan de 2026 que elege os mangás que o público mais quer ver animados."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Webtoons em alta para 2027",
-          "runs": [
-            {
-              "text": "Webtoons em alta para 2027"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A produção chega em um ano forte para o formato. Doom Breaker, por exemplo, também tem anime previsto para 2027. Portanto, quem gosta de histórias de isekai e fantasia terá várias opções.",
-          "runs": [
-            {
-              "text": "A produção chega em um ano forte para o formato. "
-            },
-            {
-              "text": "Doom Breaker",
-              "href": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027"
-            },
-            {
-              "text": ", por exemplo, também tem anime previsto para 2027. Portanto, quem gosta de histórias de "
-            },
-            {
-              "text": "isekai",
-              "href": "https://animenew.com.br/tag/isekai"
-            },
-            {
-              "text": " e fantasia terá várias opções."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Por fim, novos detalhes de My Bias Is Obsessed with Me devem sair até a estreia, em abril.",
-          "runs": [
-            {
-              "text": "Por fim, novos detalhes de "
-            },
-            {
-              "text": "My Bias Is Obsessed with Me",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " devem sair até a estreia, em abril."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: X (@oshi_mada)",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "X",
-              "href": "https://x.com/oshi_mada/status/2135389920697192653"
-            },
-            {
-              "text": " (@oshi_mada)"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em My Bias Is Obsessed with Me ganha anime em abril de 2027.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "My Bias Is Obsessed with Me ganha anime em abril de 2027",
-              "href": "https://animenew.com.br/my-bias-is-obsessed-with-me-anime/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T00:55:23.000Z",
-      "updatedAt": "2026-12-23T00:55:23.000Z",
-      "expiresAt": "2026-12-30T00:55:23.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/my-bias-is-obsessed-with-me-anime",
-          "publishedAt": "2026-12-23T00:55:23.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 338,
-      "qualityScore": 0.986,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 15,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-98147dd6",
-      "slug": "black-clover-confirma-data-do-final-da-2-temporada-animenew-98147dd6",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Black Clover confirma data do final da 2ª temporada",
-      "originalTitle": "Black Clover confirma data do final da 2ª temporada",
-      "summary": "O final da 2ª temporada de Black Clover vai ao ar em 26 de dezembro no Japão. O episódio 13, “Final Declaration”, encerra a primeira parte da fase que levou Asta ao Reino de Spade.",
-      "author": "AnimeNew",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Black Clover",
-        "Crunchyroll",
-        "Studio Pierrot"
-      ],
-      "url": "https://animenew.com.br/black-clover-2-temporada-final-episodio-13",
-      "sourceUrl": "https://animenew.com.br/black-clover-2-temporada-final-episodio-13",
-      "image": "",
-      "mediaQuery": "Black Clover confirma data do final da 2ª temporada",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/UuwpopcS1AE"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O final da 2ª temporada de Black Clover vai ao ar em 26 de dezembro no Japão. O episódio 13, “Final Declaration”, encerra a primeira parte da fase que levou Asta ao Reino de Spade.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "final da 2ª temporada de Black Clover",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " vai ao ar em 26 de dezembro no Japão. O episódio 13, “Final Declaration”, encerra a primeira parte da fase que levou "
-            },
-            {
-              "text": "Asta",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ao "
-            },
-            {
-              "text": "Reino de Spade",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Black Clover bate recorde com retorno da 2ª temporada",
-              "runs": [
-                {
-                  "text": "Black Clover bate recorde com retorno da 2ª temporada",
-                  "href": "https://animenew.com.br/black-clover-bate-record-com-retorno-da-2a-temporada"
-                }
-              ]
-            },
-            {
-              "text": "Black Clover confirma Asta como uma entidade divina",
-              "runs": [
-                {
-                  "text": "Black Clover confirma Asta como uma entidade divina",
-                  "href": "https://animenew.com.br/asta-black-clover-entidade-divina"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A TV Tokyo exibirá o capítulo às 23h20 no horário japonês, 11h20 em Brasília. São 20 minutos além do habitual, e a Crunchyroll ainda não informou se também vai atrasar o lançamento.",
-          "runs": [
-            {
-              "text": "A TV Tokyo exibirá o capítulo às 23h20 no horário japonês, 11h20 em Brasília. São 20 minutos além do habitual, e a "
-            },
-            {
-              "text": "Crunchyroll",
-              "href": "https://animenew.com.br/tag/crunchyroll/"
-            },
-            {
-              "text": " ainda não informou se também vai atrasar o lançamento."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=UuwpopcS1AE",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/UuwpopcS1AE"
-        },
-        {
-          "type": "heading",
-          "text": "O que acontece no episódio 13",
-          "runs": [
-            {
-              "text": "O que acontece no episódio 13"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Depois que Asta derrota Lucifero, o Reino de Spade inicia sua reconstrução. No Reino Clover, Damnatio investiga a identidade do “Diabo” e nota algo suspeito. Um ano e três meses mais tarde, Asta, agora com 18 anos, recebe o título de Cavaleiro Mágico Sênior de Primeira Classe. Ele pede a Irmã Lily em casamento pela última vez e reafirma que será o Rei Mago, até que alguém surge à sua frente.",
-          "runs": [
-            {
-              "text": "Depois que Asta derrota Lucifero, o Reino de Spade inicia sua reconstrução. No Reino Clover, Damnatio investiga a identidade do “Diabo” e nota algo suspeito. Um ano e três meses mais tarde, Asta, agora com 18 anos, recebe o título de Cavaleiro Mágico Sênior de Primeira Classe. Ele pede a Irmã Lily em casamento pela última vez e reafirma que será o Rei Mago, até que alguém surge à sua frente.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Parte 2 de Black Clover chega em 2027",
-          "runs": [
-            {
-              "text": "Parte 2 de Black Clover chega em 2027"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Segundo o site oficial, a continuação está prevista para 2027, sem data exata para exibição. A temporada foi planejada em duas partes.",
-          "runs": [
-            {
-              "text": "Segundo o site oficial, a continuação está prevista para 2027, sem data exata para exibição. A temporada foi planejada em duas partes."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Ayataka Tanemura dirige o anime no Studio Pierrot. A produção voltou em 3 de outubro de 2026, após uma pausa iniciada em 2021, e adapta o mangá de Yuki Tabata, publicado entre 2015 e 2026.",
-          "runs": [
-            {
-              "text": "Ayataka Tanemura dirige o "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " no "
-            },
-            {
-              "text": "Studio Pierrot",
-              "href": "https://animenew.com.br/tag/studio-pierrot/"
-            },
-            {
-              "text": ". A produção voltou em 3 de outubro de 2026, após uma pausa iniciada em 2021, e adapta o mangá de "
-            },
-            {
-              "text": "Yuki Tabata",
-              "href": "https://animenew.com.br/tag/yuki-tabata/"
-            },
-            {
-              "text": ", publicado entre 2015 e 2026."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: GameRant",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "GameRant",
-              "href": "https://gamerant.com/black-clover-season-2-ending-episode-13-finale/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Black Clover confirma data do final da 2ª temporada.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Black Clover confirma data do final da 2ª temporada",
-              "href": "https://animenew.com.br/black-clover-2-temporada-final-episodio-13/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T00:06:59.000Z",
-      "updatedAt": "2026-12-23T00:06:59.000Z",
-      "expiresAt": "2026-12-30T00:06:59.000Z",
-      "category": "Episódios",
-      "eventType": "EPISODE",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/black-clover-2-temporada-final-episodio-13",
-          "publishedAt": "2026-12-23T00:06:59.000Z",
-          "author": "AnimeNew"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 249,
-      "qualityScore": 0.831,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
         "sourcePagesRead": 0
       }
     },
@@ -8743,284 +10093,6 @@
         "facts": 0,
         "sections": 0,
         "blocks": 10,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-f13cea66",
-      "slug": "digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027-jbox-f13cea66",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Digimon Story Time Stranger: Nova expansão é anunciada para 2027",
-      "originalTitle": "Digimon Story Time Stranger: Nova expansão é anunciada para 2027",
-      "summary": "A Bandai Namco Entertainment divulgou um novo trailer de Digimon Story Time Stranger, apresentando a história da expansão de conteúdo adicional A Hero’s Eternal Legacy. O lançamento da DLC está previsto para 2027 e contará com mais de 50 Digimons adicionais, além de um salto temporal de três anos na narrativa.",
-      "author": "Igor Lunei",
-      "tags": [
-        "Games",
-        "Digimon Story Time Stranger: A Hero's Eternal Legacy",
-        "Digimon Story: Time Stranger",
-        "dlc de Digimon Story Time Stranger"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/16/digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/16/digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-story-time-stranger-destacada.jpg",
-      "mediaQuery": "Digimon Story Time Stranger: Nova expansão é anunciada para 2027",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/ZZPt34BFNOQ"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "A Bandai Namco Entertainment divulgou um novo trailer de Digimon Story Time Stranger, apresentando a história da expansão de conteúdo adicional A Hero’s Eternal Legacy. O lançamento da DLC está previsto para 2027 e contará com mais de 50 Digimons adicionais, além de um salto temporal de três anos na narrativa.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "Bandai Namco Entertainment",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " divulgou um novo trailer de "
-            },
-            {
-              "text": "Digimon Story Time Stranger",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", apresentando a história da expansão de conteúdo adicional "
-            },
-            {
-              "text": "A Hero’s Eternal Legacy",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ". O lançamento da DLC está previsto para "
-            },
-            {
-              "text": "2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e contará com mais de 50 Digimons adicionais, além de um salto temporal de três anos na narrativa."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Confira:",
-          "runs": [
-            {
-              "text": "Confira:"
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=ZZPt34BFNOQ",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/ZZPt34BFNOQ"
-        },
-        {
-          "type": "paragraph",
-          "text": "No início deste mês, o jogo também foi escolhido como um dos vencedores da categoria Partner Award no PlayStation Partner Awards 2026.",
-          "runs": [
-            {
-              "text": "No início deste mês, o jogo também foi escolhido como um dos vencedores da categoria "
-            },
-            {
-              "text": "Partner Award",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " no "
-            },
-            {
-              "text": "PlayStation Partner Awards 2026",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Digimon Story Time Stranger foi lançado originalmente em outubro de 2025 para PlayStation 5, Xbox Series X|S e PC, via Steam. Em 10 de julho desse ano, o título também chegou ao Nintendo Switch e ao Nintendo Switch 2. A versão para o novo console da Nintendo conta com gráficos aprimorados e dois modos de exibição: desempenho e qualidade.",
-          "runs": [
-            {
-              "text": "Digimon Story Time Stranger",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " foi lançado originalmente em outubro de 2025 para PlayStation 5, Xbox Series X|S e PC, via Steam. Em 10 de julho desse ano, o título também chegou ao Nintendo Switch e ao Nintendo Switch 2. A versão para o novo console da Nintendo conta com gráficos aprimorados e dois modos de exibição: desempenho e qualidade."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A primeira expansão do passe de temporada, Additional Digimon & Episode Pack 1: Alternate Dimension, foi lançada em 8 de dezembro de 2025 e adicionou novos conteúdos à história, além de rotas de digivolução para Digimons Mega. Posteriormente, foram lançados outros dois pacotes de episódios: Additional Digimon & Episode Pack 2: GAKU-RAN, em 21 de janeiro de 2026, e Additional Digimon & Episode Pack 3: Anti-ParadoX, 11 de março de 2026.",
-          "runs": [
-            {
-              "text": "A primeira expansão do passe de temporada, "
-            },
-            {
-              "text": "Additional Digimon & Episode Pack 1: Alternate Dimension",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", foi lançada em 8 de dezembro de 2025 e adicionou novos conteúdos à história, além de rotas de digivolução para Digimons Mega. Posteriormente, foram lançados outros dois pacotes de episódios: "
-            },
-            {
-              "text": "Additional Digimon & Episode Pack 2: GAKU-RAN",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", em 21 de janeiro de 2026, e "
-            },
-            {
-              "text": "Additional Digimon & Episode Pack 3: Anti-ParadoX",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", 11 de março de 2026."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Canal da Bandai Namco Entertainment America no YouTube",
-          "runs": [
-            {
-              "text": "Fonte: ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Canal da Bandai Namco Entertainment America no YouTube",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.youtube.com/watch?v=ZZPt34BFNOQ"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-16T16:10:02.000Z",
-      "updatedAt": "2026-12-16T16:11:27.000Z",
-      "expiresAt": "2026-12-23T16:10:02.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/16/digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027",
-          "publishedAt": "2026-12-16T16:10:02.000Z",
-          "author": "Igor Lunei"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 230,
-      "qualityScore": 0.907,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 9,
         "sourceCount": 1,
         "ingestMode": "wp-rest",
         "contentMode": "full",
