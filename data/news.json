@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:21:44.604Z",
+  "generatedAt": "2026-12-23T23:46:49.539Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,1134 @@
   ],
   "stats": {
     "collected": 44,
-    "grouped": 25,
-    "published": 25,
-    "newStories": 25,
-    "fullArticles": 25,
+    "grouped": 24,
+    "published": 24,
+    "newStories": 24,
+    "fullArticles": 24,
     "previewArticles": 0,
-    "avgWords": 365,
-    "withHeroImage": 22,
-    "withOrderedMedia": 22,
+    "avgWords": 348,
+    "withHeroImage": 21,
+    "withOrderedMedia": 21,
     "skippedTranslation": 0,
-    "skippedQuality": 16,
-    "durationMs": 16702
+    "skippedQuality": 17,
+    "durationMs": 9148
   },
   "items": [
+    {
+      "id": "animenew-38863e0b",
+      "slug": "isshiki-san-novo-trailer-revela-tema-de-encerramento-animenew-38863e0b",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Isshiki-san: Novo trailer revela tema de encerramento",
+      "originalTitle": "Isshiki-san: Novo trailer revela tema de encerramento",
+      "summary": "O novo trailer de Isshiki-san saiu nesta quarta-feira (23) e apresenta a música de encerramento do anime. O vídeo também confirma mais um nome no elenco. Isshiki-san Wants to Know About Love estreia em 7 de janeiro de 2027 no Japão.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Asaka",
+        "Isshiki-san wa Koi o Shiritai",
+        "Isshiki-san Wants to Know About Love"
+      ],
+      "url": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento",
+      "sourceUrl": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/isshiki-san-visual-vestido-de-noiva.webp",
+      "mediaQuery": "Isshiki-san: Novo trailer revela tema de encerramento",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/isshiki-san-visual-vestido-de-noiva.webp",
+          "alt": "Rinna de noiva em visual do anime do novo trailer de Isshiki-san",
+          "caption": "©あららぎあゆね/KADOKAWA/一式さん製作委員会"
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Isshiki-san-tema-encerramento.webp",
+          "alt": "Isshiki-san tema encerramento",
+          "caption": "© あららぎあゆね/KADOKAWA/一式さん製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/NzKObqtSoKs"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O novo trailer de Isshiki-san saiu nesta quarta-feira (23) e apresenta a música de encerramento do anime. O vídeo também confirma mais um nome no elenco. Isshiki-san Wants to Know About Love estreia em 7 de janeiro de 2027 no Japão.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "novo trailer de Isshiki-san",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " saiu nesta quarta-feira (23) e apresenta a música de encerramento do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": ". O vídeo também confirma mais um nome no elenco. "
+            },
+            {
+              "text": "Isshiki-san Wants to Know About Love",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " estreia em 7 de janeiro de 2027 no Japão."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Enako canta abertura e entra no elenco de Isshiki-san",
+              "runs": [
+                {
+                  "text": "Enako canta abertura e entra no elenco de Isshiki-san",
+                  "href": "https://animenew.com.br/isshiki-san-wants-to-know-about-love-enako"
+                }
+              ]
+            },
+            {
+              "text": "Isshiki-san revela novos personagens do anime",
+              "runs": [
+                {
+                  "text": "Isshiki-san revela novos personagens do anime",
+                  "href": "https://animenew.com.br/isshiki-san-anime-novos-personagens-2027"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=NzKObqtSoKs",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/NzKObqtSoKs"
+        },
+        {
+          "type": "paragraph",
+          "text": "A cantora Asaka interpreta o encerramento, “Koi no DING♡DONG”. A faixa chega às plataformas digitais em 8 de janeiro, e o CD sai em 17 de fevereiro. Já a abertura, “Gō Yoku Koi o Seisu!?”, fica por conta de Enako.",
+          "runs": [
+            {
+              "text": "A cantora "
+            },
+            {
+              "text": "Asaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " interpreta o encerramento, “Koi no DING♡DONG”. A faixa chega às plataformas digitais em 8 de janeiro, e o CD sai em 17 de fevereiro. Já a abertura, “Gō Yoku Koi o Seisu!?”, fica por conta de Enako."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/isshiki-san-visual-vestido-de-noiva.webp",
+          "alt": "Rinna de noiva em visual do anime do novo trailer de Isshiki-san",
+          "caption": "©あららぎあゆね/KADOKAWA/一式さん製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "O que mostra o novo trailer de Isshiki-san",
+          "runs": [
+            {
+              "text": "O que mostra o novo trailer de Isshiki-san"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Makoto Yasumura entra no elenco como Teiichi Moriya, superintendente da Polícia Metropolitana. Ele se junta a Riko Akechi, voz de Rinna, e a Shūichirō Umeda, que interpreta Meishi.",
+          "runs": [
+            {
+              "text": "Makoto Yasumura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " entra no elenco como "
+            },
+            {
+              "text": "Teiichi Moriya",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", superintendente da Polícia Metropolitana. Ele se junta a "
+            },
+            {
+              "text": "Riko Akechi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", voz de Rinna, e a "
+            },
+            {
+              "text": "Shūichirō Umeda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que interpreta Meishi."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Isshiki-san-tema-encerramento.webp",
+          "alt": "Isshiki-san tema encerramento",
+          "caption": "© あららぎあゆね/KADOKAWA/一式さん製作委員会"
+        },
+        {
+          "type": "paragraph",
+          "text": "A exibição começa às 21h30 no canal AT-X (9h30 de Brasília). Em seguida, o anime passa por Kansai TV, Tokyo MX e BS11.",
+          "runs": [
+            {
+              "text": "A exibição começa às 21h30 no canal AT-X (9h30 de Brasília). Em seguida, o anime passa por Kansai TV, Tokyo MX e BS11."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Isshiki-san Wants to Know About Love",
+          "runs": [
+            {
+              "text": "História de Isshiki-san Wants to Know About Love"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Rinna Milford Isshiki é uma policial de elite que entrou na corporação aos 17 anos, mas nunca se apaixonou. Então ela conhece Meishi Rokutanda, um detetive gentil e atrapalhado. Inexperientes no amor, os dois formam uma espécie de casal para descobrir como funciona o romance.",
+          "runs": [
+            {
+              "text": "Rinna Milford Isshiki é uma policial de elite que entrou na corporação aos 17 anos, mas nunca se apaixonou. Então ela conhece Meishi Rokutanda, um detetive gentil e atrapalhado. Inexperientes no amor, os dois formam uma espécie de casal para descobrir como funciona o romance.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kazuya Komai dirige a série no estúdio Sakura Create. O mangá de Ayune Araragi sai na revista Monthly Shōnen Ace, da Kadokawa, desde 2020.",
+          "runs": [
+            {
+              "text": "Kazuya Komai dirige a série no estúdio "
+            },
+            {
+              "text": "Sakura Create",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " de Ayune Araragi sai na revista "
+            },
+            {
+              "text": "Monthly Shōnen Ace",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da "
+            },
+            {
+              "text": "Kadokawa",
+              "href": "https://animenew.com.br/tag/kadokawa"
+            },
+            {
+              "text": ", desde 2020."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://isshikisan-anime.com/"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Isshiki-san: Novo trailer revela tema de encerramento.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Isshiki-san: Novo trailer revela tema de encerramento",
+              "href": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T21:06:36.000Z",
+      "updatedAt": "2026-12-23T21:06:36.000Z",
+      "expiresAt": "2026-12-30T21:06:36.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento",
+          "publishedAt": "2026-12-23T21:06:36.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 258,
+      "qualityScore": 0.976,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 14,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-e7d67835",
+      "slug": "one-piece-oda-confirma-que-arco-elbaf-esta-no-fim-animenew-e7d67835",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "One Piece: Oda confirma que arco Elbaf está no fim",
+      "originalTitle": "One Piece: Oda confirma que arco Elbaf está no fim",
+      "summary": "O arco Elbaf de One Piece está perto do fim. Eiichiro Oda fez a revelação em sua carta anual aos fãs, lida no domingo (20) durante a Jump Festa 2027, em Chiba, no Japão.",
+      "author": "AnimeNew",
+      "tags": [
+        "Mangás",
+        "Notícias",
+        "Eiichiro Oda",
+        "One Piece",
+        "Weekly Shonen Jump"
+      ],
+      "url": "https://animenew.com.br/one-piece-oda-arco-elbaf-fim",
+      "sourceUrl": "https://animenew.com.br/one-piece-oda-arco-elbaf-fim",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-116.webp",
+      "mediaQuery": "One Piece: Oda confirma que arco Elbaf está no fim",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-116.webp",
+          "alt": "116 do mangá",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O arco Elbaf de One Piece está perto do fim. Eiichiro Oda fez a revelação em sua carta anual aos fãs, lida no domingo (20) durante a Jump Festa 2027, em Chiba, no Japão.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "arco Elbaf",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "One Piece",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " está perto do fim. "
+            },
+            {
+              "text": "Eiichiro Oda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " fez a revelação em sua carta anual aos fãs, lida no domingo (20) durante a "
+            },
+            {
+              "text": "Jump Festa 2027",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", em Chiba, no Japão."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "One Piece Film God Valley ganha data de lançamento",
+              "runs": [
+                {
+                  "text": "One Piece Film God Valley ganha data de lançamento",
+                  "href": "https://animenew.com.br/one-piece-film-god-valley-estreia-2027"
+                }
+              ]
+            },
+            {
+              "text": "Netflix anuncia remake de One Piece para fevereiro de 2027",
+              "runs": [
+                {
+                  "text": "Netflix anuncia remake de One Piece para fevereiro de 2027",
+                  "href": "https://animenew.com.br/one-piece-remake-estreia-2027-netflix"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Segundo o autor, a saída de Elbaf marca o início dos acontecimentos finais que ele planeja desde o começo da publicação. Oda não informou quando o mangá termina nem quantos capítulos restam. A mensagem foi lida por Mayumi Tanaka, voz de Luffy no anime.",
+          "runs": [
+            {
+              "text": "Segundo o autor, a saída de Elbaf marca o início dos acontecimentos finais que ele planeja desde o começo da publicação. Oda não informou quando o "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " termina nem quantos capítulos restam. A mensagem foi lida por "
+            },
+            {
+              "text": "Mayumi Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", voz de Luffy no anime."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-116.webp",
+          "alt": "116 do mangá"
+        },
+        {
+          "type": "heading",
+          "text": "Franquia completa 30 anos em 2027",
+          "runs": [
+            {
+              "text": "Franquia completa 30 anos em 2027"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A nova etapa coincide com o aniversário de três décadas da série, lançada em julho de 1997 na revista Weekly Shonen Jump. A Netflix estreia em 4 de fevereiro o remake The One Piece, que reconta a história desde o East Blue.",
+          "runs": [
+            {
+              "text": "A nova etapa coincide com o aniversário de três décadas da série, lançada em julho de 1997 na revista "
+            },
+            {
+              "text": "Weekly Shonen Jump",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". A "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " estreia em 4 de fevereiro o remake The One Piece, que reconta a história desde o East Blue."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Já o filme One Piece Film God Valley chega aos cinemas japoneses em 6 de agosto de 2027. Outro longa, One Piece Film Baad, está previsto para 2029, quando o anime completa 30 anos.",
+          "runs": [
+            {
+              "text": "Já o filme One Piece Film God Valley chega aos cinemas japoneses em 6 de agosto de 2027. Outro longa, One Piece Film Baad, está previsto para 2029, quando o anime completa 30 anos."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de One Piece",
+          "runs": [
+            {
+              "text": "História de One Piece"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Monkey D. Luffy, um jovem com corpo de borracha, sai ao mar para encontrar o tesouro One Piece e se tornar o Rei dos Piratas. Ao lado dos Chapéus de Palha, ele percorre a Grand Line e chega a Elbaf, a terra dos gigantes.",
+          "runs": [
+            {
+              "text": "Monkey D. Luffy, um jovem com corpo de borracha, sai ao mar para encontrar o tesouro One Piece e se tornar o Rei dos Piratas. Ao lado dos Chapéus de Palha, ele percorre a Grand Line e chega a Elbaf, a terra dos gigantes.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261220dog00m200033000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em One Piece: Oda confirma que arco Elbaf está no fim.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "One Piece: Oda confirma que arco Elbaf está no fim",
+              "href": "https://animenew.com.br/one-piece-oda-arco-elbaf-fim/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T20:55:50.000Z",
+      "updatedAt": "2026-12-23T20:55:50.000Z",
+      "expiresAt": "2026-12-30T20:55:50.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/one-piece-oda-arco-elbaf-fim",
+          "publishedAt": "2026-12-23T20:55:50.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 252,
+      "qualityScore": 0.972,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-a69bcec4",
+      "slug": "a-returner-s-magic-should-be-special-tera-3-temporada-animenew-a69bcec4",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "A Returner’s Magic Should Be Special terá 3ª temporada",
+      "originalTitle": "A Returner’s Magic Should Be Special terá 3ª temporada",
+      "summary": "O anime A Returner’s Magic Should Be Special terá uma terceira temporada. A confirmação saiu na madrugada desta quinta-feira (24), no Japão, após a exibição do episódio que encerrou a segunda fase no bloco +Ultra, da Fuji TV.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "A Returner's Magic Should Be Special",
+        "Kikansha no Mahō wa Tokubetsu Desu",
+        "WEBTOON"
+      ],
+      "url": "https://animenew.com.br/a-returners-magic-should-be-special-3-temporada",
+      "sourceUrl": "https://animenew.com.br/a-returners-magic-should-be-special-3-temporada",
+      "image": "",
+      "mediaQuery": "A Returner’s Magic Should Be Special terá 3ª temporada",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/A_JrD4LzabQ"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime A Returner’s Magic Should Be Special terá uma terceira temporada. A confirmação saiu na madrugada desta quinta-feira (24), no Japão, após a exibição do episódio que encerrou a segunda fase no bloco +Ultra, da Fuji TV.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "A Returner’s Magic Should Be Special",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " terá uma terceira temporada. A confirmação saiu na madrugada desta quinta-feira (24), no Japão, após a exibição do episódio que encerrou a segunda fase no bloco +Ultra, da Fuji TV."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "A Returner’s Magic Should Be Special confirma estreia da 2ª temporada",
+              "runs": [
+                {
+                  "text": "A Returner’s Magic Should Be Special confirma estreia da 2ª temporada",
+                  "href": "https://animenew.com.br/a-returners-magic-should-be-special-2-temporada"
+                }
+              ]
+            },
+            {
+              "text": "Crunchyroll revela calendário de animes do outono de 2026",
+              "runs": [
+                {
+                  "text": "Crunchyroll revela calendário de animes do outono de 2026",
+                  "href": "https://animenew.com.br/animes-outono-2026-crunchyroll-calendario"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção publicou uma ilustração de agradecimento ao público e um vídeo com mensagens dos quatro dubladores principais.",
+          "runs": [
+            {
+              "text": "A produção publicou uma ilustração de agradecimento ao público e um vídeo com mensagens dos quatro dubladores principais."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=A_JrD4LzabQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/A_JrD4LzabQ"
+        },
+        {
+          "type": "heading",
+          "text": "Elenco comemora a continuação",
+          "runs": [
+            {
+              "text": "Elenco comemora a continuação"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Takuma Terashima, voz de Desir, contou que o elenco sempre torcia por uma sequência ao fim de cada temporada. Sayumi Suzushiro, intérprete de Romantica, agradeceu aos fãs e destacou a evolução dos personagens. Natsumi Fujiwara e Asami Seto, que dublam Pram e Azest, também celebraram a notícia.",
+          "runs": [
+            {
+              "text": "Takuma Terashima",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", voz de Desir, contou que o elenco sempre torcia por uma sequência ao fim de cada temporada. "
+            },
+            {
+              "text": "Sayumi Suzushiro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", intérprete de Romantica, agradeceu aos fãs e destacou a evolução dos personagens. "
+            },
+            {
+              "text": "Natsumi Fujiwara",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e Asami Seto, que dublam Pram e Azest, também celebraram a notícia."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de A Returner’s Magic Should Be Special",
+          "runs": [
+            {
+              "text": "História de A Returner’s Magic Should Be Special"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Desir Herman e seus companheiros enfrentam o último inimigo do Mundo das Sombras, mas são derrotados, e o mundo acaba destruído. O mago então desperta treze anos no passado, no dia em que entra na Academia Hebrion. Com a nova chance, ele reúne os antigos aliados para mudar o futuro.",
+          "runs": [
+            {
+              "text": "Desir Herman e seus companheiros enfrentam o último inimigo do Mundo das Sombras, mas são derrotados, e o mundo acaba destruído. O mago então desperta treze anos no passado, no dia em que entra na Academia Hebrion. Com a nova chance, ele reúne os antigos aliados para mudar o futuro.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A obra nasceu como web novel de Usonan e ganhou um webtoon ilustrado por Wookjakga. A primeira temporada estreou em outubro de 2023, e a segunda, em outubro de 2026, com animação do estúdio Arvo Animation.",
+          "runs": [
+            {
+              "text": "A obra nasceu como web novel de "
+            },
+            {
+              "text": "Usonan",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e ganhou um webtoon ilustrado por Wookjakga. A primeira temporada estreou em outubro de 2023, e a segunda, em outubro de 2026, com animação do estúdio "
+            },
+            {
+              "text": "Arvo Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200058000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em A Returner’s Magic Should Be Special terá 3ª temporada.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "A Returner’s Magic Should Be Special terá 3ª temporada",
+              "href": "https://animenew.com.br/a-returners-magic-should-be-special-3-temporada/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T20:44:45.000Z",
+      "updatedAt": "2026-12-23T20:44:45.000Z",
+      "expiresAt": "2026-12-30T20:44:45.000Z",
+      "category": "Episódios",
+      "eventType": "EPISODE",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/a-returners-magic-should-be-special-3-temporada",
+          "publishedAt": "2026-12-23T20:44:45.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 245,
+      "qualityScore": 0.831,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-cf092b31",
+      "slug": "reincarnated-as-a-sword-tera-3-temporada-do-anime-animenew-cf092b31",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Reincarnated as a Sword terá 3ª temporada do anime",
+      "originalTitle": "Reincarnated as a Sword terá 3ª temporada do anime",
+      "summary": "A terceira temporada de Reincarnated as a Sword está confirmada. O anúncio veio logo após o episódio 12 da segunda temporada do anime, último da fase atual, exibido no Japão na programação desta quarta-feira (23).",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Isekai",
+        "Reincarnated as a Sword",
+        "Tensei Shitara Ken Deshita"
+      ],
+      "url": "https://animenew.com.br/reincarnated-as-a-sword-3-temporada",
+      "sourceUrl": "https://animenew.com.br/reincarnated-as-a-sword-3-temporada",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Reincarnated-as-a-Sword.webp",
+      "mediaQuery": "Reincarnated as a Sword terá 3ª temporada do anime",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Reincarnated-as-a-Sword.webp",
+          "alt": "Reincarnated as a Sword Terceira temporada",
+          "caption": "©棚架ユウ・るろお／マイクロマガジン社／転剣II製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/8iJoFdDer_Y"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A terceira temporada de Reincarnated as a Sword está confirmada. O anúncio veio logo após o episódio 12 da segunda temporada do anime, último da fase atual, exibido no Japão na programação desta quarta-feira (23).",
+          "runs": [
+            {
+              "text": "A terceira temporada de "
+            },
+            {
+              "text": "Reincarnated as a Sword",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " está confirmada. O anúncio veio logo após o episódio 12 da segunda temporada do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": ", último da fase atual, exibido no Japão na programação desta quarta-feira (23)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Reincarnated as a Sword 2 revela trailer e novos dubladores",
+              "runs": [
+                {
+                  "text": "Reincarnated as a Sword 2 revela trailer e novos dubladores",
+                  "href": "https://animenew.com.br/reincarnated-as-a-sword-2-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Os 30 melhores animes com protagonista overpower",
+              "runs": [
+                {
+                  "text": "Os 30 melhores animes com protagonista overpower",
+                  "href": "https://animenew.com.br/animes-onde-protagonista-e-overpower"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção divulgou um comercial e uma ilustração comemorativa. Na imagem, Fran e Mestre aparecem sob um céu estrelado, ao lado de uma figura misteriosa de roupas brancas, que segura um cajado e olha para trás.",
+          "runs": [
+            {
+              "text": "A produção divulgou um comercial e uma ilustração comemorativa. Na imagem, Fran e Mestre aparecem sob um céu estrelado, ao lado de uma figura misteriosa de roupas brancas, que segura um cajado e olha para trás."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=8iJoFdDer_Y",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/8iJoFdDer_Y"
+        },
+        {
+          "type": "paragraph",
+          "text": "A identidade da personagem não foi revelada, mas sua presença indica novos rumos para a história. A equipe também não informou a data de estreia nem o estúdio responsável pelos próximos episódios.",
+          "runs": [
+            {
+              "text": "A identidade da personagem não foi revelada, mas sua presença indica novos rumos para a história. A equipe também não informou a data de estreia nem o estúdio responsável pelos próximos episódios."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Reincarnated-as-a-Sword.webp",
+          "alt": "Reincarnated as a Sword Terceira temporada",
+          "caption": "©棚架ユウ・るろお／マイクロマガジン社／転剣II製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "História de Reincarnated as a Sword",
+          "runs": [
+            {
+              "text": "História de Reincarnated as a Sword"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Um homem morre e renasce em um mundo de fantasia como uma espada inteligente. Lá, ele encontra Fran, uma garota da tribo dos gatos negros, que passa a empunhá-lo e a chamá-lo de Mestre. Juntos, os dois viajam como aventureiros e enfrentam monstros para ficarem mais fortes.",
+          "runs": [
+            {
+              "text": "Um homem morre e renasce em um mundo de fantasia como uma espada inteligente. Lá, ele encontra Fran, uma garota da tribo dos gatos negros, que passa a empunhá-lo e a chamá-lo de Mestre. Juntos, os dois viajam como aventureiros e enfrentam monstros para ficarem mais fortes.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Anime estreou em 2022",
+          "runs": [
+            {
+              "text": "Anime estreou em 2022"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A primeira temporada foi ao ar entre outubro e dezembro de 2022, e a segunda começou em outubro de 2026, com animação do estúdio C2C. Shinichiro Miki dubla Mestre, enquanto Ai Kakuma interpreta Fran. A obra adapta a light novel de Yuu Tanaka, ilustrada por Llo e publicada pela Micro Magazine.",
+          "runs": [
+            {
+              "text": "A primeira temporada foi ao ar entre outubro e dezembro de 2022, e a segunda começou em outubro de 2026, com animação do estúdio "
+            },
+            {
+              "text": "C2C",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Shinichiro Miki dubla Mestre, enquanto Ai Kakuma interpreta Fran. A obra adapta a "
+            },
+            {
+              "text": "light novel",
+              "href": "https://animenew.com.br/light-novel"
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "Yuu Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ilustrada por Llo e publicada pela Micro Magazine."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200061000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Reincarnated as a Sword terá 3ª temporada do anime.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Reincarnated as a Sword terá 3ª temporada do anime",
+              "href": "https://animenew.com.br/reincarnated-as-a-sword-3-temporada/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T20:37:34.000Z",
+      "updatedAt": "2026-12-23T20:37:34.000Z",
+      "expiresAt": "2026-12-30T20:37:34.000Z",
+      "category": "Episódios",
+      "eventType": "EPISODE",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/reincarnated-as-a-sword-3-temporada",
+          "publishedAt": "2026-12-23T20:37:34.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 253,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-6bd4b5ac",
       "slug": "politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal-jbox-6bd4b5ac",
@@ -1612,276 +2727,6 @@
       }
     },
     {
-      "id": "animenew-fa39afd1",
-      "slug": "filme-de-medalist-ganha-trailer-e-musica-tema-animenew-fa39afd1",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Filme de Medalist ganha trailer e música-tema",
-      "originalTitle": "Filme de Medalist ganha trailer e música-tema",
-      "summary": "O filme de Medalist ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em 19 de fevereiro de 2027, com música-tema de Tatsuya Kitani.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "ENGI",
-        "Medalist",
-        "Tatsuya Kitani"
-      ],
-      "url": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
-      "sourceUrl": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
-      "mediaQuery": "Filme de Medalist ganha trailer e música-tema",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
-          "alt": "Medalist",
-          "caption": "©つるまいかだ・講談社／メダリスト製作委員会"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/vZ4RVDnM6OI"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O filme de Medalist ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em 19 de fevereiro de 2027, com música-tema de Tatsuya Kitani.",
-          "runs": [
-            {
-              "text": "O filme de "
-            },
-            {
-              "text": "Medalist",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em "
-            },
-            {
-              "text": "19 de fevereiro de 2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com música-tema de "
-            },
-            {
-              "text": "Tatsuya Kitani",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Medalist ganha filme de anime com estreia em fevereiro",
-              "runs": [
-                {
-                  "text": "Medalist ganha filme de anime com estreia em fevereiro",
-                  "href": "https://animenew.com.br/medalist-filme-estreia-fevereiro"
-                }
-              ]
-            },
-            {
-              "text": "Medalist 2ª temporada revela abertura e novo elenco",
-              "runs": [
-                {
-                  "text": "Medalist 2ª temporada revela abertura e novo elenco",
-                  "href": "https://animenew.com.br/medalist-2-temporada-opening-elenco"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=vZ4RVDnM6OI",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/vZ4RVDnM6OI"
-        },
-        {
-          "type": "paragraph",
-          "text": "A canção “Yakan Hikou” foi escrita, composta e arranjada pelo cantor especialmente para a produção. Fã da obra, Kitani contou que ficou feliz com o convite, mas também sentiu muita pressão. Ele disse ter se inspirado na determinação de Inori e na confiança que o treinador Tsukasa deposita nela.",
-          "runs": [
-            {
-              "text": "A canção “Yakan Hikou” foi escrita, composta e arranjada pelo cantor especialmente para a produção. Fã da obra, Kitani contou que ficou feliz com o convite, mas também sentiu muita pressão. Ele disse ter se inspirado na determinação de Inori e na confiança que o treinador Tsukasa deposita nela."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
-          "alt": "Medalist",
-          "caption": "©つるまいかだ・講談社／メダリスト製作委員会"
-        },
-        {
-          "type": "paragraph",
-          "text": "Quem for às sessões entre 19 e 25 de fevereiro, no Japão, receberá um livreto com um mangá inédito de Tsurumaikada. A história mostra a patinadora Miku antes dos acontecimentos do filme.",
-          "runs": [
-            {
-              "text": "Quem for às sessões entre 19 e 25 de fevereiro, no Japão, receberá um livreto com um mangá inédito de "
-            },
-            {
-              "text": "Tsurumaikada",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". A história mostra a patinadora Miku antes dos acontecimentos do filme."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História do filme de Medalist",
-          "runs": [
-            {
-              "text": "História do filme de Medalist"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Inori começou a patinar mais tarde que as rivais e encontrou em Tsukasa um treinador disposto a apostar nela. Depois de vencer o torneio regional de Chubu, a dupla chega ao campeonato nacional de novatos do Japão. Lá, Inori enfrenta Hikaru, considerada um gênio da patinação, treinada pelo medalhista de ouro Jun Yodaka.",
-          "runs": [
-            {
-              "text": "Inori começou a patinar mais tarde que as rivais e encontrou em Tsukasa um treinador disposto a apostar nela. Depois de vencer o torneio regional de Chubu, a dupla chega ao campeonato nacional de novatos do Japão. Lá, Inori enfrenta Hikaru, considerada um gênio da patinação, treinada pelo medalhista de ouro Jun Yodaka.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Produção do estúdio ENGI",
-          "runs": [
-            {
-              "text": "Produção do estúdio ENGI"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Yasutaka Yamamoto dirige o anime no estúdio ENGI, com roteiro de Jukki Hanada e música de Yuki Hayashi. A ex-patinadora Akiko Suzuki assina as coreografias. O mangá é publicado na revista Afternoon, da Kodansha.",
-          "runs": [
-            {
-              "text": "Yasutaka Yamamoto",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dirige o "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " no estúdio ENGI, com roteiro de Jukki Hanada e música de Yuki Hayashi. A ex-patinadora Akiko Suzuki assina as coreografias. O mangá é publicado na revista "
-            },
-            {
-              "text": "Afternoon",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", da Kodansha."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Famitsu",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Famitsu",
-              "href": "https://www.famitsu.com/article/202612/98369"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Filme de Medalist ganha trailer e música-tema.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Filme de Medalist ganha trailer e música-tema",
-              "href": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T14:07:36.000Z",
-      "updatedAt": "2026-12-23T14:07:36.000Z",
-      "expiresAt": "2026-12-30T14:07:36.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
-          "publishedAt": "2026-12-23T14:07:36.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 248,
-      "qualityScore": 0.973,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 12,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
       "id": "animenew-dc0b7cfb",
       "slug": "sekiro-no-defeat-ganha-trailer-e-estreia-em-janeiro-animenew-dc0b7cfb",
       "source": "AnimeNew",
@@ -2972,925 +3817,6 @@
       }
     },
     {
-      "id": "animenew-d7a74a7f",
-      "slug": "tensei-slime-partes-4-e-5-ganham-previsao-de-estreia-animenew-d7a74a7f",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Tensei Slime: partes 4 e 5 ganham previsão de estreia",
-      "originalTitle": "Tensei Slime: partes 4 e 5 ganham previsão de estreia",
-      "summary": "As partes 4 e 5 de Tensei Slime já têm previsão de estreia no Japão. A produção confirmou nesta terça-feira (22) que a parte 3 da quarta temporada começa em julho de 2027, e a parte 4 vem logo em seguida. Já a parte 5 chega em abril de 2028. O anime também ganhou um visual com Rimuru e Yuuki.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Clayman Revenge",
-        "Isekai",
-        "Tensei shitara Slime Datta Ken"
-      ],
-      "url": "https://animenew.com.br/tensei-slime-partes-4-e-5-previsao-de-estreia",
-      "sourceUrl": "https://animenew.com.br/tensei-slime-partes-4-e-5-previsao-de-estreia",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Tensei-Slime.webp",
-      "mediaQuery": "Tensei Slime: partes 4 e 5 ganham previsão de estreia",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Tensei-Slime.webp",
-          "alt": "Tensei Slime",
-          "caption": "©川上泰樹・伏瀬・講談社／転スラ製作委員会"
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Clayman-Revenge.webp",
-          "alt": "Clayman Revenge",
-          "caption": "©カジカ航・伏瀬・講談社／クレイマンＲ製作委員会"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/ybBZKg8Mnk0"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "As partes 4 e 5 de Tensei Slime já têm previsão de estreia no Japão. A produção confirmou nesta terça-feira (22) que a parte 3 da quarta temporada começa em julho de 2027, e a parte 4 vem logo em seguida. Já a parte 5 chega em abril de 2028. O anime também ganhou um visual com Rimuru e Yuuki.",
-          "runs": [
-            {
-              "text": "As "
-            },
-            {
-              "text": "partes 4 e 5 de Tensei Slime",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " já têm previsão de estreia no Japão. A produção confirmou nesta terça-feira (22) que a parte 3 da quarta temporada começa em julho de 2027, e a parte 4 vem logo em seguida. Já a parte 5 chega em abril de 2028. O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " também ganhou um visual com "
-            },
-            {
-              "text": "Rimuru",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Yuuki",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Tensei Slime revela novo visual e músicas da Parte 2 da 4ª temporada",
-              "runs": [
-                {
-                  "text": "Tensei Slime revela novo visual e músicas da Parte 2 da 4ª temporada",
-                  "href": "https://animenew.com.br/tensei-slime-4-temporada-parte-2-video-visual"
-                }
-              ]
-            },
-            {
-              "text": "Conheça os 10 Lordes Demônios de Tensei Shitara Slime",
-              "runs": [
-                {
-                  "text": "Conheça os 10 Lordes Demônios de Tensei Shitara Slime",
-                  "href": "https://animenew.com.br/conheca-os-10-lordes-demonios-de-tensei-shitara-slime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Tensei-Slime.webp",
-          "alt": "Tensei Slime",
-          "caption": "©川上泰樹・伏瀬・講談社／転スラ製作委員会"
-        },
-        {
-          "type": "heading",
-          "text": "Clayman Revenge ganha primeiro trailer",
-          "runs": [
-            {
-              "text": "Clayman Revenge ganha primeiro trailer"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Antes disso, os fãs verão o spin-off Clayman Revenge, que estreia em abril de 2027. O anime recebeu o primeiro trailer, além de uma imagem promocional.",
-          "runs": [
-            {
-              "text": "Antes disso, os fãs verão o spin-off "
-            },
-            {
-              "text": "Clayman Revenge",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", que estreia em abril de 2027. O anime recebeu o primeiro trailer, além de uma imagem promocional."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=ybBZKg8Mnk0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/ybBZKg8Mnk0"
-        },
-        {
-          "type": "paragraph",
-          "text": "Takehito Koyasu volta ao papel de Clayman, enquanto Kazuya Nakai dubla Laplace. O elenco ainda traz Aki Toyosaki como Eva e Rina Hidaka como Milim. O estúdio 8-Bit, o mesmo da série principal, cuida da animação.",
-          "runs": [
-            {
-              "text": "Takehito Koyasu",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " volta ao papel de "
-            },
-            {
-              "text": "Clayman",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", enquanto "
-            },
-            {
-              "text": "Kazuya Nakai",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dubla "
-            },
-            {
-              "text": "Laplace",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". O elenco ainda traz "
-            },
-            {
-              "text": "Aki Toyosaki",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " como "
-            },
-            {
-              "text": "Eva",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Rina Hidaka",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " como "
-            },
-            {
-              "text": "Milim",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". O estúdio "
-            },
-            {
-              "text": "8-Bit",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", o mesmo da série principal, cuida da animação."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Clayman-Revenge.webp",
-          "alt": "Clayman Revenge",
-          "caption": "©カジカ航・伏瀬・講談社／クレイマンＲ製作委員会"
-        },
-        {
-          "type": "paragraph",
-          "text": "Derrotado por Rimuru, o lorde demônio Clayman recebe a chance de recomeçar a própria vida.",
-          "runs": [
-            {
-              "text": "Derrotado por Rimuru, o lorde demônio Clayman recebe a chance de recomeçar a própria vida.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História de Tensei Slime nas partes 3 e 4",
-          "runs": [
-            {
-              "text": "História de Tensei Slime nas partes 3 e 4"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Após a batalha contra o clã Rozzo e o despertar de Chloe, Tempest vive um breve período de paz. Porém, uma nova ameaça surge no Império do Oriente, uma potência econômica e militar. Dentro dele, o grupo de Yuuki trama para realizar suas próprias ambições.",
-          "runs": [
-            {
-              "text": "Após a batalha contra o clã Rozzo e o despertar de Chloe, Tempest vive um breve período de paz. Porém, uma nova ameaça surge no Império do Oriente, uma potência econômica e militar. Dentro dele, o grupo de Yuuki trama para realizar suas próprias ambições.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A franquia That Time I Got Reincarnated as a Slime adapta as light novels de Fuse.",
-          "runs": [
-            {
-              "text": "A franquia "
-            },
-            {
-              "text": "That Time I Got Reincarnated as a Slime",
-              "href": "https://animenew.com.br/tag/tensei-shitara-slime-datta-ken"
-            },
-            {
-              "text": " adapta as "
-            },
-            {
-              "text": "light novels",
-              "href": "https://animenew.com.br/light-novel"
-            },
-            {
-              "text": " de Fuse."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Mynavi News",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Mynavi News",
-              "href": "https://news.mynavi.jp/article/20261223-5589017/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Tensei Slime: partes 4 e 5 ganham previsão de estreia.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Tensei Slime: partes 4 e 5 ganham previsão de estreia",
-              "href": "https://animenew.com.br/tensei-slime-partes-4-e-5-previsao-de-estreia/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T03:20:04.000Z",
-      "updatedAt": "2026-12-23T03:20:04.000Z",
-      "expiresAt": "2026-12-30T03:20:04.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/tensei-slime-partes-4-e-5-previsao-de-estreia",
-          "publishedAt": "2026-12-23T03:20:04.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 261,
-      "qualityScore": 0.976,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 14,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 2,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-e4a6d141",
-      "slug": "suikoden-segunda-parte-ganha-data-de-lancamento-animenew-e4a6d141",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Suikoden: Segunda parte ganha data de lançamento",
-      "originalTitle": "Suikoden: Segunda parte ganha data de lançamento",
-      "summary": "A segunda parte da animação Suikoden estreia em 5 de janeiro de 2027 na televisão japonesa. A data foi confirmada nesta quarta-feira (23), junto com o quarto vídeo promocional do anime. A prévia também apresenta as novas músicas de abertura e encerramento.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Konami",
-        "Suikoden",
-        "Suikoden II"
-      ],
-      "url": "https://animenew.com.br/segunda-parte-de-suikoden-estreia-em-janeiro",
-      "sourceUrl": "https://animenew.com.br/segunda-parte-de-suikoden-estreia-em-janeiro",
-      "image": "",
-      "mediaQuery": "Suikoden: Segunda parte ganha data de lançamento",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/pSCc0XjPsl0"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/g8tTg0Vb5ys"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "A segunda parte da animação Suikoden estreia em 5 de janeiro de 2027 na televisão japonesa. A data foi confirmada nesta quarta-feira (23), junto com o quarto vídeo promocional do anime. A prévia também apresenta as novas músicas de abertura e encerramento.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "segunda parte da animação Suikoden",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " estreia em 5 de janeiro de 2027 na televisão japonesa. A data foi confirmada nesta quarta-feira (23), junto com o quarto vídeo promocional do "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": ". A prévia também apresenta as novas músicas de abertura e encerramento."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Anime de Suikoden ganha música de encerramento e data",
-              "runs": [
-                {
-                  "text": "Anime de Suikoden ganha música de encerramento e data",
-                  "href": "https://animenew.com.br/anime-de-suikoden-estreia-em-outubro"
-                }
-              ]
-            },
-            {
-              "text": "Anime Suikoden revela novos personagens e abertura oficial",
-              "runs": [
-                {
-                  "text": "Anime Suikoden revela novos personagens e abertura oficial",
-                  "href": "https://animenew.com.br/suikoden-the-anime-abertura-elenco-trailer"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=pSCc0XjPsl0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/pSCc0XjPsl0"
-        },
-        {
-          "type": "paragraph",
-          "text": "A nova abertura é “Yakusoku no Basho”, do FictionJunction, projeto solo da compositora Yuki Kajiura. Já o encerramento é “After the silence”, de Kōji Nakamura, com participação de Reini.",
-          "runs": [
-            {
-              "text": "A nova abertura é “Yakusoku no Basho”, do FictionJunction, projeto solo da compositora "
-            },
-            {
-              "text": "Yuki Kajiura",
-              "href": "https://animenew.com.br/tag/yuki-kajiura"
-            },
-            {
-              "text": ". Já o encerramento é “After the silence”, de Kōji Nakamura, com participação de Reini."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Episódio 12 encerrou a primeira parte",
-          "runs": [
-            {
-              "text": "Episódio 12 encerrou a primeira parte"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=g8tTg0Vb5ys",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/g8tTg0Vb5ys"
-        },
-        {
-          "type": "paragraph",
-          "text": "A primeira metade do anime terminou na terça-feira (22). O episódio 12 ganhou uma abertura especial, cantada por Ayumi Hinohara, a voz de Nanami.",
-          "runs": [
-            {
-              "text": "A primeira metade do anime terminou na terça-feira (22). O episódio 12 ganhou uma abertura especial, cantada por Ayumi Hinohara, a voz de Nanami."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Os episódios saem de graça no YouTube, com legendas em inglês, inclusive na América Latina. Além disso, a Crunchyroll exibe o anime desde novembro.",
-          "runs": [
-            {
-              "text": "Os episódios saem de graça no YouTube, com legendas em inglês, inclusive na América Latina. Além disso, a "
-            },
-            {
-              "text": "Crunchyroll",
-              "href": "https://animenew.com.br/tag/crunchyroll"
-            },
-            {
-              "text": " exibe o anime desde novembro."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História de Suikoden II",
-          "runs": [
-            {
-              "text": "História de Suikoden II"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Riliu e seu amigo Jowy fazem parte da Brigada Juvenil Unicórnio, que lutou na disputa entre o Reino de Highland e as Cidades-Estado de Jowston. Um acordo de paz encerrou os combates. Porém, sob essa calma passageira, uma nova guerra começa a se formar.",
-          "runs": [
-            {
-              "text": "Riliu e seu amigo Jowy fazem parte da Brigada Juvenil Unicórnio, que lutou na disputa entre o Reino de Highland e as Cidades-Estado de Jowston. Um acordo de paz encerrou os combates. Porém, sob essa calma passageira, uma nova guerra começa a se formar.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Yūzō Satō dirige a produção no KONAMI animation. A série adapta Suikoden II, game que a Konami lançou para PlayStation em 1998.",
-          "runs": [
-            {
-              "text": "Yūzō Satō dirige a produção no "
-            },
-            {
-              "text": "KONAMI animation",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". A série adapta "
-            },
-            {
-              "text": "Suikoden II",
-              "href": "https://animenew.com.br/tag/suikoden-ii"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "game",
-              "href": "https://animenew.com.br/games"
-            },
-            {
-              "text": " que a "
-            },
-            {
-              "text": "Konami",
-              "href": "https://animenew.com.br/tag/konami"
-            },
-            {
-              "text": " lançou para PlayStation em 1998."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site Oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site Oficial",
-              "href": "https://www.suikoden-anime.com/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Suikoden: Segunda parte ganha data de lançamento.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Suikoden: Segunda parte ganha data de lançamento",
-              "href": "https://animenew.com.br/segunda-parte-de-suikoden-estreia-em-janeiro/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T03:09:14.000Z",
-      "updatedAt": "2026-12-23T03:09:14.000Z",
-      "expiresAt": "2026-12-30T03:09:14.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/segunda-parte-de-suikoden-estreia-em-janeiro",
-          "publishedAt": "2026-12-23T03:09:14.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 234,
-      "qualityScore": 0.832,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 13,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 2,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-3e51b8d5",
-      "slug": "the-laid-off-cheat-granting-mage-tera-continuacao-animenew-3e51b8d5",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "The Laid-Off Cheat-Granting Mage terá continuação",
-      "originalTitle": "The Laid-Off Cheat-Granting Mage terá continuação",
-      "summary": "O anime The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life terá continuação. O anúncio saiu nesta quarta-feira (23), no Japão, logo após a exibição do episódio 12, que encerrou a primeira temporada.",
-      "author": "AnimeNew",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "P.A. Works",
-        "The Exiled Cheating Magician Enjoys",
-        "Tsuihou sareta Cheat Fuyo Magishishi"
-      ],
-      "url": "https://animenew.com.br/the-laid-off-cheat-granting-mage-continuacao",
-      "sourceUrl": "https://animenew.com.br/the-laid-off-cheat-granting-mage-continuacao",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Laid-Off-Cheat-Granting-Mage-segunda-temporada.webp",
-      "mediaQuery": "The Laid-Off Cheat-Granting Mage terá continuação",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Laid-Off-Cheat-Granting-Mage-segunda-temporada.webp",
-          "alt": "",
-          "caption": "©六志麻あさ・業務用餅・kisui・講談社／「チー付与」製作委員会"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/hvcWx-8RfDQ"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O anime The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life terá continuação. O anúncio saiu nesta quarta-feira (23), no Japão, logo após a exibição do episódio 12, que encerrou a primeira temporada.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " terá continuação. O anúncio saiu nesta quarta-feira (23), no Japão, logo após a exibição do episódio 12, que encerrou a primeira temporada."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Anime de The Laid-Off Mage ganha novo vídeo promocional",
-              "runs": [
-                {
-                  "text": "Anime de The Laid-Off Mage ganha novo vídeo promocional",
-                  "href": "https://animenew.com.br/the-laid-off-cheat-granting-mage-video-promocional"
-                }
-              ]
-            },
-            {
-              "text": "Tsuihou Sareta Cheat Fuyo ganha anime pelo estúdio P.A. Works",
-              "runs": [
-                {
-                  "text": "Tsuihou Sareta Cheat Fuyo ganha anime pelo estúdio P.A. Works",
-                  "href": "https://animenew.com.br/tsuihousareta-cheat-fuyo-ganha-anime-pelo-estudio-p-a-works"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A nova fase vai adaptar o arco Hangure, centrado em Hanbun e no grupo que ele lidera. Temidos na cidade, os integrantes deixaram a guilda Beast’s Fangs e mantêm forte lealdade entre si. O personagem é dublado por Nobuhiko Okamoto.",
-          "runs": [
-            {
-              "text": "A nova fase vai adaptar o "
-            },
-            {
-              "text": "arco Hangure",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", centrado em Hanbun e no grupo que ele lidera. Temidos na cidade, os integrantes deixaram a guilda Beast’s Fangs e mantêm forte lealdade entre si. O personagem é dublado por "
-            },
-            {
-              "text": "Nobuhiko Okamoto",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Laid-Off-Cheat-Granting-Mage-segunda-temporada.webp",
-          "caption": "©六志麻あさ・業務用餅・kisui・講談社／「チー付与」製作委員会"
-        },
-        {
-          "type": "paragraph",
-          "text": "Segundo Gyomuyomochi, responsável pelo mangá, esse é o trecho mais elogiado da obra. O diretor Shū Honma comemorou a notícia, mas admitiu certa apreensão com o tom mais pesado da história. A data de estreia ainda não foi divulgada.",
-          "runs": [
-            {
-              "text": "Segundo Gyomuyomochi, responsável pelo mangá, esse é o trecho mais elogiado da obra. O diretor Shū Honma comemorou a notícia, mas admitiu certa apreensão com o tom mais pesado da história. A data de estreia ainda não foi divulgada."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=hvcWx-8RfDQ",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/hvcWx-8RfDQ"
-        },
-        {
-          "type": "heading",
-          "text": "História de The Laid-Off Mage",
-          "runs": [
-            {
-              "text": "História de The Laid-Off Mage"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "O encantador Rein Garland é expulso de sua guilda depois de fortalecer todos os equipamentos do grupo. Ele então recupera os pontos de aprimoramento que havia aplicado nas armas, transfere tudo para seus próprios itens e recomeça a vida como aventureiro.",
-          "runs": [
-            {
-              "text": "O encantador Rein Garland é expulso de sua guilda depois de fortalecer todos os equipamentos do grupo. Ele então recupera os pontos de aprimoramento que havia aplicado nas armas, transfere tudo para seus próprios itens e recomeça a vida como aventureiro.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Anime tem produção da P.A. Works",
-          "runs": [
-            {
-              "text": "Anime tem produção da P.A. Works"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A primeira temporada estreou em outubro de 2026 na TV Tokyo, com animação do estúdio P.A. Works. Daiki Yamashita dubla o protagonista. A história nasceu como romance de Asa Rokushima no site Shōsetsuka ni Narō, e o mangá sai pela Kodansha, com 22 volumes lançados.",
-          "runs": [
-            {
-              "text": "A primeira temporada estreou em outubro de 2026 na TV Tokyo, com animação do estúdio "
-            },
-            {
-              "text": "P.A. Works",
-              "href": "https://animenew.com.br/tag/p-a-works"
-            },
-            {
-              "text": ". Daiki Yamashita dubla o protagonista. A história nasceu como romance de "
-            },
-            {
-              "text": "Asa Rokushima",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " no site Shōsetsuka ni Narō, e o mangá sai pela "
-            },
-            {
-              "text": "Kodansha",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com 22 volumes lançados."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Famitsu",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Famitsu",
-              "href": "https://www.famitsu.com/article/202612/98257"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Laid-Off Cheat-Granting Mage terá continuação.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "The Laid-Off Cheat-Granting Mage terá continuação",
-              "href": "https://animenew.com.br/the-laid-off-cheat-granting-mage-continuacao/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T02:10:00.000Z",
-      "updatedAt": "2026-12-23T02:10:00.000Z",
-      "expiresAt": "2026-12-30T02:10:00.000Z",
-      "category": "Episódios",
-      "eventType": "EPISODE",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/the-laid-off-cheat-granting-mage-continuacao",
-          "publishedAt": "2026-12-23T02:10:00.000Z",
-          "author": "AnimeNew"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 250,
-      "qualityScore": 0.973,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 12,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
       "id": "jbox-f794f51e",
       "slug": "my-hero-academia-tem-novo-filme-anunciado-jbox-f794f51e",
       "source": "JBox",
@@ -4159,899 +4085,6 @@
         "contentMode": "full",
         "mediaCount": 1,
         "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-998c207b",
-      "slug": "qual-anime-assistir-primeiro-8-opcoes-por-gosto-animenew-998c207b",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Qual anime assistir primeiro? 8 opções por gosto",
-      "originalTitle": "Qual anime assistir primeiro? 8 opções por gosto",
-      "summary": "Para decidir qual anime assistir primeiro, comece pelo que você já gosta de ver. Quem curte filme policial, comédia ou esporte encontra um equivalente na animação japonesa, e separamos oito opções por gosto.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Otaku",
-        "Guia de Animes",
-        "Melhores Animes",
-        "Sousou no Frieren",
-        "Spy × Family"
-      ],
-      "url": "https://animenew.com.br/qual-anime-assistir-primeiro",
-      "sourceUrl": "https://animenew.com.br/qual-anime-assistir-primeiro",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/spy-x-family-anime.webp",
-      "mediaQuery": "Qual anime assistir primeiro? 8 opções por gosto",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/spy-x-family-anime.webp",
-          "alt": "Yor, Bond, Anya e Loid em Spy x Family",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/one-punch-man-anime.webp",
-          "alt": "Saitama em arte de One-Punch Man",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/haikyuu-anime.webp",
-          "alt": "Time do Karasuno em cena de Haikyu!!",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/horimiya-anime.webp",
-          "alt": "Hori e colegas de classe em Horimiya",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/frieren-beyond-journey-s-end-anime.webp",
-          "alt": "Stark, Frieren e Fern ao redor do fogo em Frieren",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/04/Anime-Pluto.webp",
-          "alt": "Atom em cena do anime Pluto",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2022/08/Cyberpunk-Edgerunners-ganha-novo-trailer-jpg.webp",
-          "alt": "David Martinez em arte de Cyberpunk: Edgerunners",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/07/Anime-Vinland-Saga-1.webp",
-          "alt": "Thorfinn diante de guerreiros em Vinland Saga",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Para decidir qual anime assistir primeiro, comece pelo que você já gosta de ver. Quem curte filme policial, comédia ou esporte encontra um equivalente na animação japonesa, e separamos oito opções por gosto.",
-          "runs": [
-            {
-              "text": "Para decidir "
-            },
-            {
-              "text": "qual anime assistir primeiro",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", comece pelo que você já gosta de ver. Quem curte filme policial, comédia ou esporte encontra um equivalente na animação japonesa, e separamos oito opções por gosto."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Os 20 melhores animes para iniciantes assistirem em 2026",
-              "runs": [
-                {
-                  "text": "Os 20 melhores animes para iniciantes assistirem em 2026",
-                  "href": "https://animenew.com.br/os-melhores-animes-de-todos-os-tempos-iniciante"
-                }
-              ]
-            },
-            {
-              "text": "Os 5 melhores sites para assistir animes online em 2026",
-              "runs": [
-                {
-                  "text": "Os 5 melhores sites para assistir animes online em 2026",
-                  "href": "https://animenew.com.br/5-plataformas-para-assistir-animes-online-com-qualidade"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A lista não é um ranking. Ela vai das séries mais leves às mais pesadas, e nenhuma exige conhecer outra obra. O número de episódios é o da primeira temporada, suficiente para saber se vale continuar.",
-          "runs": [
-            {
-              "text": "A lista não é um ranking. Ela vai das séries mais leves às mais pesadas, e nenhuma exige conhecer outra obra. O número de episódios é o da primeira temporada, suficiente para saber se vale continuar."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Qual anime assistir primeiro, de acordo com o seu gosto",
-          "runs": [
-            {
-              "text": "Qual anime assistir primeiro, de acordo com o seu gosto"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "heading",
-          "text": "Comédia em família: Spy x Family",
-          "runs": [
-            {
-              "text": "Comédia em família: Spy x Family"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/spy-x-family-anime.webp",
-          "alt": "Yor, Bond, Anya e Loid em Spy x Family"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2022 Estúdio: Wit Studio e CloverWorks Episódios: 12",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2022 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " Wit Studio e CloverWorks "
-            },
-            {
-              "text": "Episódios:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 12"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O espião Twilight precisa de uma família de fachada para cumprir uma missão. Ele adota Anya, que lê mentes, e se casa com Yor, uma assassina profissional. Só a menina sabe o segredo de todos.",
-          "runs": [
-            {
-              "text": "O espião Twilight precisa de uma família de fachada para cumprir uma missão. Ele adota Anya, que lê mentes, e se casa com Yor, uma assassina profissional. Só a menina sabe o segredo de todos.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "As piadas nascem dessa troca de segredos, sem depender de referências da cultura otaku. É também a opção mais fácil para ver acompanhado. A quarta temporada estreia em outubro de 2027.",
-          "runs": [
-            {
-              "text": "As piadas nascem dessa troca de segredos, sem depender de referências da cultura otaku. É também a opção mais fácil para ver acompanhado. "
-            },
-            {
-              "text": "A quarta temporada",
-              "href": "https://animenew.com.br/spy-x-family-4-temporada-novo-filme-2027"
-            },
-            {
-              "text": " estreia em outubro de 2027."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Filmes de super-herói: One-Punch Man",
-          "runs": [
-            {
-              "text": "Filmes de super-herói: One-Punch Man"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/one-punch-man-anime.webp",
-          "alt": "Saitama em arte de One-Punch Man"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2015 Estúdio: Madhouse Episódios: 12",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2015 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Madhouse",
-              "href": "https://animenew.com.br/tag/madhouse"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Episódios:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 12"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Saitama treinou tanto que derrota qualquer inimigo com um soco. Sem adversário à altura, o herói convive com o tédio e com a falta de reconhecimento.",
-          "runs": [
-            {
-              "text": "Saitama treinou tanto que derrota qualquer inimigo com um soco. Sem adversário à altura, o herói convive com o tédio e com a falta de reconhecimento.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Quem conhece as regras do gênero entende a sátira na hora. A produção mudou para o J.C.Staff na segunda temporada, e a parte 2 da terceira chega em janeiro de 2027.",
-          "runs": [
-            {
-              "text": "Quem conhece as regras do gênero entende a sátira na hora. A produção mudou para o J.C.Staff na segunda temporada, e "
-            },
-            {
-              "text": "a parte 2 da terceira",
-              "href": "https://animenew.com.br/one-punch-man-3-parte-2-musica-encerramento"
-            },
-            {
-              "text": " chega em janeiro de 2027."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Esporte: Haikyu!!",
-          "runs": [
-            {
-              "text": "Esporte: Haikyu!!"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/haikyuu-anime.webp",
-          "alt": "Time do Karasuno em cena de Haikyu!!"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2014 Estúdio: Production I.G Episódios: 25",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2014 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Production I.G",
-              "href": "https://animenew.com.br/tag/production-i-g"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Episódios:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 25"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Shoyo Hinata é baixo para o vôlei, mas quer jogar como o atleta que viu na TV. No colégio Karasuno, precisa dividir a quadra com Kageyama, o levantador que o venceu no fundamental.",
-          "runs": [
-            {
-              "text": "Shoyo Hinata é baixo para o vôlei, mas quer jogar como o atleta que viu na TV. No colégio Karasuno, precisa dividir a quadra com Kageyama, o levantador que o venceu no fundamental.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "As regras aparecem durante os jogos, então não é preciso acompanhar vôlei. O anime adapta o mangá de Haruichi Furudate e tem um novo filme marcado para 4 de junho de 2027 no Japão.",
-          "runs": [
-            {
-              "text": "As regras aparecem durante os jogos, então não é preciso acompanhar vôlei. O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/tag/haikyuu"
-            },
-            {
-              "text": " adapta o mangá de Haruichi Furudate e tem um novo filme marcado para 4 de junho de 2027 no Japão."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Romance adolescente: Horimiya",
-          "runs": [
-            {
-              "text": "Romance adolescente: Horimiya"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/horimiya-anime.webp",
-          "alt": "Hori e colegas de classe em Horimiya"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2021 Estúdio: CloverWorks Episódios: 13",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2021 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "CloverWorks",
-              "href": "https://animenew.com.br/tag/cloverworks"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Episódios:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 13"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Na escola, Hori é popular e Miyamura passa despercebido. Fora dela, a garota cuida da casa e do irmão, e o colega esconde piercings e tatuagens. Um encontro por acaso aproxima os dois.",
-          "runs": [
-            {
-              "text": "Na escola, Hori é popular e Miyamura passa despercebido. Fora dela, a garota cuida da casa e do irmão, e o colega esconde piercings e tatuagens. Um encontro por acaso aproxima os dois.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O casal se entende cedo, e a série mostra o namoro em vez de adiar a declaração até o último episódio. Quem gostar pode seguir para The Missing Pieces, de 2023, com histórias do mangá que ficaram de fora.",
-          "runs": [
-            {
-              "text": "O casal se entende cedo, e a série mostra o namoro em vez de adiar a declaração até o último episódio. Quem gostar pode seguir para The Missing Pieces, de 2023, com histórias do mangá que ficaram de fora."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Fantasia medieval: Frieren",
-          "runs": [
-            {
-              "text": "Fantasia medieval: Frieren"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/frieren-beyond-journey-s-end-anime.webp",
-          "alt": "Stark, Frieren e Fern ao redor do fogo em Frieren"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2023 Estúdio: Madhouse Episódios: 28",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2023 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Madhouse",
-              "href": "https://animenew.com.br/tag/madhouse"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Episódios:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 28"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A elfa Frieren ajudou a derrotar o Rei Demônio e vive muito mais que os humanos. Décadas depois, a morte de um companheiro a faz perceber o quanto conhecia pouco os amigos.",
-          "runs": [
-            {
-              "text": "A elfa Frieren ajudou a derrotar o Rei Demônio e vive muito mais que os humanos. Décadas depois, a morte de um companheiro a faz perceber o quanto conhecia pouco os amigos.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A história começa onde outras fantasias terminam e tem ritmo calmo, com batalhas pontuais. Frieren combina com quem gosta de magos, elfos e viagens longas.",
-          "runs": [
-            {
-              "text": "A história começa onde outras fantasias terminam e tem ritmo calmo, com batalhas pontuais. "
-            },
-            {
-              "text": "Frieren",
-              "href": "https://animenew.com.br/tag/sousou-no-frieren"
-            },
-            {
-              "text": " combina com quem gosta de magos, elfos e viagens longas."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Suspense policial: Pluto",
-          "runs": [
-            {
-              "text": "Suspense policial: Pluto"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/04/Anime-Pluto.webp",
-          "alt": "Atom em cena do anime Pluto"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2023 Estúdio: Studio M2 Episódios: 8",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2023 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " Studio M2 "
-            },
-            {
-              "text": "Episódios:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 8"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O detetive Gesicht, um robô da Europol, investiga mortes de robôs e de humanos. O caso indica que ele próprio pode estar entre os alvos.",
-          "runs": [
-            {
-              "text": "O detetive Gesicht, um robô da Europol, investiga mortes de robôs e de humanos. O caso indica que ele próprio pode estar entre os alvos.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A minissérie da Netflix tem episódios de cerca de uma hora e história fechada. Naoki Urasawa, autor de Monster, recriou no mangá um arco de Astro Boy, de Osamu Tezuka, mas não é preciso conhecer o original.",
-          "runs": [
-            {
-              "text": "A minissérie da Netflix tem episódios de cerca de uma hora e história fechada. "
-            },
-            {
-              "text": "Naoki Urasawa",
-              "href": "https://animenew.com.br/tag/naoki-urasawa"
-            },
-            {
-              "text": ", autor de Monster, recriou no mangá um arco de Astro Boy, de Osamu Tezuka, mas não é preciso conhecer o original."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ficção científica e games: Cyberpunk: Edgerunners",
-          "runs": [
-            {
-              "text": "Ficção científica e games: Cyberpunk: Edgerunners"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2022/08/Cyberpunk-Edgerunners-ganha-novo-trailer-jpg.webp",
-          "alt": "David Martinez em arte de Cyberpunk: Edgerunners"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2022 Estúdio: Trigger Episódios: 10",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2022 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Trigger",
-              "href": "https://animenew.com.br/tag/trigger"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Episódios:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 10"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Em Night City, o estudante David Martinez perde o pouco que tinha e entra para um grupo de mercenários. Cada implante no corpo o deixa mais forte e mais perto do limite.",
-          "runs": [
-            {
-              "text": "Em Night City, o estudante David Martinez perde o pouco que tinha e entra para um grupo de mercenários. Cada implante no corpo o deixa mais forte e mais perto do limite.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O anime se passa no mundo do jogo Cyberpunk 2077, mas funciona para quem nunca jogou. Tem violência e nudez, e por isso é indicado para adultos. A Netflix também anunciou Edgerunners 2, com outra história e novos personagens.",
-          "runs": [
-            {
-              "text": "O anime se passa no mundo do jogo Cyberpunk 2077, mas funciona para quem nunca jogou. Tem violência e nudez, e por isso é indicado para adultos. A Netflix também anunciou "
-            },
-            {
-              "text": "Edgerunners 2",
-              "href": "https://animenew.com.br/cyberpunk-edgerunners-2-estreia-netflix"
-            },
-            {
-              "text": ", com outra história e novos personagens."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Drama histórico: Vinland Saga",
-          "runs": [
-            {
-              "text": "Drama histórico: Vinland Saga"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/07/Anime-Vinland-Saga-1.webp",
-          "alt": "Thorfinn diante de guerreiros em Vinland Saga"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2019 Estúdio: Wit Studio Episódios: 24",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2019 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Wit Studio",
-              "href": "https://animenew.com.br/tag/wit-studio"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Episódios:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 24"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Thorfinn cresce entre os vikings que mataram seu pai. Ele luta ao lado do líder do bando, Askeladd, à espera de um duelo para se vingar.",
-          "runs": [
-            {
-              "text": "Thorfinn cresce entre os vikings que mataram seu pai. Ele luta ao lado do líder do bando, Askeladd, à espera de um duelo para se vingar.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A guerra pela coroa inglesa, no século 11, serve de cenário, e a violência é constante. O mangá é de Makoto Yukimura. A segunda temporada, feita pelo MAPPA, troca as batalhas por um drama mais lento.",
-          "runs": [
-            {
-              "text": "A guerra pela coroa inglesa, no século 11, serve de cenário, e a violência é constante. O mangá é de "
-            },
-            {
-              "text": "Makoto Yukimura",
-              "href": "https://animenew.com.br/tag/makoto-yukimura"
-            },
-            {
-              "text": ". A segunda temporada, feita pelo MAPPA, troca as batalhas por um drama mais lento."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ainda na dúvida?",
-          "runs": [
-            {
-              "text": "Ainda na dúvida?"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Se nenhum gênero se destacar, vá de Spy x Family, que mistura ação e humor em 12 episódios. Com pouco tempo, Pluto é o que tem menos episódios, e há outras opções entre os animes curtos para maratonar.",
-          "runs": [
-            {
-              "text": "Se nenhum gênero se destacar, vá de Spy x Family, que mistura ação e humor em 12 episódios. Com pouco tempo, Pluto é o que tem menos episódios, e há outras opções entre os "
-            },
-            {
-              "text": "animes curtos para maratonar",
-              "href": "https://animenew.com.br/animes-curtos-para-maratonar-no-fim-de-semana"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Não gostou do escolhido? Troque de gênero antes de desistir. E se um amigo perguntar qual anime assistir primeiro, o que você indicaria?",
-          "runs": [
-            {
-              "text": "Não gostou do escolhido? Troque de gênero antes de desistir. E se um amigo perguntar qual anime assistir primeiro, o que você indicaria?"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: ScreenRant, AniList",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "ScreenRant",
-              "href": "https://screenrant.com/best-anime-for-beginners/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "AniList",
-              "href": "https://anilist.co/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Qual anime assistir primeiro? 8 opções por gosto.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Qual anime assistir primeiro? 8 opções por gosto",
-              "href": "https://animenew.com.br/qual-anime-assistir-primeiro/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T01:26:46.000Z",
-      "updatedAt": "2026-12-23T01:26:46.000Z",
-      "expiresAt": "2026-12-30T01:26:46.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/qual-anime-assistir-primeiro",
-          "publishedAt": "2026-12-23T01:26:46.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 4,
-      "wordCount": 785,
-      "qualityScore": 1,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 49,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 8,
-        "embedCount": 0,
         "sourcePagesRead": 0
       }
     },
@@ -7343,6 +6376,269 @@
         "contentMode": "full",
         "mediaCount": 5,
         "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-6659c16d",
+      "slug": "diarios-de-uma-apotecaria-retorno-da-3-temporada-ganha-data-jbox-6659c16d",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Diários de uma Apotecária: Retorno da 3ª temporada ganha data",
+      "originalTitle": "Diários de uma Apotecária: Retorno da 3ª temporada ganha data",
+      "summary": "Após o fim do mais recente episódio de Diários de uma Apotecária (Kusuriya no Hitorigoto), foi divulgado que a terceira temporada do animê retorna agora apenas no dia 2 de abril de 2027. A divisão em duas partes já estava confirmada anteriormente.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "3ª temporada de Apotecária",
+        "Diários de uma Apotecária",
+        "Kusuriya no Hitorigoto"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/18/diarios-de-uma-apotecaria-retorno-da-3a-temporada-ganha-data",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/18/diarios-de-uma-apotecaria-retorno-da-3a-temporada-ganha-data",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-3a-temporada-destacada.jpg",
+      "mediaQuery": "Diários de uma Apotecária: Retorno da 3ª temporada ganha data",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/xz4oxoJD0JQ"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Após o fim do mais recente episódio de Diários de uma Apotecária (Kusuriya no Hitorigoto), foi divulgado que a terceira temporada do animê retorna agora apenas no dia 2 de abril de 2027. A divisão em duas partes já estava confirmada anteriormente.",
+          "runs": [
+            {
+              "text": "Após o fim do mais recente episódio de "
+            },
+            {
+              "text": "Diários de uma Apotecária",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Kusuriya no Hitorigoto",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), foi divulgado que a terceira temporada do animê retorna agora apenas no dia "
+            },
+            {
+              "text": "2 de abril de 2027.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " A divisão em duas partes já estava confirmada anteriormente."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira a prévia divulgada:",
+          "runs": [
+            {
+              "text": "Confira a prévia divulgada:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=xz4oxoJD0JQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/xz4oxoJD0JQ"
+        },
+        {
+          "type": "paragraph",
+          "text": "A temporada atual de Apotecária foi iniciada no último dia 2 de outubro. A primeira parte contou ao todo com 12 episódios, que vão se somar a outros 12 na continuação que chega no ano que vem. Assim como as fases anteriores, a série foi exibida semanalmente na Crunchyroll, que continua lançando também a versão dublada.",
+          "runs": [
+            {
+              "text": "A temporada atual de "
+            },
+            {
+              "text": "Apotecária",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " foi iniciada no último dia 2 de outubro. A primeira parte contou ao todo com 12 episódios, que vão se somar a outros 12 na continuação que chega no ano que vem. Assim como as fases anteriores, a série foi exibida semanalmente na "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que continua lançando também a versão dublada."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na história da terceira temporada, Jinshi recebe uma mensagem apontando que a nação está prestes a sofrer por causa de um desastre iminente e começa a pedir a ajuda de Maomao para investigar a possível causa. Enquanto isso, uma sacerdotisa misteriosa surge e começa a espalhar sua influência no país como uma suposta criatura divina com poderes mágicos.",
+          "runs": [
+            {
+              "text": "Na história da terceira temporada, Jinshi recebe uma mensagem apontando que a nação está prestes a sofrer por causa de um desastre iminente e começa a pedir a ajuda de Maomao para investigar a possível causa. Enquanto isso, uma sacerdotisa misteriosa surge e começa a espalhar sua influência no país como uma suposta criatura divina com poderes mágicos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Apesar da pausa no animê, ainda teremos um gostinho de novidade da série antes da nova temporada. O filme Diários de uma Apotecária: O Tesouro da Falecida Dama chega aos cinemas brasileiros no dia 25 de março do ano que vem. O longa-metragem é uma história original escrita pela própria autora das light novels, Hyuganatsu.",
+          "runs": [
+            {
+              "text": "Apesar da pausa no animê, ainda teremos um gostinho de novidade da série antes da nova temporada. O filme "
+            },
+            {
+              "text": "Diários de uma Apotecária: O Tesouro da Falecida Dama",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "chega aos cinemas brasileiros no dia 25 de março do ano que vem",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/"
+            },
+            {
+              "text": ". O longa-metragem é uma história original escrita pela própria autora das light novels, "
+            },
+            {
+              "text": "Hyuganatsu",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: TOHO Animation (YouTube)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "TOHO Animation (YouTube)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://youtu.be/xz4oxoJD0JQ"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T20:03:35.000Z",
+      "updatedAt": "2026-12-18T20:05:17.000Z",
+      "expiresAt": "2026-12-25T20:03:35.000Z",
+      "category": "Episódios",
+      "eventType": "EPISODE",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/18/diarios-de-uma-apotecaria-retorno-da-3a-temporada-ganha-data",
+          "publishedAt": "2026-12-18T20:03:35.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 236,
+      "qualityScore": 0.907,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 9,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
         "sourcePagesRead": 0
       }
     },
@@ -9790,314 +9086,6 @@
         "contentMode": "full",
         "mediaCount": 1,
         "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-2059062a",
-      "slug": "kenshi-yonezu-lanca-clipe-de-harugatomori-musica-tema-do-filme-de-diarios-de-uma-apotecaria-jbox-2059062a",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Kenshi Yonezu lança clipe de “Harugatomori”, música tema do filme de ‘Diários de uma Apotecária’",
-      "originalTitle": "Kenshi Yonezu lança clipe de “Harugatomori”, música tema do filme de ‘Diários de uma Apotecária’",
-      "summary": "O cantor japonês Kenshi Yonezu divulgou nesta segunda-feira (14) o videoclipe de “Harugatomori” (“A Primavera se Ilumina”, em livre tradução), música-tema do filme The Apothecary Diaries: The Late Lady’s Treasure. A canção já vinha aparecendo em trailers do longa-metragem. O vídeo reúne cenas da animação.",
-      "author": "Igor Lunei",
-      "tags": [
-        "Anime",
-        "Cinema",
-        "Música",
-        "Diários de uma Apotecária",
-        "Diários de uma Apotecária: The Late Lady’s Treasure",
-        "filme de Diários de uma Apotecária",
-        "kenshi yonezu",
-        "The Apothecary Diaries: The Late Lady's Treasure"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/16/kenshi-yonezu-lanca-clipe-de-harugatomori-musica-tema-do-filme-de-diarios-de-uma-apotecaria",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/16/kenshi-yonezu-lanca-clipe-de-harugatomori-musica-tema-do-filme-de-diarios-de-uma-apotecaria",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-filme-destacada-1.jpg",
-      "mediaQuery": "Kenshi Yonezu lança clipe de “Harugatomori”, música tema do filme de ‘Diários de uma Apotecária’",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/khwBi-fJ1Wo"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O cantor japonês Kenshi Yonezu divulgou nesta segunda-feira (14) o videoclipe de “Harugatomori” (“A Primavera se Ilumina”, em livre tradução), música-tema do filme The Apothecary Diaries: The Late Lady’s Treasure. A canção já vinha aparecendo em trailers do longa-metragem. O vídeo reúne cenas da animação.",
-          "runs": [
-            {
-              "text": "O cantor japonês "
-            },
-            {
-              "text": "Kenshi Yonezu",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " divulgou nesta segunda-feira (14) o videoclipe de "
-            },
-            {
-              "text": "“Harugatomori”",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " (“A Primavera se Ilumina”, em livre tradução), música-tema do filme "
-            },
-            {
-              "text": "The Apothecary Diaries: The Late Lady’s Treasure",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ". A canção já vinha aparecendo em trailers do longa-metragem. O vídeo reúne cenas da animação."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Confira:",
-          "runs": [
-            {
-              "text": "Confira:"
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=khwBi-fJ1Wo",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/khwBi-fJ1Wo"
-        },
-        {
-          "type": "paragraph",
-          "text": "No enredo de The Late Lady’s Treasure, Maomao e Jinshi viajam para a cidade de uma concubina que morreu há cinco anos com o objetivo de devolver seus restos mortais à sua terra natal. No entanto, a jornada começa a ficar cada vez mais enrolada, com a presença de piratas, tesouros, além de mistérios sobre a imperatriz falecida.",
-          "runs": [
-            {
-              "text": "No enredo de "
-            },
-            {
-              "text": "The Late Lady’s Treasure",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", Maomao e Jinshi viajam para a cidade de uma concubina que morreu há cinco anos com o objetivo de devolver seus restos mortais à sua terra natal. No entanto, a jornada começa a ficar cada vez mais enrolada, com a presença de piratas, tesouros, além de mistérios sobre a imperatriz falecida."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A produção tem história escrita por Hyuganatsu, responsável também pela série de light novels original. Além do trabalho para o filme, a autora também lançou uma versão da história em romance neste dia 9. Hyuganatsu escreveu ainda um epílogo para a obra, que será distribuído através de livretos limitados em cinemas pelo Japão. O livreto inclui entrevistas com a autora e com o elenco do filme.",
-          "runs": [
-            {
-              "text": "A produção tem história escrita por "
-            },
-            {
-              "text": "Hyuganatsu",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", responsável também pela série de"
-            },
-            {
-              "text": " light novels",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " original. Além do trabalho para o filme, a autora também lançou uma versão da história em romance neste dia 9. Hyuganatsu escreveu ainda um epílogo para a obra, que será distribuído através de livretos limitados em cinemas pelo Japão. O livreto inclui entrevistas com a autora e com o elenco do filme."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O filme conta com um personagem original chamado Mu Qing, que é interpretado por Mariya Ise (Killua em Hunter x Hunter). Aoi Yuuki e Takeo Ohtsuka retornam para seus papéis como Maomao e Jinshi.",
-          "runs": [
-            {
-              "text": "O filme conta com um personagem original chamado Mu Qing, que é interpretado por "
-            },
-            {
-              "text": "Mariya Ise",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " (Killua em "
-            },
-            {
-              "text": "Hunter x Hunter",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "). "
-            },
-            {
-              "text": "Aoi Yuuki",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Takeo Ohtsuka",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " retornam para seus papéis como Maomao e Jinshi."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Lá no Japão, The Late Lady’s Treasure entrou em cartaz sexta-feira passada (11). Aqui no Brasil, a estreia está marcada para o dia 25 de março de 2027.",
-          "runs": [
-            {
-              "text": "Lá no Japão, "
-            },
-            {
-              "text": "The Late Lady’s Treasure ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "entrou em cartaz sexta-feira passada (11). Aqui no Brasil, a estreia está marcada para o dia "
-            },
-            {
-              "text": "25 de março de 2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Canal do Kenshi Yonezu no YouTube",
-          "runs": [
-            {
-              "text": "Fonte: ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Canal do Kenshi Yonezu no YouTube",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.youtube.com/watch?v=khwBi-fJ1Wo"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-16T21:01:54.000Z",
-      "updatedAt": "2026-12-16T21:05:13.000Z",
-      "expiresAt": "2026-12-23T21:01:54.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/16/kenshi-yonezu-lanca-clipe-de-harugatomori-musica-tema-do-filme-de-diarios-de-uma-apotecaria",
-          "publishedAt": "2026-12-16T21:01:54.000Z",
-          "author": "Igor Lunei"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 256,
-      "qualityScore": 0.911,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 10,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
         "sourcePagesRead": 0
       }
     }
