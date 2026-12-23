@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:50:00.390Z",
+  "generatedAt": "2026-12-23T12:45:15.968Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,299 @@
   ],
   "stats": {
     "collected": 43,
-    "grouped": 24,
-    "published": 24,
-    "newStories": 24,
-    "fullArticles": 24,
+    "grouped": 23,
+    "published": 23,
+    "newStories": 23,
+    "fullArticles": 23,
     "previewArticles": 0,
-    "avgWords": 374,
-    "withHeroImage": 22,
-    "withOrderedMedia": 23,
+    "avgWords": 359,
+    "withHeroImage": 20,
+    "withOrderedMedia": 21,
     "skippedTranslation": 0,
     "skippedQuality": 17,
-    "durationMs": 13071
+    "durationMs": 17671
   },
   "items": [
+    {
+      "id": "animenew-d0c18bce",
+      "slug": "uma-musume-volta-ao-ar-apos-16-dias-de-manutencao-animenew-d0c18bce",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Uma Musume volta ao ar após 16 dias de manutenção",
+      "originalTitle": "Uma Musume volta ao ar após 16 dias de manutenção",
+      "summary": "O jogo Uma Musume: Pretty Derby voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A Cygames havia iniciado uma manutenção de emergência em 7 de dezembro, depois de um acesso não autorizado aos servidores.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Games",
+        "Notícias",
+        "Cygames",
+        "Uma Musume Pretty Derby",
+        "Uma Musume: Cinderella Gray"
+      ],
+      "url": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
+      "sourceUrl": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
+      "image": "",
+      "mediaQuery": "Uma Musume volta ao ar após 16 dias de manutenção",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O jogo Uma Musume: Pretty Derby voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A Cygames havia iniciado uma manutenção de emergência em 7 de dezembro, depois de um acesso não autorizado aos servidores.",
+          "runs": [
+            {
+              "text": "O jogo "
+            },
+            {
+              "text": "Uma Musume: Pretty Derby",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A "
+            },
+            {
+              "text": "Cygames",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " havia iniciado uma manutenção de emergência em "
+            },
+            {
+              "text": "7 de dezembro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", depois de um acesso não autorizado aos servidores."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Uma Musume ganha programa especial na rádio japonesa",
+              "runs": [
+                {
+                  "text": "Uma Musume ganha programa especial na rádio japonesa",
+                  "href": "https://animenew.com.br/uma-musume-all-night-nippon-gold-radio"
+                }
+              ]
+            },
+            {
+              "text": "Cygames compra estúdio de animação Griot Groove",
+              "runs": [
+                {
+                  "text": "Cygames compra estúdio de animação Griot Groove",
+                  "href": "https://animenew.com.br/cygames-compra-griot-groove-cg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A invasão atingiu servidores administrados pela empresa NHN Techorus. Para retomar o serviço, a Cygames transferiu cinco jogos para a Amazon Web Services, entre eles Granblue Fantasy e Princess Connect! Re:Dive.",
+          "runs": [
+            {
+              "text": "A invasão atingiu servidores administrados pela empresa NHN Techorus. Para retomar o serviço, a Cygames transferiu cinco jogos para a "
+            },
+            {
+              "text": "Amazon Web Services",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", entre eles "
+            },
+            {
+              "text": "Granblue Fantasy",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Princess Connect! Re:Dive",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No dia 10, a companhia confirmou o vazamento parcial de dados de uso em alguns dos títulos. Segundo ela, nomes, endereços, telefones e e-mails de contato dos jogadores não foram afetados.",
+          "runs": [
+            {
+              "text": "No dia 10, a companhia confirmou o vazamento parcial de dados de uso em alguns dos títulos. Segundo ela, nomes, endereços, telefones e e-mails de contato dos jogadores não foram afetados."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jogadores recebem até 7.340 joias",
+          "runs": [
+            {
+              "text": "Jogadores recebem até 7.340 joias"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Como compensação, quem começar a jogar até 7 de janeiro de 2027 ganha 5.000 joias. Usuários que já jogavam antes da parada podem receber outras 2.340, somando bônus de login e missões diárias. É preciso entrar no jogo até 23 de janeiro para resgatar os itens.",
+          "runs": [
+            {
+              "text": "Como compensação, quem começar a jogar até 7 de janeiro de 2027 ganha "
+            },
+            {
+              "text": "5.000 joias",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Usuários que já jogavam antes da parada podem receber outras 2.340, somando bônus de login e missões diárias. É preciso entrar no jogo até 23 de janeiro para resgatar os itens."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A empresa pediu desculpas pela espera e avisou que o acesso pode ficar instável nos primeiros momentos. Também será necessário baixar novamente até cerca de 2 GB de dados.",
+          "runs": [
+            {
+              "text": "A empresa pediu desculpas pela espera e avisou que o acesso pode ficar instável nos primeiros momentos. Também será necessário baixar novamente até cerca de 2 GB de dados."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "O que é Uma Musume",
+          "runs": [
+            {
+              "text": "O que é Uma Musume"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A franquia transforma cavalos de corrida famosos em garotas que competem nas pistas. Além do game, a série ganhou animes e o mangá Cinderella Gray.",
+          "runs": [
+            {
+              "text": "A franquia transforma cavalos de corrida famosos em garotas que competem nas pistas. Além do "
+            },
+            {
+              "text": "game",
+              "href": "https://animenew.com.br/games"
+            },
+            {
+              "text": ", a série ganhou "
+            },
+            {
+              "text": "animes",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " e o mangá "
+            },
+            {
+              "text": "Cinderella Gray",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: ITmedia NEWS",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "ITmedia NEWS",
+              "href": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Uma Musume volta ao ar após 16 dias de manutenção.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Uma Musume volta ao ar após 16 dias de manutenção",
+              "href": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T04:40:00.000Z",
+      "updatedAt": "2026-12-23T04:40:00.000Z",
+      "expiresAt": "2026-12-30T04:40:00.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
+          "publishedAt": "2026-12-23T04:40:00.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 252,
+      "qualityScore": 0.832,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-a78b7011",
       "slug": "ikki-tousen-novo-anime-de-estreia-em-2027-animenew-a78b7011",
@@ -3422,832 +3702,6 @@
         "contentMode": "full",
         "mediaCount": 0,
         "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-67fcc8e7",
-      "slug": "os-7-melhores-casais-de-boruto-em-ranking-animenew-67fcc8e7",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Os 7 melhores casais de Boruto em ranking",
-      "originalTitle": "Os 7 melhores casais de Boruto em ranking",
-      "summary": "Família e romance sempre dividiram a torcida na franquia de Masashi Kishimoto. No ranking dos melhores casais de Boruto, entram os pares já formados e as duas possibilidades mais comentadas da nova geração.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Otaku",
-        "Boruto",
-        "Melhores Animes",
-        "Sarada"
-      ],
-      "url": "https://animenew.com.br/melhores-casais-de-boruto",
-      "sourceUrl": "https://animenew.com.br/melhores-casais-de-boruto",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2025/08/Sarada-vai-despertar-o-Susanoo-Manga-indica-novo-poder-da-Uchiha.jpg",
-      "mediaQuery": "Os 7 melhores casais de Boruto em ranking",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/08/Sarada-vai-despertar-o-Susanoo-Manga-indica-novo-poder-da-Uchiha.jpg",
-          "alt": "Sarada Uchiha em ilustração de Boruto: Two Blue Vortex",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/02/Boruto-atinge-recorde-historico-de-buscas-no-Google.webp",
-          "alt": "Boruto Uzumaki em ilustração de Two Blue Vortex",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Família e romance sempre dividiram a torcida na franquia de Masashi Kishimoto. No ranking dos melhores casais de Boruto, entram os pares já formados e as duas possibilidades mais comentadas da nova geração.",
-          "runs": [
-            {
-              "text": "Família e romance sempre dividiram a torcida na franquia de "
-            },
-            {
-              "text": "Masashi Kishimoto",
-              "href": "https://animenew.com.br/tag/masashi-kishimoto"
-            },
-            {
-              "text": ". No ranking dos "
-            },
-            {
-              "text": "melhores casais de Boruto",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", entram os pares já formados e as duas possibilidades mais comentadas da nova geração."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Boruto Vortex 21: Sarada desperta o Sharingan",
-              "runs": [
-                {
-                  "text": "Boruto Vortex 21: Sarada desperta o Sharingan",
-                  "href": "https://animenew.com.br/boruto-two-blue-vortex-21-sarada-desperta-o-mangekyou-sharingan-contra-ryu"
-                }
-              ]
-            },
-            {
-              "text": "Boruto atinge recorde histórico de buscas no Google",
-              "runs": [
-                {
-                  "text": "Boruto atinge recorde histórico de buscas no Google",
-                  "href": "https://animenew.com.br/popularidade-boruto-recorde-historico-google"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O texto tem spoilers do mangá Boruto: Two Blue Vortex. A ordem é do AnimeNew e considera a história construída, a importância para a trama e o que as páginas já confirmaram.",
-          "runs": [
-            {
-              "text": "O texto tem spoilers do ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "mangá",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " Boruto: Two Blue Vortex.",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " A ordem é do AnimeNew e considera a história construída, a importância para a trama e o que as páginas já confirmaram."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ranking dos melhores casais de Boruto",
-          "runs": [
-            {
-              "text": "Ranking dos melhores casais de Boruto"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "heading",
-          "text": "1. Naruto e Hinata",
-          "runs": [
-            {
-              "text": "1. Naruto e Hinata"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Hinata admirava Naruto desde a infância e se declarou durante a luta contra Pain. O romance começou de fato em The Last: Naruto the Movie, de 2014. A família dos dois é o ponto de partida de Boruto, por isso o casal lidera.",
-          "runs": [
-            {
-              "text": "Hinata admirava "
-            },
-            {
-              "text": "Naruto",
-              "href": "https://animenew.com.br/tag/naruto"
-            },
-            {
-              "text": " desde a infância e se declarou durante a luta contra Pain. O romance começou de fato em The Last: Naruto the Movie, de 2014. A família dos dois é o ponto de partida de Boruto, por isso o casal lidera."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "2. Boruto e Sarada",
-          "runs": [
-            {
-              "text": "2. Boruto e Sarada"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/08/Sarada-vai-despertar-o-Susanoo-Manga-indica-novo-poder-da-Uchiha.jpg",
-          "alt": "Sarada Uchiha em ilustração de Boruto: Two Blue Vortex"
-        },
-        {
-          "type": "paragraph",
-          "text": "Eles cresceram juntos, e a filha de Sasuke foi uma das poucas pessoas que não tiveram as memórias alteradas pela Onipotência. No capítulo 25 de Two Blue Vortex, ela admite que gosta do amigo e decide usar o sentimento para ficar mais forte.",
-          "runs": [
-            {
-              "text": "Eles cresceram juntos, e "
-            },
-            {
-              "text": "a filha de Sasuke",
-              "href": "https://animenew.com.br/tag/sarada-uchiha"
-            },
-            {
-              "text": " foi uma das poucas pessoas que não tiveram as memórias alteradas pela Onipotência. No capítulo 25 de Two Blue Vortex, ela admite que gosta do amigo e decide usar o sentimento para ficar mais forte."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "No capítulo 40, de dezembro de 2026, é Boruto quem desaba: ele abraça Sarada e conta que teve medo de perdê-la. A cena não é uma declaração, mas aproxima os dois mais do que qualquer outra até agora.",
-          "runs": [
-            {
-              "text": "No capítulo 40, de dezembro de 2026, é Boruto quem desaba: ele abraça Sarada e conta que teve medo de perdê-la. A cena não é uma declaração, mas aproxima os dois mais do que qualquer outra até agora."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "3. Shikamaru e Temari",
-          "runs": [
-            {
-              "text": "3. Shikamaru e Temari"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Começaram como adversários no Exame Chunin, em uma luta que ele venceria, mas da qual desistiu. A parceria cresceu em missões entre Konoha e Suna. Depois do casamento, continuou igual: ele reclama, ela manda e os dois se entendem.",
-          "runs": [
-            {
-              "text": "Começaram como adversários no Exame Chunin, em uma luta que ele venceria, mas da qual desistiu. A parceria cresceu em missões entre Konoha e Suna. Depois do casamento, continuou igual: ele reclama, ela manda e os dois se entendem."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "4. Sasuke e Sakura",
-          "runs": [
-            {
-              "text": "4. Sasuke e Sakura"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "É o casal que mais divide opiniões. Sakura esperou por anos, enquanto Sasuke passou boa parte da vida da filha em missão, longe de casa. O romance Sasuke Retsuden, também adaptado para o anime, mostra os dois trabalhando juntos e melhora essa imagem.",
-          "runs": [
-            {
-              "text": "É o casal que mais divide opiniões. Sakura esperou por anos, enquanto Sasuke passou boa parte da vida da filha em missão, longe de casa. O romance Sasuke Retsuden, também adaptado para o anime, mostra os dois trabalhando juntos e melhora essa imagem."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "5. Boruto e Sumire",
-          "runs": [
-            {
-              "text": "5. Boruto e Sumire"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/02/Boruto-atinge-recorde-historico-de-buscas-no-Google.webp",
-          "alt": "Boruto Uzumaki em ilustração de Two Blue Vortex"
-        },
-        {
-          "type": "paragraph",
-          "text": "A ex-representante de turma também lembra a verdade sobre Boruto e fala do que sente com mais clareza do que Sarada. As duas já conversaram com franqueza sobre isso. O ponto fraco é o tempo em cena: Sumire e Boruto dividem poucos momentos na fase atual.",
-          "runs": [
-            {
-              "text": "A ex-representante de turma também lembra a verdade sobre Boruto e fala do que sente com mais clareza do que Sarada. As duas já conversaram com franqueza sobre isso. O ponto fraco é o tempo em cena: Sumire e Boruto dividem poucos momentos na fase atual."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "6. Chouji e Karui",
-          "runs": [
-            {
-              "text": "6. Chouji e Karui"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A relação entre o ninja de Konoha e a kunoichi de Kumo quase não aparece no mangá original. O casal funciona melhor em Boruto, nas cenas de família com Chouchou, uma das personagens mais divertidas da nova geração.",
-          "runs": [
-            {
-              "text": "A relação entre o ninja de Konoha e a kunoichi de Kumo quase não aparece no mangá original. O casal funciona melhor em Boruto, nas cenas de família com Chouchou, uma das personagens mais divertidas da nova geração."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "7. Ino e Sai",
-          "runs": [
-            {
-              "text": "7. Ino e Sai"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Os dois se aproximaram depois da guerra e tiveram Inojin, que herdou as técnicas dos pais. Faltou espaço para mostrar o começo do namoro, e isso pesa na comparação com os outros.",
-          "runs": [
-            {
-              "text": "Os dois se aproximaram depois da guerra e tiveram Inojin, que herdou as técnicas dos pais. Faltou espaço para mostrar o começo do namoro, e isso pesa na comparação com os outros."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Boruto vai ficar com Sarada ou Sumire?",
-          "runs": [
-            {
-              "text": "Boruto vai ficar com Sarada ou Sumire?"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Até agora, a história não formou nenhum casal na nova geração. O roteiro de Two Blue Vortex trata o assunto em segundo plano, atrás da ameaça das Shinju.",
-          "runs": [
-            {
-              "text": "Até agora, a história não formou nenhum casal na nova geração. O roteiro de "
-            },
-            {
-              "text": "Two Blue Vortex",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " trata o assunto em segundo plano, atrás da ameaça das Shinju."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "E para você, qual é o melhor par? Acompanhe as notícias do mangá e de outros animes no AnimeNew.",
-          "runs": [
-            {
-              "text": "E para você, qual é o melhor par? Acompanhe "
-            },
-            {
-              "text": "as notícias do mangá",
-              "href": "https://animenew.com.br/tag/boruto-two-blue-vortex"
-            },
-            {
-              "text": " e de outros "
-            },
-            {
-              "text": "animes",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " no AnimeNew."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: GameRant, Kyodai",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "GameRant",
-              "href": "https://gamerant.com/boruto-best-ships-ranked/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Kyodai",
-              "href": "https://kyodai.ghost.io/boruto-two-blue-vortex-chapter-40-review/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Os 7 melhores casais de Boruto em ranking.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Os 7 melhores casais de Boruto em ranking",
-              "href": "https://animenew.com.br/melhores-casais-de-boruto/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-22T23:59:49.000Z",
-      "updatedAt": "2026-12-22T23:59:49.000Z",
-      "expiresAt": "2026-12-29T23:59:49.000Z",
-      "category": "Em alta",
-      "eventType": "TRENDING",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/melhores-casais-de-boruto",
-          "publishedAt": "2026-12-22T23:59:49.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 513,
-      "qualityScore": 1,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 26,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 2,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-d36d5880",
-      "slug": "as-6-habilidades-mais-fortes-do-yuji-adulto-em-modulo-animenew-d36d5880",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "As 6 habilidades mais fortes do Yuji adulto em Modulo",
-      "originalTitle": "As 6 habilidades mais fortes do Yuji adulto em Modulo",
-      "summary": "O protagonista de Jujutsu Kaisen voltou muito diferente em Modulo, que se passa 68 anos depois da batalha contra Sukuna. A seguir, ordenamos as habilidades do Yuji adulto, da mais destrutiva à mais discreta.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Otaku",
-        "Jujutsu Kaisen",
-        "Melhores Animes",
-        "Yuji Itadori"
-      ],
-      "url": "https://animenew.com.br/habilidades-do-yuji-adulto-modulo",
-      "sourceUrl": "https://animenew.com.br/habilidades-do-yuji-adulto-modulo",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/01/Yuji-e-Yuta.webp",
-      "mediaQuery": "As 6 habilidades mais fortes do Yuji adulto em Modulo",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/01/Yuji-e-Yuta.webp",
-          "alt": "Yuji Itadori na terceira temporada de Jujutsu Kaisen",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/10/jujutsu-kaisen-anime-luta-de-yuji-e-choso-jpg.webp",
-          "alt": "Yuji Itadori enfrenta Choso em Jujutsu Kaisen",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/09/jujutsu-kaisen-mahito.jpg",
-          "alt": "Mahito em cena de Jujutsu Kaisen",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O protagonista de Jujutsu Kaisen voltou muito diferente em Modulo, que se passa 68 anos depois da batalha contra Sukuna. A seguir, ordenamos as habilidades do Yuji adulto, da mais destrutiva à mais discreta.",
-          "runs": [
-            {
-              "text": "O protagonista de "
-            },
-            {
-              "text": "Jujutsu Kaisen",
-              "href": "https://animenew.com.br/tag/jujutsu-kaisen"
-            },
-            {
-              "text": " voltou muito diferente em Modulo, que se passa 68 anos depois da batalha contra Sukuna. A seguir, ordenamos as "
-            },
-            {
-              "text": "habilidades do Yuji",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " adulto, da mais destrutiva à mais discreta."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Yuji Itadori retorna oficialmente em Jujutsu Kaisen Modulo",
-              "runs": [
-                {
-                  "text": "Yuji Itadori retorna oficialmente em Jujutsu Kaisen Modulo",
-                  "href": "https://animenew.com.br/yuji-itadori-retorno-jujutsu-kaisen-modulo"
-                }
-              ]
-            },
-            {
-              "text": "Jujutsu Kaisen Modulo ganha vídeo animado pelo MAPPA",
-              "runs": [
-                {
-                  "text": "Jujutsu Kaisen Modulo ganha vídeo animado pelo MAPPA",
-                  "href": "https://animenew.com.br/jujutsu-kaisen-modulo-ganha-video-animado-pelo-mappa"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Atenção: há spoilers do final de Jujutsu Kaisen e de Modulo. O mangá tem roteiro de Gege Akutami e arte de Yuji Iwasaki. A ordem é uma avaliação do AnimeNew, com base no que o personagem mostrou nas duas obras.",
-          "runs": [
-            {
-              "text": "Atenção: há spoilers do final de Jujutsu Kaisen e de Modulo.",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " O "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " tem roteiro de "
-            },
-            {
-              "text": "Gege Akutami",
-              "href": "https://animenew.com.br/tag/gege-akutami"
-            },
-            {
-              "text": " e arte de Yuji Iwasaki. A ordem é uma avaliação do AnimeNew, com base no que o personagem mostrou nas duas obras."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ranking das habilidades do Yuji adulto",
-          "runs": [
-            {
-              "text": "Ranking das habilidades do Yuji adulto"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "heading",
-          "text": "1. Santuário",
-          "runs": [
-            {
-              "text": "1. Santuário"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/01/Yuji-e-Yuta.webp",
-          "alt": "Yuji Itadori na terceira temporada de Jujutsu Kaisen"
-        },
-        {
-          "type": "paragraph",
-          "text": "É a técnica herdada de Sukuna, despertada na luta final em Shinjuku. Na época, os cortes de Yuji funcionavam como uma tesoura e exigiam proximidade. No capítulo 20 de Modulo, ele usa o Desmantelar em escala muito maior e atinge uma área inteira da cidade.",
-          "runs": [
-            {
-              "text": "É a técnica herdada de "
-            },
-            {
-              "text": "Sukuna",
-              "href": "https://animenew.com.br/tag/sukuna"
-            },
-            {
-              "text": ", despertada na luta final em Shinjuku. Na época, os cortes de Yuji funcionavam como uma tesoura e exigiam proximidade. No capítulo 20 de Modulo, ele usa o Desmantelar em escala muito maior e atinge uma área inteira da cidade."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "2. Manipulação de Sangue",
-          "runs": [
-            {
-              "text": "2. Manipulação de Sangue"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/10/jujutsu-kaisen-anime-luta-de-yuji-e-choso-jpg.webp",
-          "alt": "Yuji Itadori enfrenta Choso em Jujutsu Kaisen"
-        },
-        {
-          "type": "paragraph",
-          "text": "Yuji ganhou a técnica ao consumir Pinturas da Morte, os irmãos de Choso. Em seu retorno, no capítulo 19, ele dispara várias flechas de Sangue Perfurante de uma vez e contém humanos e simurianos. O sangue também é tóxico e pode incapacitar feiticeiros experientes.",
-          "runs": [
-            {
-              "text": "Yuji ganhou a técnica ao "
-            },
-            {
-              "text": "consumir Pinturas da Morte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", os irmãos de Choso. Em seu retorno, no capítulo 19, ele dispara várias flechas de Sangue Perfurante de uma vez e contém humanos e simurianos. O sangue também é tóxico e pode incapacitar feiticeiros experientes."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "3. Kokusen",
-          "runs": [
-            {
-              "text": "3. Kokusen"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "O Kokusen acontece quando a energia amaldiçoada atinge o alvo quase no mesmo instante do soco. Para a maioria dos feiticeiros, depende de sorte e concentração. O Yuji adulto acerta um logo depois de reaparecer e dá a entender que controla o momento do golpe.",
-          "runs": [
-            {
-              "text": "O Kokusen acontece quando a energia amaldiçoada atinge o alvo quase no mesmo instante do soco. Para a maioria dos feiticeiros, depende de sorte e concentração. O Yuji adulto acerta um logo depois de reaparecer e dá a entender que controla o momento do golpe."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "4. Golpes na alma",
-          "runs": [
-            {
-              "text": "4. Golpes na alma"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/09/jujutsu-kaisen-mahito.jpg",
-          "alt": "Mahito em cena de Jujutsu Kaisen"
-        },
-        {
-          "type": "paragraph",
-          "text": "Por ter dividido o corpo com Sukuna, Yuji aprendeu a perceber o contorno das almas. Isso o tornou o pior adversário possível para Mahito e ajudou a separar Megumi do Rei das Maldições. Em Modulo, ele reencontra e derrota Mahito no caminho das almas.",
-          "runs": [
-            {
-              "text": "Por ter dividido o corpo com Sukuna, Yuji aprendeu a perceber o contorno das almas. Isso o tornou o pior adversário possível para Mahito e ajudou a separar Megumi do Rei das Maldições. Em Modulo, ele reencontra e derrota Mahito no caminho das almas."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "5. Energia Reversa",
-          "runs": [
-            {
-              "text": "5. Energia Reversa"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Yuji aprendeu a curar o próprio corpo no mês de treino antes de Shinjuku. A técnica sustenta seu estilo, que troca golpes de perto e aceita danos. Modulo não detalha o quanto ela evoluiu, por isso fica na quinta posição.",
-          "runs": [
-            {
-              "text": "Yuji aprendeu a curar o próprio corpo no mês de treino antes de Shinjuku. A técnica sustenta seu estilo, que troca golpes de perto e aceita danos. Modulo não detalha o quanto ela evoluiu, por isso fica na quinta posição."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "6. Envelhecimento lento",
-          "runs": [
-            {
-              "text": "6. Envelhecimento lento"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "As Pinturas da Morte também desaceleraram o envelhecimento do personagem. Ele parece jovem décadas depois, enquanto os amigos envelhecem e morrem. É uma vantagem em combate, mas o mangá a trata como um peso: a culpa o levou a se esconder.",
-          "runs": [
-            {
-              "text": "As Pinturas da Morte também desaceleraram o envelhecimento do personagem. Ele parece jovem décadas depois, enquanto os amigos envelhecem e morrem. É uma vantagem em combate, mas o mangá a trata como um peso: a culpa o levou a se esconder."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "E a Expansão de Domínio?",
-          "runs": [
-            {
-              "text": "E a Expansão de Domínio?"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Yuji usou seu domínio contra Sukuna, mas não o repetiu em Modulo. Sem uma demonstração na fase adulta, preferimos deixá-lo fora da lista.",
-          "runs": [
-            {
-              "text": "Yuji usou seu domínio contra Sukuna, mas não o repetiu em Modulo. Sem uma demonstração na fase adulta, preferimos deixá-lo fora da lista."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Qual habilidade você colocaria em primeiro? Comente e veja mais notícias de Yuji Itadori, do estúdio MAPPA e de outros animes no AnimeNew.",
-          "runs": [
-            {
-              "text": "Qual habilidade você colocaria em primeiro? Comente e veja mais notícias de "
-            },
-            {
-              "text": "Yuji Itadori",
-              "href": "https://animenew.com.br/tag/yuji-itadori"
-            },
-            {
-              "text": ", do estúdio "
-            },
-            {
-              "text": "MAPPA",
-              "href": "https://animenew.com.br/tag/mappa"
-            },
-            {
-              "text": " e de outros "
-            },
-            {
-              "text": "animes",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " no AnimeNew."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: GameRant, Wikipedia",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "GameRant",
-              "href": "https://gamerant.com/jujutsu-kaisen-strongest-abilities-adult-yuji-itadori/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Wikipedia",
-              "href": "https://en.wikipedia.org/wiki/Yuji_Itadori"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em As 6 habilidades mais fortes do Yuji adulto em Modulo.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "As 6 habilidades mais fortes do Yuji adulto em Modulo",
-              "href": "https://animenew.com.br/habilidades-do-yuji-adulto-modulo/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-22T23:58:20.000Z",
-      "updatedAt": "2026-12-22T23:58:20.000Z",
-      "expiresAt": "2026-12-29T23:58:20.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/habilidades-do-yuji-adulto-modulo",
-          "publishedAt": "2026-12-22T23:58:20.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 449,
-      "qualityScore": 1,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 24,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 3,
-        "embedCount": 0,
         "sourcePagesRead": 0
       }
     },
