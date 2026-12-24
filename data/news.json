@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:46:49.539Z",
+  "generatedAt": "2026-12-24T03:44:25.799Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -60,14 +60,793 @@
     "newStories": 24,
     "fullArticles": 24,
     "previewArticles": 0,
-    "avgWords": 348,
+    "avgWords": 347,
     "withHeroImage": 21,
     "withOrderedMedia": 21,
     "skippedTranslation": 0,
-    "skippedQuality": 17,
-    "durationMs": 9148
+    "skippedQuality": 18,
+    "durationMs": 9978
   },
   "items": [
+    {
+      "id": "animenew-e91c865b",
+      "slug": "gattaishin-series-tera-2-temporada-prevista-para-2027-animenew-e91c865b",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Gattaishin Series terá 2ª temporada prevista para 2027",
+      "originalTitle": "Gattaishin Series terá 2ª temporada prevista para 2027",
+      "summary": "O anime Gattaishin Series terá uma segunda temporada prevista para 2027. A novidade saiu em um teaser nesta quinta-feira (24), no Japão, após a exibição do episódio final de Jyuo Mujin Dandivine.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Dandivine",
+        "Gattaishin Series",
+        "Good Smile Company"
+      ],
+      "url": "https://animenew.com.br/gattaishin-series-segundo-anime-2027",
+      "sourceUrl": "https://animenew.com.br/gattaishin-series-segundo-anime-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-God-of-Combined-Series.webp",
+      "mediaQuery": "Gattaishin Series terá 2ª temporada prevista para 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-God-of-Combined-Series.webp",
+          "alt": "The God of Combined Series",
+          "caption": "© グッドスマイルカンパニー・ライデンフィルム／DANDIVINE Project"
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime Gattaishin Series terá uma segunda temporada prevista para 2027. A novidade saiu em um teaser nesta quinta-feira (24), no Japão, após a exibição do episódio final de Jyuo Mujin Dandivine.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Gattaishin Series",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " terá uma segunda temporada prevista para 2027. A novidade saiu em um teaser nesta quinta-feira (24), no Japão, após a exibição do episódio final de "
+            },
+            {
+              "text": "Jyuo Mujin Dandivine",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Snowball Earth: Anime confirma 2ª temporada",
+              "runs": [
+                {
+                  "text": "Snowball Earth: Anime confirma 2ª temporada",
+                  "href": "https://animenew.com.br/snowball-earth-anime-2-temporada-anunciada"
+                }
+              ]
+            },
+            {
+              "text": "Votoms: novos filmes revelam elenco em trailer",
+              "runs": [
+                {
+                  "text": "Votoms: novos filmes revelam elenco em trailer",
+                  "href": "https://animenew.com.br/armoured-trooper-votoms-grey-witch-trailer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-God-of-Combined-Series.webp",
+          "alt": "The God of Combined Series",
+          "caption": "© グッドスマイルカンパニー・ライデンフィルム／DANDIVINE Project"
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto reúne animes originais sobre robôs gigantes que se combinam e celebra os 25 anos da Good Smile Company, fabricante japonesa de figures. Dandivine foi a primeira produção da linha.",
+          "runs": [
+            {
+              "text": "O projeto reúne animes originais sobre robôs gigantes que se combinam e celebra os 25 anos da "
+            },
+            {
+              "text": "Good Smile Company",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", fabricante japonesa de figures. Dandivine foi a primeira produção da linha."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Dandivine",
+          "runs": [
+            {
+              "text": "História de Dandivine"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Vinte anos depois de o robô Dandivine derrotar os misteriosos Aposdoll, o mundo vive em paz. Já a Kasuga, fabricante que dependia dos brinquedos do herói, entrou em decadência. O presidente Genjuro Shijima reza pela volta do robô, e os inimigos reaparecem. O estudante Gekiha Shijima é então convidado pelo tio, Yusaku Kuroiwa, antigo piloto principal, a assumir o comando da máquina.",
+          "runs": [
+            {
+              "text": "Vinte anos depois de o robô Dandivine derrotar os misteriosos Aposdoll, o mundo vive em paz. Já a Kasuga, fabricante que dependia dos brinquedos do herói, entrou em decadência. O presidente Genjuro Shijima reza pela volta do robô, e os inimigos reaparecem. O estudante Gekiha Shijima é então convidado pelo tio, Yusaku Kuroiwa, antigo piloto principal, a assumir o comando da máquina.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Produção e mangá",
+          "runs": [
+            {
+              "text": "Produção e mangá"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "O anime estreou na madrugada de 8 de outubro, em emissoras como TOKYO MX e BS11. A animação é dos estúdios LIDEN FILMS e Kayac Animation, com direção de Cao Yi e roteiro de Toshiki Inoue.",
+          "runs": [
+            {
+              "text": "O anime estreou na madrugada de 8 de outubro, em emissoras como TOKYO MX e BS11. A animação é dos estúdios "
+            },
+            {
+              "text": "LIDEN FILMS",
+              "href": "https://animenew.com.br/tag/liden-films"
+            },
+            {
+              "text": " e Kayac Animation, com direção de Cao Yi e roteiro de "
+            },
+            {
+              "text": "Toshiki Inoue",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A história também ganhou uma versão em mangá, desenhada por TOGUCHI na revista Monthly Comic Dengeki Daioh, da Kadokawa.",
+          "runs": [
+            {
+              "text": "A história também ganhou uma versão em "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": ", desenhada por TOGUCHI na revista "
+            },
+            {
+              "text": "Monthly Comic Dengeki Daioh",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da "
+            },
+            {
+              "text": "Kadokawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: X @gattaishin",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "X",
+              "href": "https://x.com/gattaishin/status/2135767890422894748"
+            },
+            {
+              "text": " @gattaishin"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Gattaishin Series terá 2ª temporada prevista para 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Gattaishin Series terá 2ª temporada prevista para 2027",
+              "href": "https://animenew.com.br/gattaishin-series-segundo-anime-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T01:32:15.000Z",
+      "updatedAt": "2026-12-24T01:32:15.000Z",
+      "expiresAt": "2026-12-31T01:32:15.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/gattaishin-series-segundo-anime-2027",
+          "publishedAt": "2026-12-24T01:32:15.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 225,
+      "qualityScore": 0.969,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-009f4d18",
+      "slug": "manga-de-my-deer-friend-nokotan-termina-no-proximo-capitulo-animenew-009f4d18",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
+      "originalTitle": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
+      "summary": "O mangá de My Deer Friend Nokotan vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês Magazine Pocket. A comédia de Oshioshio, conhecida no Japão como Shikanoko Nokonoko Koshitantan, encerra uma trajetória de sete anos.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Mangás",
+        "Notícias",
+        "My Deer Friend Nokotan",
+        "Oshioshio",
+        "Shikanoko Nokonoko Koshitantan"
+      ],
+      "url": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
+      "sourceUrl": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
+      "mediaQuery": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
+          "alt": "",
+          "caption": "© Nokotan, Kodansha, Seven Seas Entertainment"
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá de My Deer Friend Nokotan vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês Magazine Pocket. A comédia de Oshioshio, conhecida no Japão como Shikanoko Nokonoko Koshitantan, encerra uma trajetória de sete anos.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá de My Deer Friend Nokotan",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês "
+            },
+            {
+              "text": "Magazine Pocket",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". A comédia de Oshioshio, conhecida no Japão como "
+            },
+            {
+              "text": "Shikanoko Nokonoko Koshitantan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", encerra uma trajetória de sete anos."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Mangá de Lycoris Recoil chega ao fim em dois capítulos",
+              "runs": [
+                {
+                  "text": "Mangá de Lycoris Recoil chega ao fim em dois capítulos",
+                  "href": "https://animenew.com.br/manga-lycoris-recoil-terminara-dois-capitulos"
+                }
+              ]
+            },
+            {
+              "text": "Nokotan é destaque em nova arte inspirada em Rambo",
+              "runs": [
+                {
+                  "text": "Nokotan é destaque em nova arte inspirada em Rambo",
+                  "href": "https://animenew.com.br/nokotan-e-destaque-em-nova-arte-inspirada-em-rambo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A página oficial da série prevê a próxima atualização para 20 de janeiro. Portanto, o capítulo final deve sair nessa data, se não houver mudança no calendário.",
+          "runs": [
+            {
+              "text": "A página oficial da série prevê a próxima atualização para 20 de janeiro. Portanto, o capítulo final deve sair nessa data, se não houver mudança no calendário."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
+          "caption": "© Nokotan, Kodansha, Seven Seas Entertainment"
+        },
+        {
+          "type": "heading",
+          "text": "Trajetória do mangá de My Deer Friend Nokotan",
+          "runs": [
+            {
+              "text": "Trajetória do mangá de My Deer Friend Nokotan"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Oshioshio lançou o mangá em novembro de 2019, na revista Shōnen Magazine Edge, da Kodansha. Com o fim da publicação em outubro de 2023, a obra passou para o Magazine Pocket em dezembro. O nono volume chegou às lojas japonesas em 9 de novembro.",
+          "runs": [
+            {
+              "text": "Oshioshio lançou o "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " em novembro de 2019, na revista "
+            },
+            {
+              "text": "Shōnen Magazine Edge",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da Kodansha. Com o fim da publicação em outubro de 2023, a obra passou para o "
+            },
+            {
+              "text": "Magazine Pocket",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " em dezembro. O nono volume chegou às lojas japonesas em 9 de novembro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Além disso, a história ganhou um anime em julho de 2024, pelo WIT Studio. A série tem 12 episódios e foi exibida pela Crunchyroll.",
+          "runs": [
+            {
+              "text": "Além disso, a história ganhou um "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " em julho de 2024, pelo "
+            },
+            {
+              "text": "WIT Studio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A série tem 12 episódios e foi exibida pela "
+            },
+            {
+              "text": "Crunchyroll",
+              "href": "https://animenew.com.br/tag/crunchyroll/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Nokotan",
+          "runs": [
+            {
+              "text": "História de Nokotan"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Torako esconde de todos que já foi delinquente e mantém a imagem de aluna perfeita. Porém, tudo muda com a chegada de Nokotan, uma estudante transferida que tem chifres de cervo e fareja o seu segredo. A partir daí, o caos acompanha as duas na escola, e Torako tenta entender se a colega é um cervo, uma garota ou algo entre os dois.",
+          "runs": [
+            {
+              "text": "Torako esconde de todos que já foi delinquente e mantém a imagem de aluna perfeita. Porém, tudo muda com a chegada de Nokotan, uma estudante transferida que tem chifres de cervo e fareja o seu segredo. A partir daí, o caos acompanha as duas na escola, e Torako tenta entender se a colega é um cervo, uma garota ou algo entre os dois.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Magazine Pocket, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Magazine Pocket",
+              "href": "https://pocket.shonenmagazine.com/episode/14079602755462276050"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Mangá de My Deer Friend Nokotan termina no próximo capítulo.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
+              "href": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T01:21:41.000Z",
+      "updatedAt": "2026-12-24T01:21:41.000Z",
+      "expiresAt": "2026-12-31T01:21:41.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
+          "publishedAt": "2026-12-24T01:21:41.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 264,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-9b75c415",
+      "slug": "school-days-ganha-maratona-de-natal-pelo-11-ano-animenew-9b75c415",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "School Days ganha maratona de Natal pelo 11º ano",
+      "originalTitle": "School Days ganha maratona de Natal pelo 11º ano",
+      "summary": "O anime School Days volta a marcar a véspera de Natal no Japão. A plataforma ABEMA exibe os 12 episódios em uma maratona gratuita nesta quinta-feira (24), pelo 11º ano consecutivo.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "ABEMA",
+        "Natal",
+        "School Days"
+      ],
+      "url": "https://animenew.com.br/school-days-maratona-natal-abema",
+      "sourceUrl": "https://animenew.com.br/school-days-maratona-natal-abema",
+      "image": "",
+      "mediaQuery": "School Days ganha maratona de Natal pelo 11º ano",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime School Days volta a marcar a véspera de Natal no Japão. A plataforma ABEMA exibe os 12 episódios em uma maratona gratuita nesta quinta-feira (24), pelo 11º ano consecutivo.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "School Days",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " volta a marcar a véspera de Natal no Japão. A plataforma "
+            },
+            {
+              "text": "ABEMA",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " exibe os 12 episódios em uma maratona gratuita nesta quinta-feira (24), pelo 11º ano consecutivo."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Fãs comparam o anime Oshi no Ko com School Days",
+              "runs": [
+                {
+                  "text": "Fãs comparam o anime Oshi no Ko com School Days",
+                  "href": "https://animenew.com.br/fas-comparam-o-anime-oshi-no-ko-com-school-days"
+                }
+              ]
+            },
+            {
+              "text": "Island Days, da série School Days, ganha abertura",
+              "runs": [
+                {
+                  "text": "Island Days, da série School Days, ganha abertura",
+                  "href": "https://animenew.com.br/confira-abertura-de-school-days-para-3ds"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A transmissão começa às 18h50 no horário japonês, ou 6h50 em Brasília, em um canal da plataforma dedicado a animes da madrugada. Depois da exibição, todos os episódios continuam disponíveis de graça por uma semana.",
+          "runs": [
+            {
+              "text": "A transmissão começa às 18h50 no horário japonês, ou 6h50 em Brasília, em um canal da plataforma dedicado a animes da madrugada. Depois da exibição, todos os episódios continuam disponíveis de graça por uma semana."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A ABEMA também convida o público a comentar a maratona nas redes sociais com a hashtag #SchoolDays. A escolha chama a atenção porque a série está longe do clima romântico da data: seu desfecho chocante é lembrado pelos fãs até hoje.",
+          "runs": [
+            {
+              "text": "A ABEMA também convida o público a comentar a maratona nas redes sociais com a hashtag #SchoolDays. A escolha chama a atenção porque a série está longe do clima romântico da data: seu desfecho chocante é lembrado pelos fãs até hoje."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Qual é a história de School Days?",
+          "runs": [
+            {
+              "text": "Qual é a história de School Days?"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "O estudante Makoto Itou se interessa por Kotonoha Katsura, uma garota que pega o mesmo trem que ele. Quando a colega Sekai Saionji descobre a foto de Kotonoha no celular dele, ela se oferece para aproximar os dois. A ajuda dá início a um triângulo amoroso cada vez mais complicado.",
+          "runs": [
+            {
+              "text": "O estudante Makoto Itou se interessa por Kotonoha Katsura, uma garota que pega o mesmo trem que ele. Quando a colega Sekai Saionji descobre a foto de Kotonoha no celular dele, ela se oferece para aproximar os dois. A ajuda dá início a um triângulo amoroso cada vez mais complicado.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Anime nasceu de um jogo",
+          "runs": [
+            {
+              "text": "Anime nasceu de um jogo"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Exibida em 2007, a série adapta o jogo de aventura e romance lançado pela Overflow em 2005. Daisuke Hirakawa dubla Makoto, enquanto Tae Okajima interpreta Kotonoha e Shiho Kawaragi dá voz a Sekai.",
+          "runs": [
+            {
+              "text": "Exibida em 2007, a série adapta o jogo de aventura e romance lançado pela "
+            },
+            {
+              "text": "Overflow",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " em 2005. Daisuke Hirakawa dubla Makoto, enquanto Tae Okajima interpreta Kotonoha e Shiho Kawaragi dá voz a Sekai."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Famitsu",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Famitsu",
+              "href": "https://www.famitsu.com/article/202612/98264"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em School Days ganha maratona de Natal pelo 11º ano.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "School Days ganha maratona de Natal pelo 11º ano",
+              "href": "https://animenew.com.br/school-days-maratona-natal-abema/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T01:09:23.000Z",
+      "updatedAt": "2026-12-24T01:09:23.000Z",
+      "expiresAt": "2026-12-31T01:09:23.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/school-days-maratona-natal-abema",
+          "publishedAt": "2026-12-24T01:09:23.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 243,
+      "qualityScore": 0.829,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 10,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-38863e0b",
       "slug": "isshiki-san-novo-trailer-revela-tema-de-encerramento-animenew-38863e0b",
@@ -3274,545 +4053,6 @@
         "contentMode": "full",
         "mediaCount": 1,
         "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-071ed80d",
-      "slug": "kuru-hi-mo-nekome-waku-ganha-adaptacao-para-anime-animenew-071ed80d",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
-      "originalTitle": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
-      "summary": "O mangá Kuru Hi mo Nekomewaku, de Izumi Takemoto, ganhará um anime para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23).",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Izumi Takemoto",
-        "Kuru Hi mo Nekomewaku",
-        "Mangá"
-      ],
-      "url": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
-      "sourceUrl": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
-      "mediaQuery": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
-      "mediaType": "manga",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
-          "alt": "Kuru Hi mo Nekomewaku",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O mangá Kuru Hi mo Nekomewaku, de Izumi Takemoto, ganhará um anime para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23).",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Kuru Hi mo Nekomewaku",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", de "
-            },
-            {
-              "text": "Izumi Takemoto",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", ganhará um "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23)."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "The Cat and the Dragon ganha trailer com estreia para 2026",
-              "runs": [
-                {
-                  "text": "The Cat and the Dragon ganha trailer com estreia para 2026",
-                  "href": "https://animenew.com.br/the-cat-and-the-dragon-ganha-trailer-com-estreia-para-2026"
-                }
-              ]
-            },
-            {
-              "text": "Would you like to be a tanuki? ganha adaptação para anime",
-              "runs": [
-                {
-                  "text": "Would you like to be a tanuki? ganha adaptação para anime",
-                  "href": "https://animenew.com.br/would-you-like-to-be-a-tanuki-anime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O projeto terá episódios curtos. Estúdio, equipe, elenco e data exata de estreia ainda não foram revelados, e a produção promete divulgar mais detalhes depois.",
-          "runs": [
-            {
-              "text": "O projeto terá episódios curtos. Estúdio, equipe, elenco e data exata de estreia ainda não foram revelados, e a produção promete divulgar mais detalhes depois."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
-          "alt": "Kuru Hi mo Nekomewaku"
-        },
-        {
-          "type": "heading",
-          "text": "Gatos do futuro invocam uma universitária",
-          "runs": [
-            {
-              "text": "Gatos do futuro invocam uma universitária"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Em um futuro distante, gatos que andam sobre duas patas e falam vivem de acordo com os costumes deixados pelos humanos. Por meio de um ritual, eles invocam a universitária Yuriko Murakami, que passa a lidar com o cotidiano estranho desses animais, cada um com sua própria personalidade.",
-          "runs": [
-            {
-              "text": "Em um futuro distante, gatos que andam sobre duas patas e falam vivem de acordo com os costumes deixados pelos humanos. Por meio de um ritual, eles invocam a universitária Yuriko Murakami, que passa a lidar com o cotidiano estranho desses animais, cada um com sua própria personalidade.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Série de Izumi Takemoto começou em 1991",
-          "runs": [
-            {
-              "text": "Série de Izumi Takemoto começou em 1991"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A primeira história de Nekomewaku saiu em 1991, e a série passou por diferentes revistas e editoras ao longo das décadas. A fase atual, Kuru Hi mo Nekomewaku, estreou em 2024 na revista Nekotomo, dedicada a mangás sobre gatos. Os volumes saem pela editora Daitosha.",
-          "runs": [
-            {
-              "text": "A primeira história de "
-            },
-            {
-              "text": "Nekomewaku",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " saiu em 1991, e a série passou por diferentes revistas e editoras ao longo das décadas. A fase atual, Kuru Hi mo Nekomewaku, estreou em 2024 na revista "
-            },
-            {
-              "text": "Nekotomo",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", dedicada a mangás sobre gatos. Os volumes saem pela editora "
-            },
-            {
-              "text": "Daitosha",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Takemoto comentou que desenhou o primeiro volume há cerca de 35 anos, o que o deixa um pouco confuso. O autor também disse esperar que 2027 seja o ano da obra e prometeu trabalhar bastante.",
-          "runs": [
-            {
-              "text": "Takemoto comentou que desenhou o primeiro volume há cerca de 35 anos, o que o deixa um pouco confuso. O autor também disse esperar que 2027 seja o ano da obra e prometeu trabalhar bastante."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Mantan Web",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Mantan Web",
-              "href": "https://mantan-web.jp/article/20261223dog00m200016000a.html"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Kuru Hi mo Nekome Waku ganha adaptação para anime.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
-              "href": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T05:10:00.000Z",
-      "updatedAt": "2026-12-23T05:10:00.000Z",
-      "expiresAt": "2026-12-30T05:10:00.000Z",
-      "category": "Mangás & novels",
-      "eventType": "MANGA",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
-          "publishedAt": "2026-12-23T05:10:00.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 249,
-      "qualityScore": 0.971,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-d0c18bce",
-      "slug": "uma-musume-volta-ao-ar-apos-16-dias-de-manutencao-animenew-d0c18bce",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Uma Musume volta ao ar após 16 dias de manutenção",
-      "originalTitle": "Uma Musume volta ao ar após 16 dias de manutenção",
-      "summary": "O jogo Uma Musume: Pretty Derby voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A Cygames havia iniciado uma manutenção de emergência em 7 de dezembro, depois de um acesso não autorizado aos servidores.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Games",
-        "Notícias",
-        "Cygames",
-        "Uma Musume Pretty Derby",
-        "Uma Musume: Cinderella Gray"
-      ],
-      "url": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
-      "sourceUrl": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
-      "image": "",
-      "mediaQuery": "Uma Musume volta ao ar após 16 dias de manutenção",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O jogo Uma Musume: Pretty Derby voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A Cygames havia iniciado uma manutenção de emergência em 7 de dezembro, depois de um acesso não autorizado aos servidores.",
-          "runs": [
-            {
-              "text": "O jogo "
-            },
-            {
-              "text": "Uma Musume: Pretty Derby",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A "
-            },
-            {
-              "text": "Cygames",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " havia iniciado uma manutenção de emergência em "
-            },
-            {
-              "text": "7 de dezembro",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", depois de um acesso não autorizado aos servidores."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Uma Musume ganha programa especial na rádio japonesa",
-              "runs": [
-                {
-                  "text": "Uma Musume ganha programa especial na rádio japonesa",
-                  "href": "https://animenew.com.br/uma-musume-all-night-nippon-gold-radio"
-                }
-              ]
-            },
-            {
-              "text": "Cygames compra estúdio de animação Griot Groove",
-              "runs": [
-                {
-                  "text": "Cygames compra estúdio de animação Griot Groove",
-                  "href": "https://animenew.com.br/cygames-compra-griot-groove-cg"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A invasão atingiu servidores administrados pela empresa NHN Techorus. Para retomar o serviço, a Cygames transferiu cinco jogos para a Amazon Web Services, entre eles Granblue Fantasy e Princess Connect! Re:Dive.",
-          "runs": [
-            {
-              "text": "A invasão atingiu servidores administrados pela empresa NHN Techorus. Para retomar o serviço, a Cygames transferiu cinco jogos para a "
-            },
-            {
-              "text": "Amazon Web Services",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", entre eles "
-            },
-            {
-              "text": "Granblue Fantasy",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Princess Connect! Re:Dive",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "No dia 10, a companhia confirmou o vazamento parcial de dados de uso em alguns dos títulos. Segundo ela, nomes, endereços, telefones e e-mails de contato dos jogadores não foram afetados.",
-          "runs": [
-            {
-              "text": "No dia 10, a companhia confirmou o vazamento parcial de dados de uso em alguns dos títulos. Segundo ela, nomes, endereços, telefones e e-mails de contato dos jogadores não foram afetados."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Jogadores recebem até 7.340 joias",
-          "runs": [
-            {
-              "text": "Jogadores recebem até 7.340 joias"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Como compensação, quem começar a jogar até 7 de janeiro de 2027 ganha 5.000 joias. Usuários que já jogavam antes da parada podem receber outras 2.340, somando bônus de login e missões diárias. É preciso entrar no jogo até 23 de janeiro para resgatar os itens.",
-          "runs": [
-            {
-              "text": "Como compensação, quem começar a jogar até 7 de janeiro de 2027 ganha "
-            },
-            {
-              "text": "5.000 joias",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Usuários que já jogavam antes da parada podem receber outras 2.340, somando bônus de login e missões diárias. É preciso entrar no jogo até 23 de janeiro para resgatar os itens."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A empresa pediu desculpas pela espera e avisou que o acesso pode ficar instável nos primeiros momentos. Também será necessário baixar novamente até cerca de 2 GB de dados.",
-          "runs": [
-            {
-              "text": "A empresa pediu desculpas pela espera e avisou que o acesso pode ficar instável nos primeiros momentos. Também será necessário baixar novamente até cerca de 2 GB de dados."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "O que é Uma Musume",
-          "runs": [
-            {
-              "text": "O que é Uma Musume"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A franquia transforma cavalos de corrida famosos em garotas que competem nas pistas. Além do game, a série ganhou animes e o mangá Cinderella Gray.",
-          "runs": [
-            {
-              "text": "A franquia transforma cavalos de corrida famosos em garotas que competem nas pistas. Além do "
-            },
-            {
-              "text": "game",
-              "href": "https://animenew.com.br/games"
-            },
-            {
-              "text": ", a série ganhou "
-            },
-            {
-              "text": "animes",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " e o mangá "
-            },
-            {
-              "text": "Cinderella Gray",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: ITmedia NEWS",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "ITmedia NEWS",
-              "href": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Uma Musume volta ao ar após 16 dias de manutenção.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Uma Musume volta ao ar após 16 dias de manutenção",
-              "href": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T04:40:00.000Z",
-      "updatedAt": "2026-12-23T04:40:00.000Z",
-      "expiresAt": "2026-12-30T04:40:00.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
-          "publishedAt": "2026-12-23T04:40:00.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 252,
-      "qualityScore": 0.832,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 0,
         "sourcePagesRead": 0
       }
     },
@@ -8738,349 +8978,6 @@
         "facts": 0,
         "sections": 0,
         "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-97c01302",
-      "slug": "one-piece-arco-de-wano-estreia-dublado-na-netflix-jbox-97c01302",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "One Piece: Arco de Wano estreia dublado na Netflix",
-      "originalTitle": "One Piece: Arco de Wano estreia dublado na Netflix",
-      "summary": "Ontem, dia 15, estrearam na Netflix novos episódios dublados de One Piece, iniciando a versão brasileira do arco de Wano. Foram 25 episódios adicionados ao catálogo com vozes em português, do 892 ao 916.",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "Dublagem",
-        "Streaming",
-        "arco de Wano",
-        "netflix",
-        "One Piece",
-        "One Piece dublado",
-        "One Piece Wano"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/16/one-piece-arco-de-wano-estreia-dublado-na-netflix",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/16/one-piece-arco-de-wano-estreia-dublado-na-netflix",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/one-piece-luffy-wano-destacada.jpg",
-      "mediaQuery": "One Piece: Arco de Wano estreia dublado na Netflix",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/netflix-onepiece-wano.jpg",
-          "alt": "imagem: página da Netflix com One Piece, destacando o arco de Wano",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Ontem, dia 15, estrearam na Netflix novos episódios dublados de One Piece, iniciando a versão brasileira do arco de Wano. Foram 25 episódios adicionados ao catálogo com vozes em português, do 892 ao 916.",
-          "runs": [
-            {
-              "text": "Ontem, dia 15, estrearam na"
-            },
-            {
-              "text": " Netflix ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "novos "
-            },
-            {
-              "text": "episódios dublados de ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "One Piece",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", iniciando a versão brasileira do "
-            },
-            {
-              "text": "arco de",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " Wano",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ". Foram 25 episódios adicionados ao catálogo com vozes em português, do 892 ao 916."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Lembrando que esse arco no animê vai até o episódio 1.085, então ainda há 169 dublados a serem adicionados, o que deve criar uma divisão em várias partes, assim como foi na saga anterior, Whole Cake. Poréml a plataforma incluiu o novo pacote dentro de uma aba que diz “Wano Country (Ep.892 – Ep. 1000)”, podendo os demais entrarem na mesma aba.",
-          "runs": [
-            {
-              "text": "Lembrando que esse arco no animê vai até o episódio 1.085, então ainda há 169 dublados a serem adicionados, o que deve criar uma divisão em várias partes, assim como foi na saga anterior, "
-            },
-            {
-              "text": "Whole Cake",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". Poréml a plataforma incluiu o novo pacote dentro de uma aba que diz “Wano Country (Ep.892 – Ep. 1000)”, podendo os demais entrarem na mesma aba."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/netflix-onepiece-wano.jpg",
-          "alt": "imagem: página da Netflix com One Piece, destacando o arco de Wano"
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Reprodução/Netflix",
-          "runs": [
-            {
-              "text": "Imagem: Reprodução/Netflix"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A dublagem de One Piece é um trabalho do estúdio Iyuno Brasil, o antigo UniDub, com direção de Glauco Marques (voz também do Zoro).",
-          "runs": [
-            {
-              "text": "A dublagem de "
-            },
-            {
-              "text": "One Piece",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " é um trabalho do estúdio "
-            },
-            {
-              "text": "Iyuno Brasil",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", o antigo UniDub, com direção de Glauco Marques (voz também do Zoro)."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O arco de Wano trouxe uma mudança substancial para o animê de One Piece, trazendo Tatsuya Nagamine, diretor do filme Dragon Ball Super: Broly, para a direção do animê. O arco contou notavelmente com um estilo de animação diferente em relação àa fases anteriores. O diretor assumiu no episódio 892 e seguiu no projeto até o 1.122.",
-          "runs": [
-            {
-              "text": "O arco de "
-            },
-            {
-              "text": "Wano",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " trouxe uma mudança substancial para o animê de "
-            },
-            {
-              "text": "One Piece",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", trazendo "
-            },
-            {
-              "text": "Tatsuya Nagamine",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", diretor do filme "
-            },
-            {
-              "text": "Dragon Ball Super: Broly",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", para a direção do animê. O arco contou notavelmente com um estilo de animação diferente em relação àa fases anteriores. O diretor assumiu no episódio 892 e seguiu no projeto até o 1.122."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Lembrando que além dos 916 episódios disponíveis com dublagem, a Netflix transmite semanalmente o animê desde o arco de Egghead, iniciado no episódio 1.089. One Piece atualmente segue um novo esquema de produção de um máximo de 26 episódios por ano. Este ano, o animê começou a adaptar o arco de Elbaph, sendo iniciado em abril e encerrado em setembro.",
-          "runs": [
-            {
-              "text": "Lembrando que além dos 916 episódios disponíveis com dublagem, a Netflix transmite semanalmente o animê desde o arco de "
-            },
-            {
-              "text": "Egghead",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", iniciado no episódio 1.089. "
-            },
-            {
-              "text": "One Piece",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " atualmente segue um novo esquema de produção de "
-            },
-            {
-              "text": "um máximo de 26 episódios por ano",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2025/10/28/one-piece-serie-animada-assume-novo-esquema-de-producao-a-partir-de-2026-e-live-action-ganha-data/"
-            },
-            {
-              "text": ". Este ano, o animê começou a adaptar o arco de "
-            },
-            {
-              "text": "Elbaph",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", sendo iniciado em abril e encerrado em setembro."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Netflix",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "Netflix",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://www.netflix.com/br/title/80107103"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-17T01:04:58.000Z",
-      "updatedAt": "2026-12-17T01:05:50.000Z",
-      "expiresAt": "2026-12-24T01:04:58.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/16/one-piece-arco-de-wano-estreia-dublado-na-netflix",
-          "publishedAt": "2026-12-17T01:04:58.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 258,
-      "qualityScore": 0.911,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 10,
         "sourceCount": 1,
         "ingestMode": "wp-rest",
         "contentMode": "full",
