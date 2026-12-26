@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:51:14.555Z",
+  "generatedAt": "2026-12-26T07:52:03.117Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -65,7 +65,7 @@
     "withOrderedMedia": 23,
     "skippedTranslation": 0,
     "skippedQuality": 19,
-    "durationMs": 16105
+    "durationMs": 7018
   },
   "items": [
     {
