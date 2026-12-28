@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:00:23.511Z",
+  "generatedAt": "2026-12-28T16:19:44.831Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -62,14 +62,582 @@
     "newStories": 10,
     "fullArticles": 10,
     "previewArticles": 0,
-    "avgWords": 237,
-    "withHeroImage": 6,
+    "avgWords": 243,
+    "withHeroImage": 7,
     "withOrderedMedia": 10,
     "skippedTranslation": 0,
     "skippedQuality": 0,
-    "durationMs": 18020
+    "durationMs": 18036
   },
   "items": [
+    {
+      "id": "animenew-a1ba12d7",
+      "slug": "ruridragon-anime-da-kyoani-estreia-no-outono-de-2027-animenew-a1ba12d7",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "RuriDragon: Anime da KyoAni estreia no outono de 2027",
+      "originalTitle": "RuriDragon: Anime da KyoAni estreia no outono de 2027",
+      "summary": "RuriDragon vai estrear na TV japonesa no outono de 2027, especificamente entre setembro e dezembro. A previsão foi divulgada nesta segunda-feira (28), com o primeiro teaser do anime produzido pela Kyoto Animation.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Kyoto Animation",
+        "Masaoki Shindou",
+        "RuriDragon"
+      ],
+      "url": "https://animenew.com.br/ruridragon-anime-kyoto-animation-2027",
+      "sourceUrl": "https://animenew.com.br/ruridragon-anime-kyoto-animation-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/RuriDragon-Anime.webp",
+      "mediaQuery": "RuriDragon: Anime da KyoAni estreia no outono de 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/RuriDragon-Anime.webp",
+          "alt": "RuriDragon",
+          "caption": "Ⓒ眞藤雅興／集英社・京都アニメーション"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/WMi8t4szhok"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "RuriDragon vai estrear na TV japonesa no outono de 2027, especificamente entre setembro e dezembro. A previsão foi divulgada nesta segunda-feira (28), com o primeiro teaser do anime produzido pela Kyoto Animation.",
+          "runs": [
+            {
+              "text": "RuriDragon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " vai estrear na TV japonesa no outono de 2027, especificamente entre setembro e dezembro. A previsão foi divulgada nesta segunda-feira (28), com o primeiro teaser do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " produzido pela "
+            },
+            {
+              "text": "Kyoto Animation",
+              "href": "https://animenew.com.br/tag/kyoto-animation"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "RuriDragon: Disponível novo capítulo do mangá após 2 anos",
+              "runs": [
+                {
+                  "text": "RuriDragon: Disponível novo capítulo do mangá após 2 anos",
+                  "href": "https://animenew.com.br/ruridragon-disponivel-novo-capitulo-do-manga-apos-2-anos"
+                }
+              ]
+            },
+            {
+              "text": "RuriDragon: Mangá sofrerá pausa de uma semana em sua publicação",
+              "runs": [
+                {
+                  "text": "RuriDragon: Mangá sofrerá pausa de uma semana em sua publicação",
+                  "href": "https://animenew.com.br/ruridragon-manga-sofrera-pausa-de-uma-semana-em-sua-publicacao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=WMi8t4szhok",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/WMi8t4szhok"
+        },
+        {
+          "type": "paragraph",
+          "text": "O vídeo mostra Ruri Aoki começando um dia comum até notar os chifres na própria cabeça. No visual, ela sorri e imita um dragão, cercada por doces que dão pistas de seus futuros poderes. O material saiu em 28 de dezembro, data de aniversário da personagem.",
+          "runs": [
+            {
+              "text": "O vídeo mostra Ruri Aoki começando um dia comum até notar os chifres na própria cabeça. No visual, ela sorri e imita um dragão, cercada por doces que dão pistas de seus futuros poderes. O material saiu em 28 de dezembro, data de aniversário da personagem."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/RuriDragon-Anime.webp",
+          "alt": "RuriDragon",
+          "caption": "Ⓒ眞藤雅興／集英社・京都アニメーション"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiaki Omigawa será a voz da protagonista, papel que já havia feito na versão em voice comic.",
+          "runs": [
+            {
+              "text": "Chiaki Omigawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " será a voz da protagonista, papel que já havia feito na versão em voice comic."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de RuriDragon",
+          "runs": [
+            {
+              "text": "História de RuriDragon"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Ruri Aoki é uma estudante do primeiro ano do ensino médio que acorda, certa manhã, com chifres na cabeça. Ela descobre que o pai pode ser um dragão e vai à escola mesmo assim. Enquanto lida com a curiosidade dos colegas, outras características começam a aparecer.",
+          "runs": [
+            {
+              "text": "Ruri Aoki é uma estudante do primeiro ano do ensino médio que acorda, certa manhã, com chifres na cabeça. Ela descobre que o pai pode ser um dragão e vai à escola mesmo assim. Enquanto lida com a curiosidade dos colegas, outras características começam a aparecer.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Equipe do anime",
+          "runs": [
+            {
+              "text": "Equipe do anime"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Takuya Yamamura, de Tsurune, dirige a série, com roteiros de Nanami Higuchi. Mirai Kadowaki assina o design de personagens, e Tomggg compõe a trilha sonora. Esta é a primeira parceria entre a Kyoto Animation e a Weekly Shonen Jump.",
+          "runs": [
+            {
+              "text": "Takuya Yamamura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", de Tsurune, dirige a série, com roteiros de "
+            },
+            {
+              "text": "Nanami Higuchi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Mirai Kadowaki assina o design de personagens, e Tomggg compõe a trilha sonora. Esta é a primeira parceria entre a Kyoto Animation e a "
+            },
+            {
+              "text": "Weekly Shonen Jump",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá de Masaoki Shindo sai na edição digital da revista da Shueisha. São seis volumes lançados e mais de 1,7 milhão de exemplares em circulação, incluindo os digitais.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "Masaoki Shindo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " sai na edição digital da revista da Shueisha. São seis volumes lançados e mais de 1,7 milhão de exemplares em circulação, incluindo os digitais."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site oficial",
+              "href": "https://ruridra-anime.jp/news/post-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em RuriDragon: Anime da KyoAni estreia no outono de 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "RuriDragon: Anime da KyoAni estreia no outono de 2027",
+              "href": "https://animenew.com.br/ruridragon-anime-kyoto-animation-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-28T16:01:33.000Z",
+      "updatedAt": "2026-12-28T16:01:33.000Z",
+      "expiresAt": "2027-01-04T16:01:33.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/ruridragon-anime-kyoto-animation-2027",
+          "publishedAt": "2026-12-28T16:01:33.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 259,
+      "qualityScore": 0.975,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-2241c182",
+      "slug": "black-clover-confirma-temporada-final-do-anime-animenew-2241c182",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Black Clover confirma temporada final do anime",
+      "originalTitle": "Black Clover confirma temporada final do anime",
+      "summary": "Black Clover terá uma temporada final. A produção do anime foi confirmada neste sábado (26), no Japão, logo após a exibição do último episódio da segunda temporada. A data de estreia ainda não foi informada.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Black Clover",
+        "Studio Pierrot",
+        "Yuki Tabata"
+      ],
+      "url": "https://animenew.com.br/black-clover-temporada-final-anime",
+      "sourceUrl": "https://animenew.com.br/black-clover-temporada-final-anime",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Black-Clover-Temporada-Final.webp",
+      "mediaQuery": "Black Clover confirma temporada final do anime",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Black-Clover-Temporada-Final.webp",
+          "alt": "Black Clover Temporada Final",
+          "caption": "©田畠裕基／集英社・テレビ東京・ブラッククローバー製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/eyI4mP7OVIA"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Black Clover terá uma temporada final. A produção do anime foi confirmada neste sábado (26), no Japão, logo após a exibição do último episódio da segunda temporada. A data de estreia ainda não foi informada.",
+          "runs": [
+            {
+              "text": "Black Clover",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " terá uma temporada final. A produção do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " foi confirmada neste sábado (26), no Japão, logo após a exibição do último episódio da segunda temporada. A data de estreia ainda não foi informada."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Black Clover confirma data do final da 2ª temporada",
+              "runs": [
+                {
+                  "text": "Black Clover confirma data do final da 2ª temporada",
+                  "href": "https://animenew.com.br/black-clover-2-temporada-final-episodio-13"
+                }
+              ]
+            },
+            {
+              "text": "Black Clover bate recorde com retorno da 2ª temporada",
+              "runs": [
+                {
+                  "text": "Black Clover bate recorde com retorno da 2ª temporada",
+                  "href": "https://animenew.com.br/black-clover-bate-record-com-retorno-da-2a-temporada"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Chamada de Final Season, a nova fase ganhou um visual em que Asta aparece com roupas diferentes, diante do País do Sol. O site oficial também apresentou Lucius Zogratis, personagem central da continuação, dublado por Tomoyuki Morikawa.",
+          "runs": [
+            {
+              "text": "Chamada de "
+            },
+            {
+              "text": "Final Season",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", a nova fase ganhou um visual em que Asta aparece com roupas diferentes, diante do País do Sol. O site oficial também apresentou Lucius Zogratis, personagem central da continuação, dublado por "
+            },
+            {
+              "text": "Tomoyuki Morikawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Black-Clover-Temporada-Final.webp",
+          "alt": "Black Clover Temporada Final",
+          "caption": "©田畠裕基／集英社・テレビ東京・ブラッククローバー製作委員会"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para agradecer ao público, a equipe divulgou ainda um vídeo com cenas da série e mensagens escritas à mão por nove integrantes do elenco.",
+          "runs": [
+            {
+              "text": "Para agradecer ao público, a equipe divulgou ainda um vídeo com cenas da série e mensagens escritas à mão por nove integrantes do elenco."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=eyI4mP7OVIA",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/eyI4mP7OVIA"
+        },
+        {
+          "type": "heading",
+          "text": "História de Black Clover",
+          "runs": [
+            {
+              "text": "História de Black Clover"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Asta e Yuno cresceram juntos em um orfanato e compartilham o sonho de se tornar o Rei Mago, título dado ao mago mais poderoso do Reino Clover. Yuno tem um talento raro, enquanto Asta nasceu sem magia. Tudo muda quando ele recebe um grimório de cinco folhas, capaz de anular feitiços.",
+          "runs": [
+            {
+              "text": "Asta e Yuno cresceram juntos em um orfanato e compartilham o sonho de se tornar o Rei Mago, título dado ao mago mais poderoso do Reino Clover. Yuno tem um talento raro, enquanto Asta nasceu sem magia. Tudo muda quando ele recebe um grimório de cinco folhas, capaz de anular feitiços.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Do mangá ao anime",
+          "runs": [
+            {
+              "text": "Do mangá ao anime"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Ayataka Tanemura dirigiu a segunda temporada no Studio Pierrot. Os episódios foram ao ar a partir de 3 de outubro, mais de cinco anos depois do fim da primeira série, que teve 170 capítulos.",
+          "runs": [
+            {
+              "text": "Ayataka Tanemura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirigiu a segunda temporada no "
+            },
+            {
+              "text": "Studio Pierrot",
+              "href": "https://animenew.com.br/tag/studio-pierrot"
+            },
+            {
+              "text": ". Os episódios foram ao ar a partir de 3 de outubro, mais de cinco anos depois do fim da primeira série, que teve 170 capítulos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá de Yūki Tabata começou na Weekly Shonen Jump em fevereiro de 2015, passou para a Jump Giga em 2023 e terminou em maio de 2026. A obra tem mais de 25 milhões de exemplares em circulação.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "Yūki Tabata",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " começou na Weekly Shonen Jump em fevereiro de 2015, passou para a Jump Giga em 2023 e terminou em maio de 2026. A obra tem mais de 25 milhões de exemplares em circulação."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site oficial",
+              "href": "https://bclover.jp/news/detail.php?id=1137932"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Black Clover confirma temporada final do anime.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Black Clover confirma temporada final do anime",
+              "href": "https://animenew.com.br/black-clover-temporada-final-anime/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-28T15:58:01.000Z",
+      "updatedAt": "2026-12-28T15:58:01.000Z",
+      "expiresAt": "2027-01-04T15:58:01.000Z",
+      "category": "Episódios",
+      "eventType": "EPISODE",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/black-clover-temporada-final-anime",
+          "publishedAt": "2026-12-28T15:58:01.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 268,
+      "qualityScore": 0.976,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-289b49de",
       "slug": "demon-slayer-fa-usa-ia-e-cria-filme-de-103-minutos-animenew-289b49de",
@@ -2335,594 +2903,6 @@
         "ingestMode": "rss-full",
         "contentMode": "full",
         "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-5e05126c",
-      "slug": "i-lost-my-adventurer-s-license-ganha-trailer-e-musica-animenew-5e05126c",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "I Lost My Adventurer’s License ganha trailer e música",
-      "originalTitle": "I Lost My Adventurer’s License ganha trailer e música",
-      "summary": "I Lost My Adventurer’s License ganhou o segundo trailer principal nesta sexta-feira (25). O vídeo do anime revela a música de encerramento, “Okuru”, interpretada pela banda japonesa MONO NO AWARE.",
-      "author": "AnimeNew",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Bōkensha License o Hakudatsusareta Ossan Dakedo",
-        "Crunchyroll",
-        "I Lost My Adventurer’s License"
-      ],
-      "url": "https://animenew.com.br/i-lost-my-adventurers-license-trailer-encerramento",
-      "sourceUrl": "https://animenew.com.br/i-lost-my-adventurers-license-trailer-encerramento",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/I-Lost-My-Adventurers-License.webp",
-      "mediaQuery": "I Lost My Adventurer’s License ganha trailer e música",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/I-Lost-My-Adventurers-License.webp",
-          "alt": "I Lost My Adventurer’s License",
-          "caption": "©斧名田マニマニ・SBクリエイティブ/冒険者ライセンスを剥奪された製作委員会"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/5xzdGQ6bbxU"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "I Lost My Adventurer’s License ganhou o segundo trailer principal nesta sexta-feira (25). O vídeo do anime revela a música de encerramento, “Okuru”, interpretada pela banda japonesa MONO NO AWARE.",
-          "runs": [
-            {
-              "text": "I Lost My Adventurer’s License",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ganhou o segundo trailer principal nesta sexta-feira (25). O vídeo do "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " revela a música de encerramento, “Okuru”, interpretada pela banda japonesa "
-            },
-            {
-              "text": "MONO NO AWARE",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Arcanadea revela músicas-tema do novo anime",
-              "runs": [
-                {
-                  "text": "Arcanadea revela músicas-tema do novo anime",
-                  "href": "https://animenew.com.br/arcanadea-trailer-principal-musicas-tema"
-                }
-              ]
-            },
-            {
-              "text": "Otherworldly Munchkin anuncia novos dubladores",
-              "runs": [
-                {
-                  "text": "Otherworldly Munchkin anuncia novos dubladores",
-                  "href": "https://animenew.com.br/otherworldly-munchkin-novos-dubladores-janeiro"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=5xzdGQ6bbxU",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/5xzdGQ6bbxU"
-        },
-        {
-          "type": "paragraph",
-          "text": "A abertura, “Dekiai”, fica por conta de Satoko Shibata. Hiroki Yasumoto dubla o protagonista Douglas, e Yuka Iguchi dá voz à menina Rabi.",
-          "runs": [
-            {
-              "text": "A abertura, “Dekiai”, fica por conta de "
-            },
-            {
-              "text": "Satoko Shibata",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Hiroki Yasumoto dubla o protagonista Douglas, e Yuka Iguchi dá voz à menina Rabi."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/I-Lost-My-Adventurers-License.webp",
-          "alt": "I Lost My Adventurer’s License",
-          "caption": "©斧名田マニマニ・SBクリエイティブ/冒険者ライセンスを剥奪された製作委員会"
-        },
-        {
-          "type": "heading",
-          "text": "História de I Lost My Adventurer’s License",
-          "runs": [
-            {
-              "text": "História de I Lost My Adventurer’s License"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Douglas já foi um lendário mago de fortalecimento, mas hoje é apenas um homem mais velho e sem forças. Expulso do grupo do herói, ele também perde a licença de aventureiro e passa a vagar sem destino. Tudo muda quando encontra Rabi, uma garotinha amaldiçoada.",
-          "runs": [
-            {
-              "text": "Douglas já foi um lendário mago de fortalecimento, mas hoje é apenas um homem mais velho e sem forças. Expulso do grupo do herói, ele também perde a licença de aventureiro e passa a vagar sem destino. Tudo muda quando encontra Rabi, uma garotinha amaldiçoada.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Quando estreia o anime?",
-          "runs": [
-            {
-              "text": "Quando estreia o anime?"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A série começa em 7 de janeiro na programação da TOKYO MX, à meia-noite no horário japonês, e passa na BS12 duas horas depois. A Crunchyroll exibirá os episódios simultaneamente. Yuki Inaba dirige e escreve a adaptação no Studio Palette.",
-          "runs": [
-            {
-              "text": "A série começa em 7 de janeiro na programação da TOKYO MX, à meia-noite no horário japonês, e passa na BS12 duas horas depois. A "
-            },
-            {
-              "text": "Crunchyroll",
-              "href": "https://animenew.com.br/tag/crunchyroll"
-            },
-            {
-              "text": " exibirá os episódios simultaneamente. "
-            },
-            {
-              "text": "Yuki Inaba",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dirige e escreve a adaptação no Studio Palette."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Manimani Ononata publicou a história no site Shōsetsuka ni Narō em 2017. A light novel sai desde agosto de 2018 pela GA Novel, e o mangá de Fumi Tadaura começou em novembro do mesmo ano.",
-          "runs": [
-            {
-              "text": "Manimani Ononata",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " publicou a história no site Shōsetsuka ni Narō em 2017. A light novel sai desde agosto de 2018 pela GA Novel, e o "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " de Fumi Tadaura começou em novembro do mesmo ano."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site oficial, ANN",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site oficial",
-              "href": "https://boukensha-license-anime.com/news/"
-            },
-            {
-              "text": ", ANN"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em I Lost My Adventurer’s License ganha trailer e música.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "I Lost My Adventurer’s License ganha trailer e música",
-              "href": "https://animenew.com.br/i-lost-my-adventurers-license-trailer-encerramento/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-26T00:13:14.000Z",
-      "updatedAt": "2026-12-26T00:13:14.000Z",
-      "expiresAt": "2027-01-02T00:13:14.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/i-lost-my-adventurers-license-trailer-encerramento",
-          "publishedAt": "2026-12-26T00:13:14.000Z",
-          "author": "AnimeNew"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 221,
-      "qualityScore": 0.97,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 12,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-5d6b0e8b",
-      "slug": "promise-me-the-spotlight-ganha-novo-trailer-do-anime-animenew-5d6b0e8b",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Promise Me the Spotlight ganha novo trailer do anime",
-      "originalTitle": "Promise Me the Spotlight ganha novo trailer do anime",
-      "summary": "Promise Me the Spotlight teve um novo trailer divulgado nesta sexta-feira (25) pela Bandai Namco Filmworks. O anime adapta o mangá de Jun Wakatsuki sobre uma idol pouco popular e seu maior fã.",
-      "author": "AnimeNew",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Kodansha",
-        "Promise Me the Spotlight",
-        "Watashi o Center ni Suru to Chikaimasuka?"
-      ],
-      "url": "https://animenew.com.br/promise-me-the-spotlight-novo-trailer-anime",
-      "sourceUrl": "https://animenew.com.br/promise-me-the-spotlight-novo-trailer-anime",
-      "image": "",
-      "mediaQuery": "Promise Me the Spotlight ganha novo trailer do anime",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/LVdUZDoE0qk"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Promise Me the Spotlight teve um novo trailer divulgado nesta sexta-feira (25) pela Bandai Namco Filmworks. O anime adapta o mangá de Jun Wakatsuki sobre uma idol pouco popular e seu maior fã.",
-          "runs": [
-            {
-              "text": "Promise Me the Spotlight",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " teve um novo trailer divulgado nesta sexta-feira (25) pela "
-            },
-            {
-              "text": "Bandai Namco Filmworks",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " adapta o mangá de "
-            },
-            {
-              "text": "Jun Wakatsuki",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " sobre uma idol pouco popular e seu maior fã."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Promise Me the Spotlight revela trailer e elenco do anime",
-              "runs": [
-                {
-                  "text": "Promise Me the Spotlight revela trailer e elenco do anime",
-                  "href": "https://animenew.com.br/promise-me-the-spotlight-anime-trailer-elenco"
-                }
-              ]
-            },
-            {
-              "text": "Promise Me the Spotlight ganha adaptação para anime",
-              "runs": [
-                {
-                  "text": "Promise Me the Spotlight ganha adaptação para anime",
-                  "href": "https://animenew.com.br/promise-me-the-spotlight-anime-anunciado"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=LVdUZDoE0qk",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/LVdUZDoE0qk"
-        },
-        {
-          "type": "paragraph",
-          "text": "O vídeo destaca o conflito de Mizuki Natsuno, a dedicação de Koichi Okuta e a presença de Awayuki Shiroi, que há anos ocupa o centro do grupo. Haruna Mikawa, Taihi Kimura e Mai Kanno dublam os três, nessa ordem.",
-          "runs": [
-            {
-              "text": "O vídeo destaca o conflito de "
-            },
-            {
-              "text": "Mizuki Natsuno",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", a dedicação de "
-            },
-            {
-              "text": "Koichi Okuta",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e a presença de "
-            },
-            {
-              "text": "Awayuki Shiroi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", que há anos ocupa o centro do grupo. "
-            },
-            {
-              "text": "Haruna Mikawa",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Taihi Kimura",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Mai Kanno",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dublam os três, nessa ordem."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História de Promise Me the Spotlight",
-          "runs": [
-            {
-              "text": "História de Promise Me the Spotlight"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Mizuki é a integrante menos popular do Melty Strawberry, um grupo idol famoso em todo o Japão. Koichi, que sempre torceu por ela, acaba dividindo a própria casa com a artista. Ele promete transformá-la no novo centro do grupo e, se conseguir, os dois poderão se casar.",
-          "runs": [
-            {
-              "text": "Mizuki é a integrante menos popular do Melty Strawberry, um grupo idol famoso em todo o Japão. Koichi, que sempre torceu por ela, acaba dividindo a própria casa com a artista. Ele promete transformá-la no novo centro do grupo e, se conseguir, os dois poderão se casar.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Equipe e exibição",
-          "runs": [
-            {
-              "text": "Equipe e exibição"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Seiji Kishi, de Assassination Classroom, dirige a série no estúdio Team Till Dawn. Yūko Kakihara cuida dos roteiros, e Yuika canta a abertura. A TV Tokyo e seis afiliadas exibirão o anime, mas a produção ainda não anunciou a data de estreia.",
-          "runs": [
-            {
-              "text": "Seiji Kishi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", de Assassination Classroom, dirige a série no estúdio "
-            },
-            {
-              "text": "Team Till Dawn",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Yūko Kakihara cuida dos roteiros, e Yuika canta a abertura. A TV Tokyo e seis afiliadas exibirão o anime, mas a produção ainda não anunciou a data de estreia."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O mangá começou em 2022 na Shonen Magazine Edge e passou para o aplicativo Magazine Pocket, da Kodansha, em 2023. O sétimo volume será lançado em 6 de janeiro.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " começou em 2022 na Shonen Magazine Edge e passou para o aplicativo Magazine Pocket, da "
-            },
-            {
-              "text": "Kodansha",
-              "href": "https://animenew.com.br/tag/kodansha"
-            },
-            {
-              "text": ", em 2023. O sétimo volume será lançado em 6 de janeiro."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site oficial",
-              "href": "https://www.watacen-anime.com/news/30328"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Promise Me the Spotlight ganha novo trailer do anime.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Promise Me the Spotlight ganha novo trailer do anime",
-              "href": "https://animenew.com.br/promise-me-the-spotlight-novo-trailer-anime/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-26T00:08:24.000Z",
-      "updatedAt": "2026-12-26T00:08:24.000Z",
-      "expiresAt": "2027-01-02T00:08:24.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/promise-me-the-spotlight-novo-trailer-anime",
-          "publishedAt": "2026-12-26T00:08:24.000Z",
-          "author": "AnimeNew"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 241,
-      "qualityScore": 0.831,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
         "embedCount": 1,
         "sourcePagesRead": 0
       }
