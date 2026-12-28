@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-28T00:00:38.976Z",
+  "generatedAt": "2026-12-28T06:00:23.511Z",
   "source": "AniNexus Noticias",
   "freshnessWindowDays": 21,
-  "total": 6,
+  "total": 5,
   "items": [
+    {
+      "id": "yRc8F1zz_Tg",
+      "videoId": "yRc8F1zz_Tg",
+      "title": "Millennium Family",
+      "articleTitle": "Millennium Family ganha trailer e estreia em abril",
+      "kind": "PV",
+      "publishedAt": "2026-12-28T00:37:31.000Z",
+      "source": "AnimeNew",
+      "articlePath": "/noticias/millennium-family-ganha-trailer-e-estreia-em-abril-animenew-e7c28aa0",
+      "thumbnail": "https://i.ytimg.com/vi/yRc8F1zz_Tg/maxresdefault.jpg",
+      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HaXZqYZawAAB6dg.webp"
+    },
+    {
+      "id": "kG4Yq2kWhpY",
+      "videoId": "kG4Yq2kWhpY",
+      "title": "Gundam RG XARX-ZERO revela elenco em novo trailer",
+      "articleTitle": "Gundam RG XARX-ZERO revela elenco em novo trailer",
+      "kind": "TRAILER",
+      "publishedAt": "2026-12-28T00:27:45.000Z",
+      "source": "AnimeNew",
+      "articlePath": "/noticias/gundam-rg-xarx-zero-revela-elenco-em-novo-trailer-animenew-caf1cf85",
+      "thumbnail": "https://i.ytimg.com/vi/kG4Yq2kWhpY/maxresdefault.jpg",
+      "fallbackImage": ""
+    },
     {
       "id": "kRGDcGKZxek",
       "videoId": "kRGDcGKZxek",
@@ -38,42 +62,6 @@
       "source": "AnimeNew",
       "articlePath": "/noticias/promise-me-the-spotlight-ganha-novo-trailer-do-anime-animenew-5d6b0e8b",
       "thumbnail": "https://i.ytimg.com/vi/LVdUZDoE0qk/maxresdefault.jpg",
-      "fallbackImage": ""
-    },
-    {
-      "id": "plPW5GA1HOQ",
-      "videoId": "plPW5GA1HOQ",
-      "title": "Booty Royale",
-      "articleTitle": "Booty Royale ganha trailer com música-tema do anime",
-      "kind": "TRAILER",
-      "publishedAt": "2026-12-25T23:58:04.000Z",
-      "source": "AnimeNew",
-      "articlePath": "/noticias/booty-royale-ganha-trailer-com-musica-tema-do-anime-animenew-b81e4907",
-      "thumbnail": "https://i.ytimg.com/vi/plPW5GA1HOQ/maxresdefault.jpg",
-      "fallbackImage": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Misora-Haebaru.webp"
-    },
-    {
-      "id": "N6N8QLyu6v4",
-      "videoId": "N6N8QLyu6v4",
-      "title": "The Demons Are Planning Something Good ganha lançamento",
-      "articleTitle": "The Demons Are Planning Something Good ganha lançamento",
-      "kind": "TEASER",
-      "publishedAt": "2026-12-24T14:17:23.000Z",
-      "source": "AnimeNew",
-      "articlePath": "/noticias/the-demons-are-planning-something-good-ganha-lancamento-animenew-b270bca3",
-      "thumbnail": "https://i.ytimg.com/vi/N6N8QLyu6v4/maxresdefault.jpg",
-      "fallbackImage": ""
-    },
-    {
-      "id": "x5BeCkbyLWs",
-      "videoId": "x5BeCkbyLWs",
-      "title": "Arcanadea revela músicas-tema do novo anime",
-      "articleTitle": "Arcanadea revela músicas-tema do novo anime",
-      "kind": "TRAILER",
-      "publishedAt": "2026-12-24T13:56:59.000Z",
-      "source": "AnimeNew",
-      "articlePath": "/noticias/arcanadea-revela-musicas-tema-do-novo-anime-animenew-f2bed16f",
-      "thumbnail": "https://i.ytimg.com/vi/x5BeCkbyLWs/maxresdefault.jpg",
       "fallbackImage": ""
     }
   ]
