@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T17:37:12.324Z",
+  "generatedAt": "2026-12-30T22:57:15.104Z",
   "source": "AniNexus Noticias",
   "freshnessWindowDays": 21,
-  "total": 6,
+  "total": 5,
   "items": [
     {
       "id": "WMi8t4szhok",
@@ -63,18 +63,6 @@
       "articlePath": "/noticias/filme-de-medalist-tem-trailer-divulgado-com-previa-da-musica-de-tatsuya-kitani-jbox-2b914828",
       "thumbnail": "https://i.ytimg.com/vi/vZ4RVDnM6OI/maxresdefault.jpg",
       "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/medalist-filme-destacada.jpg"
-    },
-    {
-      "id": "FN42T38Ok4k",
-      "videoId": "FN42T38Ok4k",
-      "title": "Chainsaw Man: 2ª temporada ganha previsão de estreia em trailer",
-      "articleTitle": "Chainsaw Man: 2ª temporada ganha previsão de estreia em trailer",
-      "kind": "TRAILER",
-      "publishedAt": "2026-12-23T17:49:10.000Z",
-      "source": "JBox",
-      "articlePath": "/noticias/chainsaw-man-2-temporada-ganha-previsao-de-estreia-em-trailer-jbox-74a16dd1",
-      "thumbnail": "https://i.ytimg.com/vi/FN42T38Ok4k/maxresdefault.jpg",
-      "fallbackImage": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/chainsaw-man-2a-temporada-arco-dos-assassinos-destacada.jpg"
     }
   ]
 }

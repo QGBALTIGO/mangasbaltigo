@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:37:12.324Z",
+  "generatedAt": "2026-12-30T22:57:15.104Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,1165 @@
   ],
   "stats": {
     "collected": 45,
-    "grouped": 24,
-    "published": 24,
-    "newStories": 24,
-    "fullArticles": 24,
+    "grouped": 23,
+    "published": 23,
+    "newStories": 23,
+    "fullArticles": 23,
     "previewArticles": 0,
-    "avgWords": 342,
-    "withHeroImage": 20,
+    "avgWords": 396,
+    "withHeroImage": 19,
     "withOrderedMedia": 21,
     "skippedTranslation": 0,
-    "skippedQuality": 21,
-    "durationMs": 12806
+    "skippedQuality": 22,
+    "durationMs": 10381
   },
   "items": [
+    {
+      "id": "jbox-152da275",
+      "slug": "os-10-melhores-animes-de-2026-j-lista-jbox-152da275",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Os 10 melhores animês de 2026 | J-Lista",
+      "originalTitle": "Os 10 melhores animês de 2026 | J-Lista",
+      "summary": "Chega de animês em 2026! Esse foi um ano extremamente frutífero para o nicho, com uma quantidade bem generosa de produções inéditas e continuações excelentes. As quatro temporadas foram recheadas de pérolas adoráveis em vários gêneros, de modo que, dessa vez, foi dificílimo resumir ele em apenas 10 títulos, pois a disputa foi acirrada.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Anime",
+        "Artigos",
+        "Lista",
+        "A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires",
+        "Buchigire Reijou wa Houfuku wo Chikaimashita. ~Madousho no Chikara de Sokoku wo Tatakitsubushimasu~",
+        "Draw This",
+        "KAIJU GIRL CARAMELISE",
+        "Kore Kaite Shine",
+        "Os melhores animês de 2026",
+        "Otome Kaijuu Caraméliser",
+        "the ghost in the shell",
+        "Then Die!"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/30/os-10-melhores-animes-de-2026-j-lista",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/30/os-10-melhores-animes-de-2026-j-lista",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/j-lista-destacada-melhoresanimes2026.jpg",
+      "mediaQuery": "Os 10 melhores animês de 2026 | J-Lista",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/kaiju-girl-caramelise.jpg",
+          "alt": "Imagem: protagonista do anime 'Kaiju Girl Caramelise' sendo filmada de baixo pra cima, só com o rosto aparecendo, com várias cerejeiras florescendo atrás.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/draw-this-then-die.jpg",
+          "alt": "Imagem: personagens do animê 'draw this, then die!', é uma menina com uniforme escolar segurando um mangá e um guaxinim mágico usando um chapéu francês.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-ghost-in-the-shell.jpg",
+          "alt": "Imagem: protagonista do animê 'the ghost in the shell', uma androide de cabelo curto sendo ligada por vários fios no corpo dela.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/buchigire-reijou.jpg",
+          "alt": "Imagem: protagonista do animê 'buchigire reijou', é uma mulher de olhos fechados coberta de sangue que cai na cabeça dela.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-ramparts-of-ice.jpg",
+          "alt": "Imagem: personagens do animê \"the rampage of ice\", são quatro estudantes de ensino médio uniformizados andando na rua no por do sol.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/sayonara-lara.jpg",
+          "alt": "Imagem: protagonista do animê 'goodbye, lara', é uma sereia sendo levantada pela água com a vista de uma cidade de noite ao fundo.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/ikoku-nikki.jpg",
+          "alt": "Imagem: protagonista do animê 'journal with witch', é uma menina bem jovem de cabelo cortado curtinho usando um casaco parada olhando para frente.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/polar-opposites.jpg",
+          "alt": "Imagem: personagens do animê 'you and i are polar opposites', são dois estudantes uniformizados, um é um rapaz de óculos e cabelo curto com a franja cobrindo a testa, a outra é uma menina corada de vergonha com o cabelo preso e marias chiquinhas.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/akane-banashi.jpg",
+          "alt": "Imagem: protagonista do animê 'akane-banashi', é uma menina olhando de maneira confiante para frente.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/go-for-it-nakamura.jpg",
+          "alt": "Imagem: personagens do animê 'go for ir, nakamura!', são dois meninos de uniforme escolar, um olhando para frente sorrindo e o outro com expressão de que irá vomitar.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Chega de animês em 2026! Esse foi um ano extremamente frutífero para o nicho, com uma quantidade bem generosa de produções inéditas e continuações excelentes. As quatro temporadas foram recheadas de pérolas adoráveis em vários gêneros, de modo que, dessa vez, foi dificílimo resumir ele em apenas 10 títulos, pois a disputa foi acirrada.",
+          "runs": [
+            {
+              "text": "Chega de animês em 2026! Esse foi um ano extremamente frutífero para o nicho, com uma quantidade bem generosa de produções inéditas e continuações excelentes. As quatro temporadas foram recheadas de pérolas adoráveis em vários gêneros, de modo que, dessa vez, foi dificílimo resumir ele em apenas 10 títulos, pois a disputa foi acirrada."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rolaram grandes remakes com o retorno heroico de Magic Knight Rayearth, o clichê escolar adorável de Hanazakari no Kimitachi e o completo non-sense de High School! Kimengumi. Obras como Seitokai ni mo Ana wa Aru! e Chainsmoker Cat desafiaram a imagem de que o Japão tem uma sociedade perfeita (e sofreram represálias por isso); Rooster Fighter, Firefly Wedding e Kill Blue levaram a ação para áreas narrativas mais tortas; Jaadugar e Snowball Earth ousaram na estética; Hello, I am a Witch and my Crush Wants me to Make a Love Potion! provou que há lugar para romance em fantasias medievais e Star Detective Precure! deve ter sido a melhor versão da franquia de garotas mágicas em tempos.",
+          "runs": [
+            {
+              "text": "Rolaram grandes remakes com o retorno heroico de "
+            },
+            {
+              "text": "Magic Knight Rayearth",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", o clichê escolar adorável de "
+            },
+            {
+              "text": "Hanazakari no Kimitachi",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " e o completo "
+            },
+            {
+              "text": "non-sense",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "High School! Kimengumi",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ". Obras como "
+            },
+            {
+              "text": "Seitokai ni mo Ana wa Aru!",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Chainsmoker Cat",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " desafiaram a imagem de que o Japão tem uma sociedade perfeita (e sofreram represálias por isso); "
+            },
+            {
+              "text": "Rooster Fighter",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Firefly Wedding",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Kill Blue",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " levaram a ação para áreas narrativas mais tortas; "
+            },
+            {
+              "text": "Jaadugar",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/09/15/critica-jaadugar-a-witch-in-mongolia-1a-temporada/"
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Snowball Earth",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/07/14/critica-snowball-earth-1a-temporada/"
+            },
+            {
+              "text": " ousaram na estética; "
+            },
+            {
+              "text": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " provou que há lugar para romance em fantasias medievais e "
+            },
+            {
+              "text": "Star Detective Precure!",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " deve ter sido a melhor versão da franquia de garotas mágicas em tempos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre as continuações, foi impossível passar incólume por Diários de uma Apotecária, Ranma ½, Re:Zero, The Time I Got Reincarnated as a Slime, Welcome to Demon School! Iruma-kun, Frieren e a Jornada para o Além e Jujutsu Kaisen com o aguardado massacre do clã Zenin.",
+          "runs": [
+            {
+              "text": "Entre as continuações, foi impossível passar incólume por "
+            },
+            {
+              "text": "Diários de uma Apotecária",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Ranma ½",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Re:Zero",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "The Time I Got Reincarnated as a Slime",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Welcome to Demon School! Iruma-kun",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Frieren e a Jornada para o Além",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/04/02/critica-frieren-e-a-jornada-para-o-alem-2a-temporada/"
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Jujutsu Kaisen",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/03/30/critica-jujutsu-kaisen-3a-temporada/"
+            },
+            {
+              "text": " com o aguardado massacre do clã Zenin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "E várias pessoas que conheço adoraram Witch Hat Atelier, mas eu mesmo não dei muita bola. Já Uncle’s Obsession with Cute Things e Kaya-chan wa Kowakunai eu só jogaria pela privada mesmo.",
+          "runs": [
+            {
+              "text": "E várias pessoas que conheço adoraram "
+            },
+            {
+              "text": "Witch Hat Atelier",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/06/23/critica-witch-hat-atelier-1a-temporada/"
+            },
+            {
+              "text": ", mas eu mesmo não dei muita bola. Já "
+            },
+            {
+              "text": "Uncle’s Obsession with Cute Things",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Kaya-chan wa Kowakunai",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "eu só jogaria pela privada mesmo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Convido cada um de vocês, então, a opinar, discordar, selecionar também seus prediletos, ou aqueles que menos gostaram. Listas de melhores do ano servem para celebrar esses animês que pautam as temporadas, celebrar a experiência que é se transportar para outros mundos, que mesmo tão distantes e diferentes, podem ser tão próximos e parecidos com a realidade. Gostar de animê é mó barato!",
+          "runs": [
+            {
+              "text": "Convido cada um de vocês, então, a opinar, discordar, selecionar também seus prediletos, ou aqueles que menos gostaram. Listas de melhores do ano servem para celebrar esses animês que pautam as temporadas, celebrar a experiência que é se transportar para outros mundos, que mesmo tão distantes e diferentes, podem ser tão próximos e parecidos com a realidade. Gostar de animê é mó barato!"
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text": "10. Kaiju Girl Caramelise",
+          "runs": [
+            {
+              "text": "10. Kaiju Girl Caramelise"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Otome Kaijuu Caraméliser, Teruyuki Oomine | LIDENFILMS)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Otome Kaijuu Caraméliser",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", Teruyuki Oomine | LIDENFILMS)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/kaiju-girl-caramelise.jpg",
+          "alt": "Imagem: protagonista do anime 'Kaiju Girl Caramelise' sendo filmada de baixo pra cima, só com o rosto aparecendo, com várias cerejeiras florescendo atrás."
+        },
+        {
+          "type": "paragraph",
+          "text": "A adolescência é um período difícil. Não à toa, várias e várias obras falando sobre ela saem todo ano. É uma ebulição de hormônios acompanhada de uma sensação de não pertencimento, de desconforto consigo e de confusão de sentimentos românticos. Kaiju Girl pega essa panela de pressão e adiciona na protagonista ainda outro fator: sempre que ela se descontrola emocionalmente, talvez a regra primordial da juventude, seu corpo se transforma no de um monstrão gigante capaz de destruir cidades. Pra piorar, ela está apaixonada por um carinha! É fofo, é engraçado e é um retrato hiperbólico, mas estranhamente preciso, de um momento na vida que todos passam.",
+          "runs": [
+            {
+              "text": "A adolescência é um período difícil. Não à toa, várias e várias obras falando sobre ela saem todo ano. É uma ebulição de hormônios acompanhada de uma sensação de não pertencimento, de desconforto consigo e de confusão de sentimentos românticos. "
+            },
+            {
+              "text": "Kaiju Girl",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " pega essa panela de pressão e adiciona na protagonista ainda outro fator: sempre que ela se descontrola emocionalmente, talvez a regra primordial da juventude, seu corpo se transforma no de um monstrão gigante capaz de destruir cidades. Pra piorar, ela está apaixonada por um carinha! É fofo, é engraçado e é um retrato hiperbólico, mas estranhamente preciso, de um momento na vida que todos passam."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Disponível na Crunchyroll. | Leia a crítica completa clicando aqui.",
+          "runs": [
+            {
+              "text": "Disponível na ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.crunchyroll.com/pt-br/series/GT00378081/kaiju-girl-caramelise"
+            },
+            {
+              "text": ". | Leia a crítica completa",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " clicando aqui.",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/09/28/critica-kaiju-girl-caramelise-1a-temporada/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "9. Draw This, Then Die!",
+          "runs": [
+            {
+              "text": "9. Draw This, Then Die!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Kore Kaite Shine, Hiroaki Akagi | Shin-Ei Animation)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Kore Kaite Shine",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", Hiroaki Akagi | Shin-Ei Animation)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/draw-this-then-die.jpg",
+          "alt": "Imagem: personagens do animê 'draw this, then die!', é uma menina com uniforme escolar segurando um mangá e um guaxinim mágico usando um chapéu francês."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uma menininha com problemas de socialização encontra no mundo dos mangás um escape imaginário para a realidade mais difícil que a cerca, se apaixonando, especificamente, por um gibi one-shot cujo a autora desapareceu há muito tempo. Dessa historinha, ela adota o mascote como um amigo imaginário, que a incentiva a fazer amizades e ter coragem para viver a vida. Anos depois, ela descobre que a tal autora é sua professora de literatura no colégio, que agora irá supervisionar um clube escolar de mangás. Mesmo abordando temas difíceis, inclusive da indústria de mangás no Japão, Draw This, Then Die! consegue ser o animê mais “cozy” desse ano, com todos os episódios despertando o famoso quentinho no coração que obras do tipo buscam. E as músicas de abertura e encerramento são sensacionais.",
+          "runs": [
+            {
+              "text": "Uma menininha com problemas de socialização encontra no mundo dos mangás um escape imaginário para a realidade mais difícil que a cerca, se apaixonando, especificamente, por um gibi "
+            },
+            {
+              "text": "one-shot",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " cujo a autora desapareceu há muito tempo. Dessa historinha, ela adota o mascote como um amigo imaginário, que a incentiva a fazer amizades e ter coragem para viver a vida. Anos depois, ela descobre que a tal autora é sua professora de literatura no colégio, que agora irá supervisionar um clube escolar de mangás. Mesmo abordando temas difíceis, inclusive da indústria de mangás no Japão, "
+            },
+            {
+              "text": "Draw This, Then Die!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " consegue ser o animê mais "
+            },
+            {
+              "text": "“cozy”",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " desse ano, com todos os episódios despertando o famoso quentinho no coração que obras do tipo buscam. E as músicas de abertura e encerramento são sensacionais."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Disponível na Crunchyroll.",
+          "runs": [
+            {
+              "text": "Disponível na ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.crunchyroll.com/pt-br/series/GT00371656/draw-this-then-die"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "8. The Ghost in the Shell",
+          "runs": [
+            {
+              "text": "8. The Ghost in the Shell"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Kōkaku Kidōtai, Moko-chan | Science SARU)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Kōkaku Kidōtai",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", Moko-chan | Science SARU)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-ghost-in-the-shell.jpg",
+          "alt": "Imagem: protagonista do animê 'the ghost in the shell', uma androide de cabelo curto sendo ligada por vários fios no corpo dela."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução/Masamune Shirow/Science SARU",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução/Masamune Shirow/Science SARU"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Essa nova adaptação do mangá de Masamune Shirow para as telinhas deve ter pegado fãs do filme dirigido por Mamoru Oshii de surpresa. Enquanto o longa de 1995 caminha por um tom mais sóbrio, soturno e contemplativo, esse animê vai mais na onda do mangá original, não se desculpando em momento nenhum por ser cartunesco, bem humorado e até abrindo mão de uma linha narrativa mais sólida para priorizar sensações anárquicas mais explosivas em tela. Na trama, a ciborgue Motoko Kusanagi faz parte da Seção 9, unidade que enfrenta crimes cibernéticos e conspirações ligadas ao hacker Mestre dos Fantoches. Bom demais.",
+          "runs": [
+            {
+              "text": "Essa nova adaptação do mangá de Masamune Shirow para as telinhas deve ter pegado fãs do filme dirigido por Mamoru Oshii de surpresa. Enquanto o longa de 1995 caminha por um tom mais sóbrio, soturno e contemplativo, esse animê vai mais na onda do mangá original, não se desculpando em momento nenhum por ser cartunesco, bem humorado e até abrindo mão de uma linha narrativa mais sólida para priorizar sensações anárquicas mais explosivas em tela. Na trama, a ciborgue Motoko Kusanagi faz parte da Seção 9, unidade que enfrenta crimes cibernéticos e conspirações ligadas ao hacker Mestre dos Fantoches. Bom demais."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Disponível na Prime Video. | Leia a crítica completa clicando aqui.",
+          "runs": [
+            {
+              "text": "Disponível na ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "Prime Video",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.primevideo.com/detail/0MRWXUDE3L303XFEJRNWB20S3O"
+            },
+            {
+              "text": ". | Leia a crítica completa",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " clicando aqui.",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/09/22/critica-the-ghost-in-the-shell-2026/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "7. A Livid Lady’s Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires",
+          "runs": [
+            {
+              "text": "7. A Livid Lady’s Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Buchigire Reijou, Naoyuki Kuzuya | Studio Comet)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Buchigire Reijou",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", Naoyuki Kuzuya | Studio Comet)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/buchigire-reijou.jpg",
+          "alt": "Imagem: protagonista do animê 'buchigire reijou', é uma mulher de olhos fechados coberta de sangue que cai na cabeça dela."
+        },
+        {
+          "type": "paragraph",
+          "text": "Há muitas febres dentro do universo de ficções otaku no Japão. Uma delas é a premissa de acompanharmos histórias pelo ponto de vista de vilãs injustiçadas. Mas essas acabam caindo na monotonia de transformar essas vilãs em heroínas, que descobrem terem um bom coração apesar de tudo o que fizeram com elas. Bobagem. Buchigire Reijou taca fogo nessa fórmula já batida ao retratar uma protagonista vilã que, de fato, assume o manto de bruxa que colocaram pra ela e se vinga de tudo e todos com um sorriso de prazer sanguinário no rosto. A qualidade técnica da animação nem é lá essas coisas, não parece ter tido muito orçamento, mas a trama é tão deliciosamente asquerosa que não dá para parar de assistir.",
+          "runs": [
+            {
+              "text": "Há muitas febres dentro do universo de ficções otaku no Japão. Uma delas é a premissa de acompanharmos histórias pelo ponto de vista de vilãs injustiçadas. Mas essas acabam caindo na monotonia de transformar essas vilãs em heroínas, que descobrem terem um bom coração apesar de tudo o que fizeram com elas. Bobagem. "
+            },
+            {
+              "text": "Buchigire Reijou",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " taca fogo nessa fórmula já batida ao retratar uma protagonista vilã que, de fato, assume o manto de bruxa que colocaram pra ela e se vinga de tudo e todos com um sorriso de prazer sanguinário no rosto. A qualidade técnica da animação nem é lá essas coisas, não parece ter tido muito orçamento, mas a trama é tão deliciosamente asquerosa que não dá para parar de assistir."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "6. Parede de Gelo",
+          "runs": [
+            {
+              "text": "6. Parede de Gelo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Koori no Jyōheki, MANQ | Studio KAI)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Koori no Jyōheki",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", MANQ | Studio KAI)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-ramparts-of-ice.jpg",
+          "alt": "Imagem: personagens do animê \"the rampage of ice\", são quatro estudantes de ensino médio uniformizados andando na rua no por do sol."
+        },
+        {
+          "type": "paragraph",
+          "text": "Existem tanto animês colegiais no mercado que, atualmente, é até difícil imaginar como os autores irão reinventar a roda. No caso de Parede de Gelo, o foco está menos em mostrar uma vida estudantil idealizada, confortável, e mais em desenvolver um punhado de personagens complexos e com seus próprios esqueletos no armário. É uma outra radiografia da adolescência, com todos ali levantando suas muralhas de gelo sociais para tentarem moldar a opinião pública do microverso que, para eles, até então, é o mais importante que já viveram: o ensino médio.",
+          "runs": [
+            {
+              "text": "Existem tanto animês colegiais no mercado que, atualmente, é até difícil imaginar como os autores irão reinventar a roda. No caso de "
+            },
+            {
+              "text": "Parede de Gelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", o foco está menos em mostrar uma vida estudantil idealizada, confortável, e mais em desenvolver um punhado de personagens complexos e com seus próprios esqueletos no armário. É uma outra radiografia da adolescência, com todos ali levantando suas muralhas de gelo sociais para tentarem moldar a opinião pública do microverso que, para eles, até então, é o mais importante que já viveram: o ensino médio."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Disponível na Netflix.",
+          "runs": [
+            {
+              "text": "Disponível na ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.netflix.com/br/title/82031882"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "5. Goodbye, Lara",
+          "runs": [
+            {
+              "text": "5. Goodbye, Lara"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Sayonara Lara, Takushi Koide | Kinema Citrus)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Sayonara Lara",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", Takushi Koide | Kinema Citrus)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/sayonara-lara.jpg",
+          "alt": "Imagem: protagonista do animê 'goodbye, lara', é uma sereia sendo levantada pela água com a vista de uma cidade de noite ao fundo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quantas vezes uma mesma história pode ser revisitada sem que seu brilho seja apagado? Essa é uma questão não só sobre Goodbye, Lara em si, que reconta A Pequena Sereia, mas também pelo que acontece em sua trama. Há um reino de sereias escondido no mar, com uma família real que se acostumou a oprimir suas princesas, limitá-las a ferramentas de uma engrenagem maior. Só que as coisas dão uma chacoalhada quando nasce Lara, a mais nova do clã. Ela é portadora do brilho que manterá o reino, mas não respeita regras, quer viver a vida a seu modo. Quando ela conhece e se apaixona por um humano, toma a poção da bruxa para ter pernas em troca de sua voz, tudo dá errado, com ele a rejeitando, a tratando como monstro. Nessa, seu reino entra em decadência. Anos depois, para salvar sua espécie, ela precisa reencontrar seu brilho através do amor. Contudo, talvez não seja bem por um cara que seu coração baterá mais forte…",
+          "runs": [
+            {
+              "text": "Quantas vezes uma mesma história pode ser revisitada sem que seu brilho seja apagado? Essa é uma questão não só sobre "
+            },
+            {
+              "text": "Goodbye, Lara",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " em si, que reconta "
+            },
+            {
+              "text": "A Pequena Sereia",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", mas também pelo que acontece em sua trama. Há um reino de sereias escondido no mar, com uma família real que se acostumou a oprimir suas princesas, limitá-las a ferramentas de uma engrenagem maior. Só que as coisas dão uma chacoalhada quando nasce Lara, a mais nova do clã. Ela é portadora do brilho que manterá o reino, mas não respeita regras, quer viver a vida a seu modo. Quando ela conhece e se apaixona por um humano, toma a poção da bruxa para ter pernas em troca de sua voz, tudo dá errado, com ele a rejeitando, a tratando como monstro. Nessa, seu reino entra em decadência. Anos depois, para salvar sua espécie, ela precisa reencontrar seu brilho através do amor. Contudo, talvez não seja bem por um cara que seu coração baterá mais forte…"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "4. Journal with Witch",
+          "runs": [
+            {
+              "text": "4. Journal with Witch"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Ikoku Nikki, Miyuki Ooshiro | Shuka)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Ikoku Nikki",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", Miyuki Ooshiro | Shuka)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/ikoku-nikki.jpg",
+          "alt": "Imagem: protagonista do animê 'journal with witch', é uma menina bem jovem de cabelo cortado curtinho usando um casaco parada olhando para frente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Há maneira certa ou errada de lidar com o luto? Esse animê mostra que… é complicado. Uma menina de 15 anos perde seus pais num acidente de carro e precisa ir morar com sua tia, solteira e sem filhos, que não faz muita questão de agradar socialmente, que se sente “invadida” por ter uma adolescente em sua rotina e que não se dava bem com a irmã. As duas então precisam lidar uma com a outra, com o luto, com as mudanças em suas vidas, com os tramites relacionados à morte dos pais da garota e ainda com as interferências externas que, para o bem e para o mal, passam a acontecer nessa relação. Journal with Witch é extremamente sensível, bonito e fácil de se relacionar pelo quão pé no chão é sua construção. Você poderia ser uma das duas ou qualquer um dos coadjuvantes que cercam elas.",
+          "runs": [
+            {
+              "text": "Há maneira certa ou errada de lidar com o luto? Esse animê mostra que… é complicado. Uma menina de 15 anos perde seus pais num acidente de carro e precisa ir morar com sua tia, solteira e sem filhos, que não faz muita questão de agradar socialmente, que se sente “invadida” por ter uma adolescente em sua rotina e que não se dava bem com a irmã. As duas então precisam lidar uma com a outra, com o luto, com as mudanças em suas vidas, com os tramites relacionados à morte dos pais da garota e ainda com as interferências externas que, para o bem e para o mal, passam a acontecer nessa relação. "
+            },
+            {
+              "text": "Journal with Witch",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é extremamente sensível, bonito e fácil de se relacionar pelo quão pé no chão é sua construção. Você poderia ser uma das duas ou qualquer um dos coadjuvantes que cercam elas."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "3. You and I are Polar Opposites",
+          "runs": [
+            {
+              "text": "3. You and I are Polar Opposites"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Seihantai na Kimi to Boku, Takayoshi Nagatomo | Lapin Track)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Seihantai na Kimi to Boku",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", Takayoshi Nagatomo | Lapin Track)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/polar-opposites.jpg",
+          "alt": "Imagem: personagens do animê 'you and i are polar opposites', são dois estudantes uniformizados, um é um rapaz de óculos e cabelo curto com a franja cobrindo a testa, a outra é uma menina corada de vergonha com o cabelo preso e marias chiquinhas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Há animês escolares que tentam reinventar a roda, mas há também aqueles que enxergam que a roda já é perfeita e entregam ela do melhor jeito possível. Caso de Polar Opposites, uma daquelas comédias românticas que dão vontade de morar dentro. Uma menina meio pentelha se apaixona pelo nerdão da turma. Porém, em vez de arrastar esse sentimento por vários episódios, ela logo se declara, com eles começando a namorar já no início. A partir daí, acompanhamos como o grupo de amigos deles irá se relacionar com a novidade e pegar isso pra, então, viverem seus próprios amores escolares. É uma delícia. De séries que retratam uma visão extremamente idealizada do que é a vida escolar, essa aqui foi a melhor do ano.",
+          "runs": [
+            {
+              "text": "Há animês escolares que tentam reinventar a roda, mas há também aqueles que enxergam que a roda já é perfeita e entregam ela do melhor jeito possível. Caso de "
+            },
+            {
+              "text": "Polar Opposites",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", uma daquelas comédias românticas que dão vontade de morar dentro. Uma menina meio pentelha se apaixona pelo nerdão da turma. Porém, em vez de arrastar esse sentimento por vários episódios, ela logo se declara, com eles começando a namorar já no início. A partir daí, acompanhamos como o grupo de amigos deles irá se relacionar com a novidade e pegar isso pra, então, viverem seus próprios amores escolares. É uma delícia. De séries que retratam uma visão extremamente idealizada do que é a vida escolar, essa aqui foi a melhor do ano."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "2. Akane-banashi",
+          "runs": [
+            {
+              "text": "2. Akane-banashi"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Ayumu Watanabe | Zexcs)",
+          "runs": [
+            {
+              "text": "(Ayumu Watanabe | Zexcs)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/akane-banashi.jpg",
+          "alt": "Imagem: protagonista do animê 'akane-banashi', é uma menina olhando de maneira confiante para frente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na maior parte do tempo, Akane-banashi é não mais que um animê bem simpático, de personagens carismáticos, que usa o universo de um tipo de arte tradicional de contar histórias bem específica lá do Japão, o rakugo, para explorar a jornada de uma protagonista que sonha bem alto e contagia a todos com o seu empenho. Até que chega o episódio do concurso de amadores em que ela conta pela segunda vez a famosa parábola do Jugemu. O modo como ela é narrada e toda a direção do animê em cima disso, com cortes, reações, trilha, enquadramentos, etc., além da interpretação da seiyuu Anna Nagase, faz com que ele salte aqui para quase o topo dessa lista. Vi que houve uma tentativa de influenciadores de extrema direita em se apropriarem de Akane-banashi, alegando que é um animê bom por “defender o conservadorismo”. Burrice. As discussões levantadas por ele são muito mais complexas que isso. Ignorem tais ruídos e assistam sem medo.",
+          "runs": [
+            {
+              "text": "Na maior parte do tempo, "
+            },
+            {
+              "text": "Akane-banashi",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é não mais que um animê bem simpático, de personagens carismáticos, que usa o universo de um tipo de arte tradicional de contar histórias bem específica lá do Japão, o "
+            },
+            {
+              "text": "rakugo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", para explorar a jornada de uma protagonista que sonha bem alto e contagia a todos com o seu empenho. Até que chega o episódio do concurso de amadores em que ela conta pela segunda vez a famosa parábola do Jugemu. O modo como ela é narrada e toda a direção do animê em cima disso, com cortes, reações, trilha, enquadramentos, etc., além da interpretação da "
+            },
+            {
+              "text": "seiyuu",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " Anna Nagase, faz com que ele salte aqui para quase o topo dessa lista. Vi que houve uma tentativa de influenciadores de extrema direita em se apropriarem de "
+            },
+            {
+              "text": "Akane-banashi",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", alegando que é um animê bom por “defender o conservadorismo”. Burrice. As discussões levantadas por ele são muito mais complexas que isso. Ignorem tais ruídos e assistam sem medo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Disponível na Netflix. | Leia a crítica completa clicando aqui.",
+          "runs": [
+            {
+              "text": "Disponível na ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.netflix.com/br/title/82701514"
+            },
+            {
+              "text": ". | Leia a crítica completa",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " clicando aqui.",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/06/25/critica-akane-banashi-1a-temporada/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Go For It, Nakamura!",
+          "runs": [
+            {
+              "text": "1. Go For It, Nakamura!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "(Ganbare! Nakamura-kun!!, Aoi Umeki | Drive)",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Ganbare! Nakamura-kun!!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", Aoi Umeki | Drive)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/go-for-it-nakamura.jpg",
+          "alt": "Imagem: personagens do animê 'go for ir, nakamura!', são dois meninos de uniforme escolar, um olhando para frente sorrindo e o outro com expressão de que irá vomitar."
+        },
+        {
+          "type": "paragraph",
+          "text": "E o melhor animê do ano é também o mais agridoce dele. Um moleque fofo e atrapalhado chamado Okuto Nakamura se apaixona pelo boyzinho mais gatinho e popular de sua turma, o igualmente adorável Aiki Hirose. Então, ao longo de vários episódios, acompanhamos o Nakamura tentando se aproximar dele, em situações que sempre descambam prum humor meio “videocassetadas”. Toda essa trajetória é contada e um jeito vibrante, com cores vivas, uma trilha sonora cintilante que representam muito bem a sensação de estar apaixonado pela primeira vez. Só que aí surge um problema: o Hirose arruma uma namorada. E então, o mundo do Nakamura cai, com a trama adquirindo os tons melancólicos que um coração partido causa. Go For It, Nakamura! impacta por utilizar o meio e os artifícios da animação para retratar o quão triste é para um jovem, sobretudo um jovem queer, não poder viver seu amor com a mesma liberdade e empolgação que outros. Começa arrancando sorrisos e termina apertando o coração.",
+          "runs": [
+            {
+              "text": "E o melhor animê do ano é também o mais agridoce dele. Um moleque fofo e atrapalhado chamado Okuto Nakamura se apaixona pelo boyzinho mais gatinho e popular de sua turma, o igualmente adorável Aiki Hirose. Então, ao longo de vários episódios, acompanhamos o Nakamura tentando se aproximar dele, em situações que sempre descambam prum humor meio “videocassetadas”. Toda essa trajetória é contada e um jeito vibrante, com cores vivas, uma trilha sonora cintilante que representam muito bem a sensação de estar apaixonado pela primeira vez. Só que aí surge um problema: o Hirose arruma uma namorada. E então, o mundo do Nakamura cai, com a trama adquirindo os tons melancólicos que um coração partido causa. "
+            },
+            {
+              "text": "Go For It, Nakamura!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " impacta por utilizar o meio e os artifícios da animação para retratar o quão triste é para um jovem, sobretudo um jovem "
+            },
+            {
+              "text": "queer",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", não poder viver seu amor com a mesma liberdade e empolgação que outros. Começa arrancando sorrisos e termina apertando o coração."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O texto presente é de responsabilidade de seu autor e não reflete necessariamente a opinião do site JBox.",
+          "runs": [
+            {
+              "text": "O texto presente é de responsabilidade de seu autor e não reflete necessariamente a opinião do site JBox.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-30T22:42:45.000Z",
+      "updatedAt": "2026-12-30T22:43:42.000Z",
+      "expiresAt": "2027-01-06T22:42:45.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/30/os-10-melhores-animes-de-2026-j-lista",
+          "publishedAt": "2026-12-30T22:42:45.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 9,
+      "wordCount": 1808,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 53,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 10,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-771bccb5",
       "slug": "digimon-e-dan-da-dan-reforcam-linha-de-cadernos-da-jandaia-para-2027-jbox-771bccb5",
@@ -8371,882 +9517,6 @@
         "contentMode": "full",
         "mediaCount": 2,
         "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-6bd4b5ac",
-      "slug": "politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal-jbox-6bd4b5ac",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Políticas de direitos autorais da Bandai Namco proíbem uso e criação pessoal",
-      "originalTitle": "Políticas de direitos autorais da Bandai Namco proíbem uso e criação pessoal",
-      "summary": "Nesta semana, uma das páginas de políticas envolvendo direitos autorais da Bandai Namco Filmworks começou a chamar atenção nas redes sociais, principalmente pelo teor um tanto exagerado das proibições. Segundo o site da empresa, coisas como publicações de trabalhos autorais, como ilustrações e livros, e até mesmo o uso pessoal e não comercial de imagens relacionadas a franquias da empresa são proibidos.",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "Cotidiano",
-        "Mangá",
-        "Bandai Namco Filmworks",
-        "syundei"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/23/politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/23/politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/robogenericosaidaquibandai-destacada.jpg",
-      "mediaQuery": "Políticas de direitos autorais da Bandai Namco proíbem uso e criação pessoal",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Nesta semana, uma das páginas de políticas envolvendo direitos autorais da Bandai Namco Filmworks começou a chamar atenção nas redes sociais, principalmente pelo teor um tanto exagerado das proibições. Segundo o site da empresa, coisas como publicações de trabalhos autorais, como ilustrações e livros, e até mesmo o uso pessoal e não comercial de imagens relacionadas a franquias da empresa são proibidos.",
-          "runs": [
-            {
-              "text": "Nesta semana, uma das páginas de "
-            },
-            {
-              "text": "políticas envolvendo direitos autorais da Bandai Namco Filmworks",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.bnfw.co.jp/security/copyright/"
-            },
-            {
-              "text": " começou a chamar atenção nas redes sociais, principalmente pelo"
-            },
-            {
-              "text": " teor um tanto exagerado das proibições",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Segundo o site da empresa, coisas como publicações de trabalhos autorais, como ilustrações e livros, e até mesmo o uso pessoal e não comercial de imagens relacionadas a franquias da empresa são proibidos."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A preocupação principal da Bandai Namco Filmworks é em especial com a publicação na internet: no caso de ilustrações, romances e outros trabalhos criativos, a empresa afirma que é necessário solicitar permissão para a publicação na internet. No caso do uso de imagens de forma privada, a empresa aponta que o uso em sites pessoais, por exemplo, acaba deixando de ser pessoal, pela natureza de como a internet funciona, já que as informações são expostas, então não se torna algo totalmente privado para o usuário.",
-          "runs": [
-            {
-              "text": "A preocupação principal da Bandai Namco Filmworks é em especial com a publicação na internet: no caso de ilustrações, romances e outros trabalhos criativos, a empresa afirma que é necessário solicitar permissão para a publicação na internet. No caso do uso de imagens de forma privada, a empresa aponta que o uso em sites pessoais, por exemplo, acaba deixando de ser pessoal, pela natureza de como a internet funciona, já que as informações são expostas, então não se torna algo totalmente privado para o usuário."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Apesar da página no site da Bandai Namco Filmworks já existir há algum tempo, o crescimento das preocupações com uso envolvendo inteligência artificial generativa parece ter sido um fator que trouxe os apontamentos da empresa à tona. Um animador de Gundam se manifestou em seu perfil no X/Twitter apontando a página das políticas, expressando preocupação com o uso de IA generativa. Depois de receber ataques sobre sua preocupação, ele afirmou que pretende sair da indústria e não se envolver mais com a franquia Gundam.",
-          "runs": [
-            {
-              "text": "Apesar da página no site da Bandai Namco Filmworks já existir há algum tempo, o crescimento das preocupações com "
-            },
-            {
-              "text": "uso envolvendo inteligência artificial generativa",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " parece ter sido um fator que trouxe os apontamentos da empresa à tona. Um animador de "
-            },
-            {
-              "text": "Gundam",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " se manifestou em seu perfil no X/Twitter apontando a página das políticas, expressando preocupação com o uso de IA generativa. Depois de receber ataques sobre sua preocupação, ele "
-            },
-            {
-              "text": "afirmou que pretende sair da indústria e não se envolver mais com a franquia ",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://x.com/keni08580/status/2135323373806948387"
-            },
-            {
-              "text": "Gundam",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://x.com/keni08580/status/2135323373806948387"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Outro caso envolvendo inteligência artificial generativa e a Bandai Namco veio à tona nos últimos dias, já que várias animações de One-Punch Man usando a ferramenta foram derrubadas pela empresa.",
-          "runs": [
-            {
-              "text": "Outro caso envolvendo inteligência artificial generativa e a Bandai Namco veio à tona nos últimos dias, já que várias animações de "
-            },
-            {
-              "text": "One-Punch Man",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "usando a ferramenta foram derrubadas pela empresa."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Outra preocupação envolvendo as proibições foi como isso afetaria também os jogos da Bandai Namco, mas as políticas são especificamente do site da Bandai Namco Filmworks, divisão responsável pela criação, distribuição e planejamento de animês e live-actions, incluindo franquias como Gundam.",
-          "runs": [
-            {
-              "text": "Outra preocupação envolvendo as proibições foi como isso afetaria também os jogos da Bandai Namco, mas as políticas são especificamente do site da Bandai Namco Filmworks, divisão responsável pela criação, distribuição e planejamento de animês e live-actions, incluindo franquias como "
-            },
-            {
-              "text": "Gundam",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Outro caso chamou a atenção",
-          "runs": [
-            {
-              "text": "Outro caso chamou a atenção",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Também nesta semana, outro caso envolvendo direitos autorais surgiu nas redes sociais. O perfil de Syundei, autora de Força, Nakamura!!, fez várias solicitações a usuários do X/Twitter para que apagassem imagens de sua autoria postadas de forma não autorizada. A autora anteriormente tinha apagado seu perfil na rede social devido a uma onda de ataques envolvendo a história do mangá. No caso das solicitações do perfil da autora, o motivo alegado foi a falta de controle do uso de imagens já apagadas anteriormente por ela e também da publicação oficial.",
-          "runs": [
-            {
-              "text": "Também nesta semana, outro caso envolvendo direitos autorais surgiu nas redes sociais. O "
-            },
-            {
-              "text": "perfil de Syundei",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://x.com/Sss8jf"
-            },
-            {
-              "text": ", autora de "
-            },
-            {
-              "text": "Força, Nakamura!!",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", fez várias solicitações a usuários do X/Twitter para que apagassem imagens de sua autoria postadas de forma não autorizada. A autora anteriormente tinha "
-            },
-            {
-              "text": "apagado seu perfil na rede social devido a uma onda de ataques envolvendo a história do mangá",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/04/15/syundei-mangaka-de-forca-nakamura-apaga-rede-social-apos-onda-de-ataques/"
-            },
-            {
-              "text": ". No caso das solicitações do perfil da autora, o motivo alegado foi a falta de controle do uso de imagens já apagadas anteriormente por ela e também da publicação oficial."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "É importante apontar que Força, Nakamura!! é publicado em site da editora Hero’s, que atualmente tem o acesso para estrangeiros bloqueado. Essa prática vem se tornando cada vez mais comum entre editoras do Japão, visando principalmente bloquear o crescimento da pirataria das obras.",
-          "runs": [
-            {
-              "text": "É importante apontar que "
-            },
-            {
-              "text": "Força, Nakamura!!",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " é publicado em site da editora Hero’s, que atualmente tem o acesso para estrangeiros bloqueado. Essa prática vem se tornando cada vez mais comum entre editoras do Japão, visando principalmente bloquear o crescimento da pirataria das obras."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "IA generativa sendo um novo fator para aumento da rigidez",
-          "runs": [
-            {
-              "text": "IA generativa sendo um novo fator para aumento da rigidez",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "A preocupação com a proteção de direitos autorais parece estar em uma crescente nos últimos anos. A pirataria sempre foi um fator para o comportamento rígido, mas o aumento do uso de inteligência artificial generativa também parece ser cada vez mais uma preocupação entre as empresas, já que as ferramentas ainda não contam com regulamentação geral que impeça o uso não autorizado de conteúdo.",
-          "runs": [
-            {
-              "text": "A preocupação com a proteção de direitos autorais parece estar em uma crescente nos últimos anos. A pirataria sempre foi um fator para o comportamento rígido, mas o aumento do uso de inteligência artificial generativa também parece ser cada vez mais uma preocupação entre as empresas, já que as ferramentas ainda não contam com regulamentação geral que impeça o uso não autorizado de conteúdo."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "No cenário de jogos, por exemplo, recentemente Demon Goddess Reflux ganharia uma versão de demonstração antes do lançamento, mas a preocupação com a criação de clones feitos com IA generativa, algo que está acontecendo com vários lançamentos, fez com que a Alliance Arts acabasse cancelando a versão de prévia.",
-          "runs": [
-            {
-              "text": "No cenário de jogos, por exemplo, recentemente "
-            },
-            {
-              "text": "Demon Goddess Reflux",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://store.steampowered.com/news/app/4150720/view/746066581090468248"
-            },
-            {
-              "text": " ganharia uma versão de demonstração antes do lançamento",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://store.steampowered.com/news/app/4150720/view/746066581090468248"
-            },
-            {
-              "text": ", mas a preocupação com a criação de clones feitos com IA generativa, algo que está acontecendo com vários lançamentos, fez com que a Alliance Arts acabasse cancelando a versão de prévia."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "As empresas responsáveis por ferramentas de inteligência artificial generativa já parecem estar agindo para impedir o crescimento desenfreado da prática. No último mês de outubro, a Anthropic, dona do Claude, alterou o código da ferramenta para que ela não permitisse mais a recriação de jogos.",
-          "runs": [
-            {
-              "text": "As empresas responsáveis por ferramentas de inteligência artificial generativa já parecem estar agindo para impedir o crescimento desenfreado da prática. No último mês de outubro, a Anthropic, dona do Claude, alterou o código da ferramenta para que ela "
-            },
-            {
-              "text": "não permitisse mais a recriação de jogos",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.dexerto.com/gaming/anthropic-adds-new-claude-rule-banning-recreations-of-existing-games-3423516/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Bandai Namco Filmworks, Syundei (X/Twitter)",
-          "runs": [
-            {
-              "text": "Fonte: ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Bandai Namco Filmworks",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.bnfw.co.jp/security/copyright/"
-            },
-            {
-              "text": ", ",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": "Syundei (X/Twitter)",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://x.com/Sss8jf"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T18:54:04.000Z",
-      "updatedAt": "2026-12-23T18:55:08.000Z",
-      "expiresAt": "2026-12-30T18:54:04.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/23/politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal",
-          "publishedAt": "2026-12-23T18:54:04.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 4,
-      "wordCount": 631,
-      "qualityScore": 0.959,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 15,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-74a16dd1",
-      "slug": "chainsaw-man-2-temporada-ganha-previsao-de-estreia-em-trailer-jbox-74a16dd1",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Chainsaw Man: 2ª temporada ganha previsão de estreia em trailer",
-      "originalTitle": "Chainsaw Man: 2ª temporada ganha previsão de estreia em trailer",
-      "summary": "Foi anunciado durante a Jump Festa 2027 que Chainsaw Man: Arco dos Assassinos (Shikaku-hen), a segunda temporada do animê, estreia no terceiro trimestre do ano que vem. Um novo trailer foi divulgado:",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "chainsaw man",
-        "chainsaw man 2ª temporada",
-        "Chainsaw Man: Arco dos Assassinos",
-        "Chainsaw Man: Shikaku-hen"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/23/chainsaw-man-2a-temporada-ganha-previsao-de-estreia-em-trailer",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/23/chainsaw-man-2a-temporada-ganha-previsao-de-estreia-em-trailer",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/chainsaw-man-2a-temporada-arco-dos-assassinos-destacada.jpg",
-      "mediaQuery": "Chainsaw Man: 2ª temporada ganha previsão de estreia em trailer",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/FN42T38Ok4k"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Foi anunciado durante a Jump Festa 2027 que Chainsaw Man: Arco dos Assassinos (Shikaku-hen), a segunda temporada do animê, estreia no terceiro trimestre do ano que vem. Um novo trailer foi divulgado:",
-          "runs": [
-            {
-              "text": "Foi anunciado durante a Jump Festa 2027 que "
-            },
-            {
-              "text": "Chainsaw Man: Arco dos Assassinos",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Shikaku-hen",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "), a segunda temporada do animê, "
-            },
-            {
-              "text": "estreia no terceiro trimestre do ano que vem",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Um novo trailer foi divulgado:"
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=FN42T38Ok4k",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/FN42T38Ok4k"
-        },
-        {
-          "type": "paragraph",
-          "text": "Outra novidade divulgada foram os novos nomes para o elenco original japonês da série. São eles:",
-          "runs": [
-            {
-              "text": "Outra novidade divulgada foram os novos nomes para o elenco original japonês da série. São eles:"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Yuuma Uchida (Megumi em Jujutsu Kaisen) como Hirofumi Yoshida",
-              "runs": [
-                {
-                  "text": "Yuuma Uchida",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Megumi em "
-                },
-                {
-                  "text": "Jujutsu Kaisen",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Hirofumi Yoshida",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Ryoutarou Okiyayu (Byakuya em Bleach) como Irmão Mais Velho",
-              "runs": [
-                {
-                  "text": "Ryoutarou Okiyayu",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Byakuya em "
-                },
-                {
-                  "text": "Bleach",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Irmão Mais Velho",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Mamiko Noto (Ai em Hell Girl) como Mestre",
-              "runs": [
-                {
-                  "text": "Mamiko Noto",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Ai em "
-                },
-                {
-                  "text": "Hell Girl",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Mestre",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Yuu Kobayashi (Sasha em Attack on Titan) como Quanxi",
-              "runs": [
-                {
-                  "text": "Yuu Kobayashi",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Sasha em "
-                },
-                {
-                  "text": "Attack on Titan",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Quanxi",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Jin Urayama (Ragnar em Vinland Saga) como Papai Noel",
-              "runs": [
-                {
-                  "text": "Jin Urayama",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Ragnar em "
-                },
-                {
-                  "text": "Vinland Saga",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Papai Noel",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A equipe principal da nova temporada é a mesma que ficou responsável pelo filme de Chainsaw Man, com Tatsuya Yoshihara retornando para a direção, Hiroshi Seko para o roteiro, Kazutaka Sugiyama para o design de personagens e kensuke ushio na trilha sonora. O estúdio MAPPA continua responsável pela produção do animê.",
-          "runs": [
-            {
-              "text": "A equipe principal da nova temporada é a mesma que ficou responsável pelo filme de "
-            },
-            {
-              "text": "Chainsaw Man",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", com "
-            },
-            {
-              "text": "Tatsuya Yoshihara",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " retornando para a direção, "
-            },
-            {
-              "text": "Hiroshi Seko",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " para o roteiro, "
-            },
-            {
-              "text": "Kazutaka Sugiyama",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " para o design de personagens e "
-            },
-            {
-              "text": "kensuke ushio",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " na trilha sonora. O estúdio MAPPA continua responsável pela produção do animê."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Como o título deixa a entender, na nova fase da história Denji está correndo risco de vida pelas mãos de vários assassinos. Uma força-tarefa é formada pela Segurança Pública e o protagonista é levado para um lugar afastado para ser protegido dos perigos que o ameaçam.",
-          "runs": [
-            {
-              "text": "Como o título deixa a entender, na nova fase da história Denji está correndo risco de vida pelas mãos de vários assassinos. Uma força-tarefa é formada pela Segurança Pública e o protagonista é levado para um lugar afastado para ser protegido dos perigos que o ameaçam."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A produção mais recente da obra foi Chainsaw Man: Arco da Reze, filme lançado no Japão em setembro do ano passado e exibido aqui no Brasil no mês seguinte. O filme está disponível na Crunchyroll e em plataformas de compra e aluguel. Chainsaw Man começou a ser adaptado para animê em 2022 com uma série de TV.",
-          "runs": [
-            {
-              "text": "A produção mais recente da obra foi"
-            },
-            {
-              "text": " ",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2025/10/26/critica-chainsaw-man-o-filme-arco-da-reze/"
-            },
-            {
-              "text": "Chainsaw Man: Arco da Reze",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.jbox.com.br/2025/10/26/critica-chainsaw-man-o-filme-arco-da-reze/"
-            },
-            {
-              "text": ", filme lançado no Japão em setembro do ano passado e exibido aqui no Brasil no mês seguinte. O filme está "
-            },
-            {
-              "text": "disponível na Crunchyroll e em plataformas de compra e aluguel",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". "
-            },
-            {
-              "text": "Chainsaw Man",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " começou a ser adaptado para animê em 2022 com uma série de TV."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Recentemente, a franquia teve, aparentemente, seus direitos transferidos para a MIX GREEN.",
-          "runs": [
-            {
-              "text": "Recentemente, a franquia teve, aparentemente, seus "
-            },
-            {
-              "text": "direitos transferidos para a MIX GREEN",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/12/17/chainsaw-man-direitos-da-serie-podem-ter-sido-transferidos/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: MAPPA (YouTube)",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "MAPPA (YouTube)",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://youtu.be/FN42T38Ok4k"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-23T17:49:10.000Z",
-      "updatedAt": "2026-12-23T17:50:28.000Z",
-      "expiresAt": "2026-12-30T17:49:10.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/23/chainsaw-man-2a-temporada-ganha-previsao-de-estreia-em-trailer",
-          "publishedAt": "2026-12-23T17:49:10.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 278,
-      "qualityScore": 0.915,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
         "sourcePagesRead": 0
       }
     }
