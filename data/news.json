@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:22:18.393Z",
+  "generatedAt": "2027-01-01T16:00:01.474Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,484 @@
   ],
   "stats": {
     "collected": 45,
-    "grouped": 16,
-    "published": 16,
-    "newStories": 16,
-    "fullArticles": 16,
+    "grouped": 17,
+    "published": 17,
+    "newStories": 17,
+    "fullArticles": 17,
     "previewArticles": 0,
-    "avgWords": 423,
-    "withHeroImage": 12,
-    "withOrderedMedia": 14,
+    "avgWords": 418,
+    "withHeroImage": 13,
+    "withOrderedMedia": 15,
     "skippedTranslation": 0,
-    "skippedQuality": 29,
-    "durationMs": 7144
+    "skippedQuality": 28,
+    "durationMs": 9827
   },
   "items": [
+    {
+      "id": "jbox-4c526965",
+      "slug": "dublagem-de-sailor-moon-crystal-estreia-no-disney-jbox-4c526965",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Dublagem de ‘Sailor Moon Crystal’ estreia no Disney+",
+      "originalTitle": "Dublagem de ‘Sailor Moon Crystal’ estreia no Disney+",
+      "summary": "Temos o primeiro milagre de Ano Novo! Prometida lá em 2022, a versão dublada de Sailor Moon Crystal estreou neste dia 1º de janeiro no catálogo do Disney+. Os 38 episódios da série, divididos em 3 temporadas, estão disponíveis somente com o áudio em português (inédito até então).",
+      "author": "Rafael Jiback",
+      "tags": [
+        "Anime",
+        "Dublagem",
+        "Streaming",
+        "dublagem de sailor moon",
+        "sailor moon crystal dublado",
+        "sailor moon dubaldo",
+        "sailor moon no disney+"
+      ],
+      "url": "https://www.jbox.com.br/2027/01/01/dublagem-de-sailor-moon-crystal-estreia-no-disney",
+      "sourceUrl": "https://www.jbox.com.br/2027/01/01/dublagem-de-sailor-moon-crystal-estreia-no-disney",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2027/01/sailormooncrystal-destacada.jpg",
+      "mediaQuery": "Dublagem de ‘Sailor Moon Crystal’ estreia no Disney+",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2027/01/disneyplus-sailormooncrystal.jpg",
+          "alt": "imagem: página de Sailor Moon Crystal no Disney+",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Temos o primeiro milagre de Ano Novo! Prometida lá em 2022, a versão dublada de Sailor Moon Crystal estreou neste dia 1º de janeiro no catálogo do Disney+. Os 38 episódios da série, divididos em 3 temporadas, estão disponíveis somente com o áudio em português (inédito até então).",
+          "runs": [
+            {
+              "text": "Temos o primeiro milagre de Ano Novo! Prometida"
+            },
+            {
+              "text": " lá em 2022",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2022/03/24/sailor-moon-crystal-toei-confirma-dublagem-da-serie/"
+            },
+            {
+              "text": ", a versão dublada de"
+            },
+            {
+              "text": " Sailor Moon Crystal",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " estreou neste dia 1º de janeiro no catálogo do"
+            },
+            {
+              "text": " Disney+",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Os 38 episódios da série, divididos em 3 temporadas, estão disponíveis somente com o áudio em português (inédito até então)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O trabalho de dublagem ocorreu no estúdio Dubrasil, sob direção de Fábio Campos e Luísa Horta. Clara Campos assina a adaptação do texto, que mantém os nomes originais das personagens, além de termos de golpes e transformações.",
+          "runs": [
+            {
+              "text": "O trabalho de dublagem ocorreu no estúdio "
+            },
+            {
+              "text": "Dubrasil",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", sob direção de "
+            },
+            {
+              "text": "Fábio Campos",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Luísa Horta",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Clara Campos assina a adaptação do texto, que mantém os nomes originais das personagens, além de termos de golpes e transformações."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Agatha Paulita, dubladora da protagonista nos filmes de Sailor Moon Eternal e Cosmos, retorna para a série. Boa parte do elenco é o mesmo desses filmes, que reprisa a maior parte do elenco da época da BKS (que dublou Sailor Moon R até Stars, na fase clássica). As novidades notáveis ficam por conta de Eleonora Prado (que fez a Sailor Vênus na primeira dublagem de Sailor Moon, na Gota Mágica) como a gatinha Luna e Mariana Pozatto (Leafa em Sword Art Online) como Haruka/Sailor Uranus.",
+          "runs": [
+            {
+              "text": "Agatha Paulita",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", dubladora da protagonista nos filmes de "
+            },
+            {
+              "text": "Sailor Moon Eternal",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Cosmos",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", retorna para a série. Boa parte do elenco é o mesmo desses filmes, que reprisa a maior parte do elenco da época da BKS (que dublou"
+            },
+            {
+              "text": " Sailor Moon R",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " até "
+            },
+            {
+              "text": "Stars",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", na fase clássica). As novidades notáveis ficam por conta de "
+            },
+            {
+              "text": "Eleonora Prado",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (que fez a Sailor Vênus na primeira dublagem de"
+            },
+            {
+              "text": " Sailor Moon",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", na Gota Mágica) como a gatinha Luna e "
+            },
+            {
+              "text": "Mariana Pozatto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (Leafa em "
+            },
+            {
+              "text": "Sword Art Online",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") como Haruka/Sailor Uranus."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2027/01/disneyplus-sailormooncrystal.jpg",
+          "alt": "imagem: página de Sailor Moon Crystal no Disney+"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução/Disney+",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução/Disney+"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "▶ Clique aqui e acesse a página da série no Disney+",
+          "runs": [
+            {
+              "text": "▶ Clique aqui e acesse a página da série no Disney+",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.disneyplus.com/pt-br/browse/entity-b5706530-2982-4975-8747-e096d948c8a5"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Sailor Moon Crystal estreou no Japão em 2014, sendo uma nova adaptação animada dos mangás de Naoko Takeuchi. Após a 3ª temporada, exibida em 2016, a produtora Toei Animation fez uma pausa e retornou com a continuidade somente em 2021, através de dois filmes chamados Sailor Moon Eternal. A conclusão da história também veio em mais dois filmes em 2023, com Sailor Moon Cosmos.",
+          "runs": [
+            {
+              "text": "Sailor Moon Crystal",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " estreou no Japão em 2014, sendo uma nova adaptação animada dos mangás de Naoko Takeuchi. Após a 3ª temporada, exibida em 2016, a produtora Toei Animation fez uma pausa e retornou com a continuidade somente em 2021, através de dois filmes chamados "
+            },
+            {
+              "text": "Sailor Moon Eternal",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ". A conclusão da história também veio em mais dois filmes em 2023, com"
+            },
+            {
+              "text": " Sailor Moon Cosmos",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Embora Crystal não tivesse dublagem, os filmes Eternal e Cosmos foram exibidos com versão brasileira pela Netflix e seguem como produções exclusivas da plataforma. O streaming concorrente também tem Crystal, mas somente com legendas, exibindo com dublagem duas temporadas da série antiga, Sailor Moon S e SuperS.",
+          "runs": [
+            {
+              "text": "Embora "
+            },
+            {
+              "text": "Crystal",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " não tivesse dublagem, os filmes "
+            },
+            {
+              "text": "Eternal",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Cosmos",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " foram exibidos com versão brasileira pela"
+            },
+            {
+              "text": " Netflix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e seguem como produções exclusivas da plataforma. O streaming concorrente também tem"
+            },
+            {
+              "text": " Crystal",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", mas somente com legendas, exibindo com dublagem duas temporadas da série antiga, "
+            },
+            {
+              "text": "Sailor Moon S",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "SuperS",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá original está com uma nova publicação “definitiva” no Brasil pela JBC, uma coleção chamada de Eternal Edition.",
+          "runs": [
+            {
+              "text": "O mangá original está com uma nova publicação “definitiva” no Brasil pela "
+            },
+            {
+              "text": "JBC",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", uma coleção chamada de "
+            },
+            {
+              "text": "Eternal Edition",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Disney+",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Disney+",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.disneyplus.com/pt-br/browse/entity-b5706530-2982-4975-8747-e096d948c8a5"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2027-01-01T14:31:22.000Z",
+      "updatedAt": "2027-01-01T14:40:12.000Z",
+      "expiresAt": "2027-01-08T14:31:22.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2027/01/01/dublagem-de-sailor-moon-crystal-estreia-no-disney",
+          "publishedAt": "2027-01-01T14:31:22.000Z",
+          "author": "Rafael Jiback"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 332,
+      "qualityScore": 0.982,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-152da275",
       "slug": "os-10-melhores-animes-de-2026-j-lista-jbox-152da275",
